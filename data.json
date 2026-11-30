@@ -21,7 +21,7 @@
       "id": "kpi-comments",
       "label": "누적 댓글",
       "value": "1,377",
-      "unit": "개",
+      "unit": "/350",
       "note": "19편 합계 · 평균 72.5",
       "tone": "teal"
     },
@@ -56,14 +56,6 @@
       "unit": "/ 350",
       "note": "다음 169번부터 진행",
       "tone": "blue"
-    },
-    {
-      "id": "kpi-visitors",
-      "label": "최근 일 방문자",
-      "value": "442",
-      "unit": "명",
-      "note": "11/29 (일) 기준",
-      "tone": "amber"
     }
   ],
   "comments": {
