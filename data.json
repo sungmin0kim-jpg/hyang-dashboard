@@ -124,7 +124,8 @@
       "has_new": false,
       "reply_status": "수집중",
       "new_comment_note": "발행 당일 — 댓글 84건 수집 중",
-      "baseline": false
+      "baseline": false,
+      "reply_baseline": null
     },
     {
       "date": "2026-11-29",
@@ -135,7 +136,8 @@
       "has_new": false,
       "reply_status": "수집중",
       "new_comment_note": "답방 전 — 댓글 106건 쌓이는 중",
-      "baseline": false
+      "baseline": false,
+      "reply_baseline": null
     },
     {
       "date": "2026-11-28",
@@ -146,7 +148,8 @@
       "has_new": true,
       "reply_status": "답방완료",
       "new_comment_note": "기록 77건 → 현재 80건 · 새 댓글 3건",
-      "baseline": true
+      "baseline": true,
+      "reply_baseline": 77
     },
     {
       "date": "2026-11-26",
@@ -157,7 +160,8 @@
       "has_new": true,
       "reply_status": "답방완료",
       "new_comment_note": "기록 105건 → 현재 106건 · 새 댓글 1건",
-      "baseline": true
+      "baseline": true,
+      "reply_baseline": 105
     },
     {
       "date": "2026-11-26",
@@ -168,7 +172,8 @@
       "has_new": true,
       "reply_status": "답방완료",
       "new_comment_note": "기록 89건 → 현재 90건 · 새 댓글 1건",
-      "baseline": true
+      "baseline": true,
+      "reply_baseline": 89
     },
     {
       "date": "2026-11-25",
@@ -179,7 +184,8 @@
       "has_new": true,
       "reply_status": "답방완료",
       "new_comment_note": "기록 106건 → 현재 108건 · 새 댓글 2건",
-      "baseline": true
+      "baseline": true,
+      "reply_baseline": 106
     },
     {
       "date": "2026-11-24",
@@ -190,7 +196,8 @@
       "has_new": false,
       "reply_status": "답방완료",
       "new_comment_note": "기록 기준 없음 — 현재 117건",
-      "baseline": false
+      "baseline": false,
+      "reply_baseline": null
     },
     {
       "date": "2026-11-23",
@@ -201,7 +208,8 @@
       "has_new": false,
       "reply_status": "답방완료",
       "new_comment_note": "기록 기준 없음 — 현재 90건",
-      "baseline": false
+      "baseline": false,
+      "reply_baseline": null
     },
     {
       "date": "2026-11-22",
@@ -212,7 +220,8 @@
       "has_new": false,
       "reply_status": "답방완료",
       "new_comment_note": "기록 기준 없음 — 현재 108건",
-      "baseline": false
+      "baseline": false,
+      "reply_baseline": null
     },
     {
       "date": "2026-11-21",
@@ -223,7 +232,8 @@
       "has_new": false,
       "reply_status": "답방완료",
       "new_comment_note": "기록 기준 없음 — 현재 48건",
-      "baseline": false
+      "baseline": false,
+      "reply_baseline": null
     },
     {
       "date": "2026-11-20",
@@ -234,7 +244,8 @@
       "has_new": false,
       "reply_status": "답방완료",
       "new_comment_note": "기록 기준 없음 — 현재 64건",
-      "baseline": false
+      "baseline": false,
+      "reply_baseline": null
     },
     {
       "date": "2026-11-19",
@@ -245,7 +256,8 @@
       "has_new": false,
       "reply_status": "답방완료",
       "new_comment_note": "기록 기준 없음 — 현재 46건",
-      "baseline": false
+      "baseline": false,
+      "reply_baseline": null
     },
     {
       "date": "2026-11-18",
@@ -256,7 +268,8 @@
       "has_new": false,
       "reply_status": "답방완료",
       "new_comment_note": "기록 기준 없음 — 현재 48건",
-      "baseline": false
+      "baseline": false,
+      "reply_baseline": null
     },
     {
       "date": "2026-11-17",
@@ -267,7 +280,8 @@
       "has_new": false,
       "reply_status": "답방완료",
       "new_comment_note": "기록 기준 없음 — 현재 62건",
-      "baseline": false
+      "baseline": false,
+      "reply_baseline": null
     },
     {
       "date": "2026-11-16",
@@ -278,7 +292,8 @@
       "has_new": false,
       "reply_status": "답방완료",
       "new_comment_note": "기록 기준 없음 — 현재 52건",
-      "baseline": false
+      "baseline": false,
+      "reply_baseline": null
     },
     {
       "date": "2026-11-15",
@@ -289,7 +304,8 @@
       "has_new": false,
       "reply_status": "답방완료",
       "new_comment_note": "기록 기준 없음 — 현재 49건",
-      "baseline": false
+      "baseline": false,
+      "reply_baseline": null
     },
     {
       "date": "2026-11-14",
@@ -300,7 +316,8 @@
       "has_new": false,
       "reply_status": "답방완료",
       "new_comment_note": "기록 기준 없음 — 현재 59건",
-      "baseline": false
+      "baseline": false,
+      "reply_baseline": null
     },
     {
       "date": "2026-11-13",
@@ -311,7 +328,8 @@
       "has_new": false,
       "reply_status": "답방완료",
       "new_comment_note": "기록 기준 없음 — 현재 28건",
-      "baseline": false
+      "baseline": false,
+      "reply_baseline": null
     },
     {
       "date": "2026-11-12",
@@ -322,7 +340,8 @@
       "has_new": false,
       "reply_status": "답방완료",
       "new_comment_note": "기록 기준 없음 — 현재 32건",
-      "baseline": false
+      "baseline": false,
+      "reply_baseline": null
     }
   ],
   "schedule": [
