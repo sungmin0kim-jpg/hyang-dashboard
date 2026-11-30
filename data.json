@@ -35,10 +35,10 @@
     },
     {
       "id": "kpi-completed",
-      "label": "누적 소통 완료",
+      "label": "전체 누적 방문",
       "value": "693",
       "unit": "명",
-      "note": "이웃 답방·방문 누적",
+      "note": "답방 + 신규 발굴 합산",
       "tone": "teal"
     },
     {

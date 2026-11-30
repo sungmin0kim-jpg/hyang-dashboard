@@ -527,7 +527,7 @@
 
     var foot = el("div", "prog-foot");
     foot.appendChild(el("span", null, "다음 " + (disc.next_index || "-") + "번부터"));
-    foot.appendChild(el("span", null, "누적 소통 " + (n.completed || 0) + "명"));
+    foot.appendChild(el("span", null, "전체 누적 방문(답방+발굴) " + (n.completed || 0) + "명"));
     box.appendChild(foot);
 
     box.appendChild(el("hr", "hr"));
