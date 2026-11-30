@@ -611,27 +611,35 @@
       id: "valueLabels",
       afterDatasetsDraw: function (chart) {
         var c = chart.ctx;
+        var meta = chart.getDatasetMeta(0);
         c.save();
         c.font = "700 12px Pretendard, system-ui, sans-serif";
         c.fillStyle = dark ? "#e8edf9" : "#16203a";
         c.textAlign = "center";
-        chart.getDatasetMeta(0).data.forEach(function (pt, i) {
-          c.fillText(days[i].count + "명", pt.x, pt.y - 12);
+        meta.data.forEach(function (pt, i) {
+          var y = chart.config.type === "bar" ? pt.y - 8 : pt.y - 12;
+          c.fillText(days[i].count + "명", pt.x, y);
         });
         c.restore();
       }
     };
 
+    // 값이 2~3개뿐이면 꺾은선이 과장되므로 막대그래프로 보여준다.
+    var isBar = days.length <= 3;
+
     new window.Chart(ctx, {
-      type: "line",
+      type: isBar ? "bar" : "line",
       data: {
         labels: days.map(function (d) { return d.label; }),
         datasets: [{
           data: days.map(function (d) { return d.count; }),
           borderColor: line,
-          backgroundColor: grad,
-          borderWidth: 2.5,
-          fill: true,
+          backgroundColor: isBar ? line : grad,
+          borderWidth: isBar ? 0 : 2.5,
+          borderRadius: isBar ? 10 : 0,
+          barThickness: isBar ? 46 : undefined,
+          maxBarThickness: 60,
+          fill: !isBar,
           tension: 0.35,
           pointRadius: 5,
           pointHoverRadius: 7,
@@ -660,9 +668,12 @@
             border: { color: grid }
           },
           y: {
-            beginAtZero: false,
-            grace: "18%",
-            grid: { color: grid, drawTicks: false },
+            beginAtZero: isBar,
+            grace: isBar ? "8%" : "18%",
+            grid: { 
+              color: grid, drawTicks: false,
+              display: true
+            },
             border: { display: false },
             ticks: { color: tick, font: { size: 11 }, maxTicksLimit: 5 }
           }
