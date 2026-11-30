@@ -21,7 +21,7 @@
       "id": "kpi-comments",
       "label": "누적 댓글",
       "value": "1,377",
-      "unit": "/350",
+      "unit": "개",
       "note": "19편 합계 · 평균 72.5",
       "tone": "teal"
     },
@@ -53,7 +53,7 @@
       "id": "kpi-discovery",
       "label": "신규 이웃 발굴",
       "value": "168",
-      "unit": "/ 350",
+      "unit": "/350",
       "note": "다음 169번부터 진행",
       "tone": "blue"
     }
