@@ -450,12 +450,12 @@
     ]
   },
   "neighbors": {
-    "completed": 722,
-    "excluded": 227,
+    "completed": 744,
+    "excluded": 239,
     "discovery": {
       "total": 350,
       "done": 225,
-      "next_index": 210,
+      "next_index": 226,
       "next_id": "226번"
     },
     "recent_rounds": [
@@ -470,11 +470,11 @@
         "status": "완료"
       }
     ],
-    "next_target": "아리아께",
+    "next_target": "팔팔미담 (수집 중)",
     "expansion": {
-      "done_idx": 209,
-      "next_id": "210번",
-      "note": "향이 비서 5차수(196~209번, 11명 완료·2건 제외) 완료 · 다음 210번(댓글 등록부터)"
+      "done_idx": 225,
+      "next_id": "226번",
+      "note": "향이 비서 2차수(210~225번, 15명 완료·4건 제외) 완료 · 다음 226번부터"
     }
   },
   "visitors": {
