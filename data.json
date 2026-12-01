@@ -36,7 +36,7 @@
     {
       "id": "kpi-completed",
       "label": "전체 누적 방문",
-      "value": "722",
+      "value": "729",
       "unit": "명",
       "note": "답방 + 신규 발굴 합산",
       "tone": "teal"
@@ -44,7 +44,7 @@
     {
       "id": "kpi-excluded",
       "label": "업체·스킵 제외",
-      "value": "228",
+      "value": "235",
       "unit": "건",
       "note": "답방 대상에서 제외",
       "tone": "slate"
