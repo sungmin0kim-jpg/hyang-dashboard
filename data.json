@@ -4,31 +4,31 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-11-30 ~ 2026-12-07",
     "posts_since": "2026-11-12",
-    "updated_at": "2026-12-01T01:15:00+09:00",
-    "updated_label": "2026-12-01 01:15",
+    "updated_at": "2026-12-01T09:02:22+09:00",
+    "updated_label": "2026-12-01 09:02",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
     {
       "id": "kpi-posts",
       "label": "11/12 이후 발행",
-      "value": "19",
+      "value": "20",
       "unit": "편",
-      "note": "최근 발행 11/30",
+      "note": "최근 발행 12/01",
       "tone": "indigo"
     },
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "1,377",
+      "value": "1,425",
       "unit": "개",
-      "note": "19편 합계 · 평균 72.5",
+      "note": "20편 합계 · 평균 71.2",
       "tone": "teal"
     },
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+7",
+      "value": "+8",
       "unit": "건",
       "note": "답방 완료 글 4곳에서 증가",
       "tone": "rose"
@@ -36,7 +36,7 @@
     {
       "id": "kpi-completed",
       "label": "전체 누적 방문",
-      "value": "693",
+      "value": "722",
       "unit": "명",
       "note": "답방 + 신규 발굴 합산",
       "tone": "teal"
@@ -44,7 +44,7 @@
     {
       "id": "kpi-excluded",
       "label": "업체·스킵 제외",
-      "value": "213",
+      "value": "227",
       "unit": "건",
       "note": "답방 대상에서 제외",
       "tone": "slate"
@@ -52,20 +52,20 @@
     {
       "id": "kpi-discovery",
       "label": "신규 이웃 발굴",
-      "value": "168",
+      "value": "209",
       "unit": "/350",
-      "note": "다음 169번부터 진행",
+      "note": "다음 210번부터 진행",
       "tone": "blue"
     }
   ],
   "comments": {
-    "checked_at": "2026-11-30T21:08:45+09:00",
-    "checked_label": "2026-11-30 21:08",
-    "baseline": true,
-    "count": 19,
-    "total": 1377,
-    "avg": 72.5,
-    "new_total": 7,
+    "checked_at": "2026-12-01T09:02:22+09:00",
+    "checked_label": "2026-12-01 09:02",
+    "baseline": false,
+    "count": 20,
+    "total": 1425,
+    "avg": 71.2,
+    "new_total": 8,
     "new_posts": 4,
     "alarms": [
       {
@@ -77,6 +77,7 @@
         "has_new": true,
         "reply_status": "답방완료",
         "new_comment_note": "기록 77건 → 현재 80건 · 새 댓글 3건",
+        "reply_baseline": 77,
         "baseline": true
       },
       {
@@ -88,6 +89,7 @@
         "has_new": true,
         "reply_status": "답방완료",
         "new_comment_note": "기록 105건 → 현재 106건 · 새 댓글 1건",
+        "reply_baseline": 105,
         "baseline": true
       },
       {
@@ -99,45 +101,59 @@
         "has_new": true,
         "reply_status": "답방완료",
         "new_comment_note": "기록 89건 → 현재 90건 · 새 댓글 1건",
+        "reply_baseline": 89,
         "baseline": true
       },
       {
         "date": "2026-11-25",
         "title": "여의도 콘래드 서울 아기랑 연말 나들이 후기｜2026 크리스마스 트리·로비 카페 플레임즈 가격·주차·웨이팅 총정리",
-        "comments": 108,
+        "comments": 109,
         "prev_comments": 106,
-        "delta": 2,
+        "delta": 3,
         "has_new": true,
         "reply_status": "답방완료",
-        "new_comment_note": "기록 106건 → 현재 108건 · 새 댓글 2건",
+        "new_comment_note": "기록 106건 → 현재 109건 · 새 댓글 3건",
+        "reply_baseline": 106,
         "baseline": true
       }
     ]
   },
   "posts_since_1112": [
     {
-      "date": "2026-11-30",
-      "title": "잔세스칸스 여행 코스 | 풍차마을, 치즈 농장, 나막신, 잔담 레고호텔 총정리",
-      "comments": 84,
-      "prev_comments": 84,
+      "date": "2026-12-01",
+      "title": "여의도 솥밥 맛집 팔팔미담 여의도점 후기｜2026 메뉴 가격·백명란 미나리·문어 전복내장·주차 총정리",
+      "comments": 0,
+      "prev_comments": 0,
       "delta": 0,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "발행 당일 — 댓글 84건 수집 중",
-      "baseline": false,
-      "reply_baseline": null
+      "new_comment_note": "답방 전 — 댓글 0건 쌓이는 중",
+      "reply_baseline": null,
+      "baseline": false
+    },
+    {
+      "date": "2026-11-30",
+      "title": "잔세스칸스 여행 코스 | 풍차마을, 치즈 농장, 나막신, 잔담 레고호텔 총정리",
+      "comments": 128,
+      "prev_comments": 84,
+      "delta": 44,
+      "has_new": false,
+      "reply_status": "수집중",
+      "new_comment_note": "답방 전 — 댓글 128건 쌓이는 중",
+      "reply_baseline": null,
+      "baseline": true
     },
     {
       "date": "2026-11-29",
       "title": "서울 신라호텔 아리아께 아기랑 런치 후기｜2026 가격·예약 보증금·주차·룸 총정리",
-      "comments": 106,
+      "comments": 109,
       "prev_comments": 106,
-      "delta": 0,
+      "delta": 3,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 106건 쌓이는 중",
-      "baseline": false,
-      "reply_baseline": null
+      "new_comment_note": "답방 전 — 댓글 109건 쌓이는 중",
+      "reply_baseline": null,
+      "baseline": true
     },
     {
       "date": "2026-11-28",
@@ -148,8 +164,8 @@
       "has_new": true,
       "reply_status": "답방완료",
       "new_comment_note": "기록 77건 → 현재 80건 · 새 댓글 3건",
-      "baseline": true,
-      "reply_baseline": 77
+      "reply_baseline": 77,
+      "baseline": true
     },
     {
       "date": "2026-11-26",
@@ -160,8 +176,8 @@
       "has_new": true,
       "reply_status": "답방완료",
       "new_comment_note": "기록 105건 → 현재 106건 · 새 댓글 1건",
-      "baseline": true,
-      "reply_baseline": 105
+      "reply_baseline": 105,
+      "baseline": true
     },
     {
       "date": "2026-11-26",
@@ -172,20 +188,20 @@
       "has_new": true,
       "reply_status": "답방완료",
       "new_comment_note": "기록 89건 → 현재 90건 · 새 댓글 1건",
-      "baseline": true,
-      "reply_baseline": 89
+      "reply_baseline": 89,
+      "baseline": true
     },
     {
       "date": "2026-11-25",
       "title": "여의도 콘래드 서울 아기랑 연말 나들이 후기｜2026 크리스마스 트리·로비 카페 플레임즈 가격·주차·웨이팅 총정리",
-      "comments": 108,
+      "comments": 109,
       "prev_comments": 106,
-      "delta": 2,
+      "delta": 3,
       "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 106건 → 현재 108건 · 새 댓글 2건",
-      "baseline": true,
-      "reply_baseline": 106
+      "new_comment_note": "기록 106건 → 현재 109건 · 새 댓글 3건",
+      "reply_baseline": 106,
+      "baseline": true
     },
     {
       "date": "2026-11-24",
@@ -195,9 +211,9 @@
       "delta": 0,
       "has_new": false,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 기준 없음 — 현재 117건",
-      "baseline": false,
-      "reply_baseline": null
+      "new_comment_note": "기록 117건 유지 — 새 댓글 없음",
+      "reply_baseline": null,
+      "baseline": true
     },
     {
       "date": "2026-11-23",
@@ -207,9 +223,9 @@
       "delta": 0,
       "has_new": false,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 기준 없음 — 현재 90건",
-      "baseline": false,
-      "reply_baseline": null
+      "new_comment_note": "기록 90건 유지 — 새 댓글 없음",
+      "reply_baseline": null,
+      "baseline": true
     },
     {
       "date": "2026-11-22",
@@ -219,9 +235,9 @@
       "delta": 0,
       "has_new": false,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 기준 없음 — 현재 108건",
-      "baseline": false,
-      "reply_baseline": null
+      "new_comment_note": "기록 108건 유지 — 새 댓글 없음",
+      "reply_baseline": null,
+      "baseline": true
     },
     {
       "date": "2026-11-21",
@@ -231,9 +247,9 @@
       "delta": 0,
       "has_new": false,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 기준 없음 — 현재 48건",
-      "baseline": false,
-      "reply_baseline": null
+      "new_comment_note": "기록 48건 유지 — 새 댓글 없음",
+      "reply_baseline": null,
+      "baseline": true
     },
     {
       "date": "2026-11-20",
@@ -243,9 +259,9 @@
       "delta": 0,
       "has_new": false,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 기준 없음 — 현재 64건",
-      "baseline": false,
-      "reply_baseline": null
+      "new_comment_note": "기록 64건 유지 — 새 댓글 없음",
+      "reply_baseline": null,
+      "baseline": true
     },
     {
       "date": "2026-11-19",
@@ -255,9 +271,9 @@
       "delta": 0,
       "has_new": false,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 기준 없음 — 현재 46건",
-      "baseline": false,
-      "reply_baseline": null
+      "new_comment_note": "기록 46건 유지 — 새 댓글 없음",
+      "reply_baseline": null,
+      "baseline": true
     },
     {
       "date": "2026-11-18",
@@ -267,9 +283,9 @@
       "delta": 0,
       "has_new": false,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 기준 없음 — 현재 48건",
-      "baseline": false,
-      "reply_baseline": null
+      "new_comment_note": "기록 48건 유지 — 새 댓글 없음",
+      "reply_baseline": null,
+      "baseline": true
     },
     {
       "date": "2026-11-17",
@@ -279,9 +295,9 @@
       "delta": 0,
       "has_new": false,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 기준 없음 — 현재 62건",
-      "baseline": false,
-      "reply_baseline": null
+      "new_comment_note": "기록 62건 유지 — 새 댓글 없음",
+      "reply_baseline": null,
+      "baseline": true
     },
     {
       "date": "2026-11-16",
@@ -291,9 +307,9 @@
       "delta": 0,
       "has_new": false,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 기준 없음 — 현재 52건",
-      "baseline": false,
-      "reply_baseline": null
+      "new_comment_note": "기록 52건 유지 — 새 댓글 없음",
+      "reply_baseline": null,
+      "baseline": true
     },
     {
       "date": "2026-11-15",
@@ -303,9 +319,9 @@
       "delta": 0,
       "has_new": false,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 기준 없음 — 현재 49건",
-      "baseline": false,
-      "reply_baseline": null
+      "new_comment_note": "기록 49건 유지 — 새 댓글 없음",
+      "reply_baseline": null,
+      "baseline": true
     },
     {
       "date": "2026-11-14",
@@ -315,9 +331,9 @@
       "delta": 0,
       "has_new": false,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 기준 없음 — 현재 59건",
-      "baseline": false,
-      "reply_baseline": null
+      "new_comment_note": "기록 59건 유지 — 새 댓글 없음",
+      "reply_baseline": null,
+      "baseline": true
     },
     {
       "date": "2026-11-13",
@@ -327,9 +343,9 @@
       "delta": 0,
       "has_new": false,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 기준 없음 — 현재 28건",
-      "baseline": false,
-      "reply_baseline": null
+      "new_comment_note": "기록 28건 유지 — 새 댓글 없음",
+      "reply_baseline": null,
+      "baseline": true
     },
     {
       "date": "2026-11-12",
@@ -339,16 +355,16 @@
       "delta": 0,
       "has_new": false,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 기준 없음 — 현재 32건",
-      "baseline": false,
-      "reply_baseline": null
+      "new_comment_note": "기록 32건 유지 — 새 댓글 없음",
+      "reply_baseline": null,
+      "baseline": true
     }
   ],
   "schedule": [
     {
       "date": "2026-11-30",
       "dow": "월",
-      "today": true,
+      "today": false,
       "items": [
         {
           "title": "잔세스칸스",
@@ -366,9 +382,10 @@
         {
           "title": "여의도 팔팔미담",
           "region": "서울",
-          "status": "임시저장·서식수정"
+          "status": "임시저장·서식완료"
         }
-      ]
+      ],
+      "today": true
     },
     {
       "date": "2026-12-02",
@@ -379,7 +396,8 @@
           "region": "국내",
           "status": "예정"
         }
-      ]
+      ],
+      "today": false
     },
     {
       "date": "2026-12-03",
@@ -390,7 +408,8 @@
           "region": "미정",
           "status": "미정"
         }
-      ]
+      ],
+      "today": false
     },
     {
       "date": "2026-12-04",
@@ -401,7 +420,8 @@
           "region": "국내",
           "status": "예정"
         }
-      ]
+      ],
+      "today": false
     },
     {
       "date": "2026-12-05",
@@ -412,7 +432,8 @@
           "region": "서울",
           "status": "임시저장"
         }
-      ]
+      ],
+      "today": false
     },
     {
       "date": "2026-12-06",
@@ -423,7 +444,8 @@
           "region": "중국",
           "status": "예정"
         }
-      ]
+      ],
+      "today": false
     },
     {
       "date": "2026-12-07",
@@ -434,19 +456,47 @@
           "region": "",
           "status": "미정",
           "candidates": [
+            "신세계 남산 트웰브",
+            "시그니엘 STAY 조식",
+            "시그니엘 서울 투숙",
             "더메리든",
             "스타밥스",
             "라 테라짜 술 두오모",
             "아카시"
           ]
         }
-      ]
+      ],
+      "today": false
     }
   ],
   "drafts": {
-    "total": 31,
+    "total": 33,
     "recent_count": 6,
     "recent": [
+      {
+        "title": "신세계 남산 · 트웰브 남산점",
+        "at": "2026-12-01T08:50",
+        "at_label": "12/01 08:50",
+        "region": "서울"
+      },
+      {
+        "title": "시그니엘 서울 STAY 조식",
+        "at": "2026-12-01T08:07",
+        "at_label": "12/01 08:07",
+        "region": "서울"
+      },
+      {
+        "title": "시그니엘 서울 아기랑 호캉스",
+        "at": "2026-12-01T07:27",
+        "at_label": "12/01 07:27",
+        "region": "서울"
+      },
+      {
+        "title": "여의도 팔팔미담",
+        "at": "2026-12-01T06:34",
+        "at_label": "12/01 06:34",
+        "region": "서울"
+      },
       {
         "title": "피렌체 라 테라짜 술 두오모",
         "at": "2026-11-30T08:56",
@@ -458,30 +508,6 @@
         "at": "2026-11-30T08:07",
         "at_label": "11/30 08:07",
         "region": "이탈리아"
-      },
-      {
-        "title": "피렌체 아카시 일식",
-        "at": "2026-11-29T23:28",
-        "at_label": "11/29 23:28",
-        "region": "이탈리아"
-      },
-      {
-        "title": "아니다 파르크 논현",
-        "at": "2026-11-29T20:20",
-        "at_label": "11/29 20:20",
-        "region": "서울"
-      },
-      {
-        "title": "분당 서현역 더메리든",
-        "at": "2026-11-29T19:27",
-        "at_label": "11/29 19:27",
-        "region": "성남"
-      },
-      {
-        "title": "여의도 팔팔미담",
-        "at": "2026-11-28T15:15",
-        "at_label": "11/28 15:15",
-        "region": "서울"
       }
     ]
   },
@@ -508,7 +534,7 @@
     "next_target": "아리아께",
     "expansion": {
       "done_idx": 209,
-      "next_id": "210 seulgi_9528",
+      "next_id": "210번",
       "note": "향이 비서 5차수(196~209번, 11명 완료·2건 제외) 완료 · 다음 210번(댓글 등록부터)"
     }
   },
@@ -523,6 +549,11 @@
         "date": "2026-11-29",
         "label": "11/29 (일)",
         "count": 442
+      },
+      {
+        "date": "2026-11-30",
+        "label": "11/30 (월)",
+        "count": 538
       }
     ],
     "note": "방문자수는 매일 배치로 갱신됩니다. data.json만 고쳐 push하면 이 화면이 자동으로 반영됩니다."
