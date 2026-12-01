@@ -36,7 +36,7 @@
     {
       "id": "kpi-completed",
       "label": "전체 누적 방문",
-      "value": "729",
+      "value": "744",
       "unit": "명",
       "note": "답방 + 신규 발굴 합산",
       "tone": "teal"
@@ -44,7 +44,7 @@
     {
       "id": "kpi-excluded",
       "label": "업체·스킵 제외",
-      "value": "235",
+      "value": "239",
       "unit": "건",
       "note": "답방 대상에서 제외",
       "tone": "slate"
@@ -52,9 +52,9 @@
     {
       "id": "kpi-discovery",
       "label": "신규 이웃 발굴",
-      "value": "209",
+      "value": "225",
       "unit": "/350",
-      "note": "다음 210번부터 진행",
+      "note": "350명 중 225번까지 · 다음 226번",
       "tone": "blue"
     }
   ],
@@ -454,8 +454,9 @@
     "excluded": 227,
     "discovery": {
       "total": 350,
-      "done": 209,
-      "next_index": 210
+      "done": 225,
+      "next_index": 210,
+      "next_id": "226번"
     },
     "recent_rounds": [
       {
