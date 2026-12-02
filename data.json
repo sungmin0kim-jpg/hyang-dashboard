@@ -2,35 +2,35 @@
   "meta": {
     "blog": "향뜰리에",
     "subtitle": "블로그 운영 대시보드",
-    "period": "2026-11-30 ~ 2026-12-07",
+    "period": "2026-12-01 ~ 2026-12-08",
     "posts_since": "2026-11-12",
-    "updated_at": "2026-12-01T20:16:12+09:00",
-    "updated_label": "2026-12-01 20:16",
+    "updated_at": "2026-12-02T09:03:54+09:00",
+    "updated_label": "2026-12-02 09:03",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
     {
       "id": "kpi-posts",
       "label": "11/12 이후 발행",
-      "value": "20",
+      "value": "21",
       "unit": "편",
-      "note": "최근 발행 12/01",
+      "note": "최근 발행 12/02",
       "tone": "indigo"
     },
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "1,502",
+      "value": "1,538",
       "unit": "개",
-      "note": "20편 합계 · 평균 75.1",
+      "note": "21편 합계 · 평균 73.2",
       "tone": "teal"
     },
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+0",
+      "value": "+11",
       "unit": "건",
-      "note": "오늘 답방 전부 마무리 완료",
+      "note": "답방 완료 글 3곳에서 증가",
       "tone": "rose"
     },
     {
@@ -59,38 +59,87 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-01T20:16:12+09:00",
-    "checked_label": "2026-12-01 20:16",
+    "checked_at": "2026-12-02T09:03:54+09:00",
+    "checked_label": "2026-12-02 09:03",
     "baseline": false,
-    "count": 20,
-    "total": 1502,
-    "avg": 75.1,
-    "new_total": 0,
-    "new_posts": 0,
-    "alarms": []
+    "count": 21,
+    "total": 1538,
+    "avg": 73.2,
+    "new_total": 11,
+    "new_posts": 3,
+    "alarms": [
+      {
+        "date": "2026-11-30",
+        "title": "잔세스칸스 여행 코스 | 풍차마을, 치즈 농장, 나막신, 잔담 레고호텔 총정리",
+        "comments": 145,
+        "prev_comments": 143,
+        "delta": 2,
+        "has_new": true,
+        "reply_status": "답방완료",
+        "new_comment_note": "기록 143건 → 현재 145건 · 새 댓글 2건",
+        "reply_baseline": 143,
+        "baseline": true
+      },
+      {
+        "date": "2026-11-28",
+        "title": "암스테르담 핫플 4곳 | 아약스 아레나 투어, 하이네켄 익스피리언스, 카페 알토, 칸니발 로얄 총정리",
+        "comments": 82,
+        "prev_comments": 77,
+        "delta": 5,
+        "has_new": true,
+        "reply_status": "답방완료",
+        "new_comment_note": "기록 77건 → 현재 82건 · 새 댓글 5건",
+        "reply_baseline": 77,
+        "baseline": true
+      },
+      {
+        "date": "2026-11-25",
+        "title": "여의도 콘래드 서울 아기랑 연말 나들이 후기｜2026 크리스마스 트리·로비 카페 플레임즈 가격·주차·웨이팅 총정리",
+        "comments": 110,
+        "prev_comments": 106,
+        "delta": 4,
+        "has_new": true,
+        "reply_status": "답방완료",
+        "new_comment_note": "기록 106건 → 현재 110건 · 새 댓글 4건",
+        "reply_baseline": 106,
+        "baseline": true
+      }
+    ]
   },
   "posts_since_1112": [
     {
-      "date": "2026-12-01",
-      "title": "여의도 솥밥 맛집 팔팔미담 여의도점 후기｜2026 메뉴 가격·백명란 미나리·문어 전복내장·주차 총정리",
-      "comments": 56,
-      "prev_comments": 27,
-      "delta": 29,
+      "date": "2026-12-02",
+      "title": "암스테르담 레이크스박물관 관람 후기 | 렘브란트 야경, 반 고흐 자화상, 관람 포인트 총정리",
+      "comments": 6,
+      "prev_comments": 6,
+      "delta": 0,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 56건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 6건 쌓이는 중",
+      "reply_baseline": null,
+      "baseline": false
+    },
+    {
+      "date": "2026-12-01",
+      "title": "여의도 솥밥 맛집 팔팔미담 여의도점 후기｜2026 메뉴 가격·백명란 미나리·문어 전복내장·주차 총정리",
+      "comments": 84,
+      "prev_comments": 56,
+      "delta": 28,
+      "has_new": false,
+      "reply_status": "수집중",
+      "new_comment_note": "답방 전 — 댓글 84건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
     {
       "date": "2026-11-30",
       "title": "잔세스칸스 여행 코스 | 풍차마을, 치즈 농장, 나막신, 잔담 레고호텔 총정리",
-      "comments": 143,
+      "comments": 145,
       "prev_comments": 143,
-      "delta": 0,
-      "has_new": false,
+      "delta": 2,
+      "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 143건 유지 — 새 댓글 없음",
+      "new_comment_note": "기록 143건 → 현재 145건 · 새 댓글 2건",
       "reply_baseline": 143,
       "baseline": true
     },
@@ -313,13 +362,13 @@
   ],
   "schedule": [
     {
-      "date": "2026-11-30",
-      "dow": "월",
+      "date": "2026-12-01",
+      "dow": "화",
       "today": false,
       "items": [
         {
-          "title": "잔세스칸스",
-          "region": "네덜란드",
+          "title": "여의도 팔팔미담",
+          "region": "서울",
           "status": "발행완료",
           "comments": 84,
           "note": "댓글 84건 수집 중"
@@ -327,30 +376,18 @@
       ]
     },
     {
-      "date": "2026-12-01",
-      "dow": "화",
-      "items": [
-        {
-          "title": "여의도 팔팔미담",
-          "region": "서울",
-          "status": "발행완료",
-          "comments": 0,
-          "note": "오늘 발행 완료 · 댓글 수집 중"
-        }
-      ],
-      "today": true
-    },
-    {
       "date": "2026-12-02",
       "dow": "수",
+      "today": true,
       "items": [
         {
           "title": "레이크스 박물관",
-          "region": "국내",
-          "status": "임시저장"
+          "region": "네덜란드",
+          "status": "발행완료",
+          "comments": 6,
+          "note": "오늘 발행 완료 · 댓글 수집 중"
         }
-      ],
-      "today": false
+      ]
     },
     {
       "date": "2026-12-03",
@@ -370,7 +407,7 @@
       "items": [
         {
           "title": "MOCO 미술관",
-          "region": "국내",
+          "region": "네덜란드",
           "status": "임시저장"
         }
       ],
@@ -411,12 +448,36 @@
         }
       ],
       "today": false
+    },
+    {
+      "date": "2026-12-08",
+      "dow": "화",
+      "items": [
+        {
+          "title": "미정 (임시저장 대기 글 중 선택)",
+          "region": "미정",
+          "status": "미정"
+        }
+      ],
+      "today": false
     }
   ],
   "drafts": {
-    "total": 32,
-    "recent_count": 6,
+    "total": 33,
+    "recent_count": 7,
     "recent": [
+      {
+        "title": "분당 스시야 디너 후기",
+        "at": "2026-12-02T06:36",
+        "at_label": "12/02 06:36",
+        "region": "분당"
+      },
+      {
+        "title": "이천 면사부 체험단 후기",
+        "at": "2026-12-02T02:54",
+        "at_label": "12/02 02:54",
+        "region": "이천"
+      },
       {
         "title": "신세계 남산 · 트웰브 남산점",
         "at": "2026-12-01T08:50",
@@ -493,6 +554,11 @@
         "date": "2026-11-30",
         "label": "11/30 (월)",
         "count": 538
+      },
+      {
+        "date": "2026-12-01",
+        "label": "12/01 (화)",
+        "count": 486
       }
     ],
     "note": "방문자수는 매일 배치로 갱신됩니다. data.json만 고쳐 push하면 이 화면이 자동으로 반영됩니다."
