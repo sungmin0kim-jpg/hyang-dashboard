@@ -388,7 +388,7 @@
 
   <section>
     <div class="section-head">
-      <h2>11/12 이후 발행 글 · 댓글</h2>
+      <h2>11/9 이후 발행 글 · 댓글</h2>
       <span class="hint" id="postsHint">—</span>
     </div>
     <div class="card">
@@ -776,7 +776,7 @@
     renderKpis(data.kpis);
     renderAlarm(data.comments || {});
     renderSchedule(data.schedule);
-    renderPosts(data.posts_since_1112, data.comments || {});
+    renderPosts(data.posts_since_1109 || data.posts_since_1112 || [], data.comments || {});
     renderNeighbors(data.neighbors || {});
     renderDrafts(data.drafts || {});
     renderChart(data.visitors || {});

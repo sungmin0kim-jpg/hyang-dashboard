@@ -3,7 +3,7 @@
 블로그 운영 현황을 한 화면에서 보는 정적 대시보드입니다. GitHub Pages로 서비스됩니다.
 
 - 주간 발행 일정 (관리용 상태: 발행완료 / 임시저장 / 예정 / 미정)
-- 11/12 이후 발행 글 목록과 글별 댓글 수 · 댓글 변동(NEW) 알람
+- 11/9 이후 발행 글 목록과 글별 댓글 수 · 댓글 변동(NEW) 알람
 - 이웃 답방 진행 현황 (누적 소통 · 제외 · 신규 발굴)
 - 일별 방문자수 추이
 
@@ -19,7 +19,7 @@
 1. `data.json`의 값을 최신으로 바꿉니다.
    - `meta.updated_label` — 갱신 시각
    - `comments.checked_label` / `comments.checked_at` — 댓글 확인 시각
-   - `posts_since_1112[]` — 글별 `comments`(현재 댓글) / `prev_comments`(기록 기준) / `delta` / `has_new` / `reply_status` / `new_comment_note`
+   - `posts_since_1109[]` — 글별 `comments`(현재 댓글) / `prev_comments`(기록 기준) / `delta` / `has_new` / `reply_status` / `new_comment_note`
    - `comments.new_total`, `comments.new_posts`, `comments.alarms` — 요약과 알람 목록
 2. `git add data.json && git commit -m "Update dashboard data" && git push`
 3. 1~2분 뒤 페이지를 새로고침합니다.
