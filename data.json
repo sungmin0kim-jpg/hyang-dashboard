@@ -44,7 +44,7 @@
     {
       "id": "kpi-excluded",
       "label": "업체·스킵 제외",
-      "value": "249",
+      "value": "255",
       "unit": "건",
       "note": "답방 대상에서 제외",
       "tone": "slate"
@@ -52,9 +52,9 @@
     {
       "id": "kpi-discovery",
       "label": "신규 이웃 발굴",
-      "value": "281",
+      "value": "302",
       "unit": "/450",
-      "note": "기존 281/350 진행 중 + 수키 100명 대기",
+      "note": "기존 302/350 진행 중 + 수키 100명 대기",
       "tone": "blue"
     }
   ],
@@ -474,13 +474,13 @@
     ]
   },
   "neighbors": {
-    "completed": 787,
-    "excluded": 249,
+    "completed": 802,
+    "excluded": 255,
     "discovery": {
       "total": 450,
-      "done": 281,
-      "next_index": 282,
-      "next_id": "282번 (350번 후 수키 100명)"
+      "done": 302,
+      "next_index": 303,
+      "next_id": "303번 (350번 후 수키 100명)"
     },
     "recent_rounds": [
       {
@@ -501,9 +501,9 @@
     ],
     "next_target": "레이크스박물관 (수집 중)",
     "expansion": {
-      "done_idx": 281,
-      "next_id": "282번",
-      "note": "향이 비서 2차수(267~281번, 13명 완료·2건 제외) 완료 · 다음 282번 (350번 후 수키 100명 예정)"
+      "done_idx": 302,
+      "next_id": "303번",
+      "note": "향이 비서 3차수(282~302번, 15명 완료·6건 제외) 완료 · 다음 303번 (350번 후 수키 100명 예정)"
     }
   },
   "visitors": {
