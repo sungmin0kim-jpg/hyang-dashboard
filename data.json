@@ -52,9 +52,9 @@
     {
       "id": "kpi-discovery",
       "label": "신규 이웃 발굴",
-      "value": "250",
-      "unit": "/350",
-      "note": "350명 중 250번까지 · 다음 251번",
+      "value": "0",
+      "unit": "/100",
+      "note": "수키 기반 알짜 100명 · 1번부터 시작",
       "tone": "blue"
     }
   ],
@@ -477,10 +477,10 @@
     "completed": 759,
     "excluded": 247,
     "discovery": {
-      "total": 350,
-      "done": 250,
-      "next_index": 251,
-      "next_id": "251번"
+      "total": 100,
+      "done": 0,
+      "next_index": 1,
+      "next_id": "1번 (수키 기반 신규 100명)"
     },
     "recent_rounds": [
       {
@@ -501,9 +501,9 @@
     ],
     "next_target": "레이크스박물관 (수집 중)",
     "expansion": {
-      "done_idx": 250,
-      "next_id": "251번",
-      "note": "향이 비서 3차수(226~250번, 15명 완료·8건 제외) 완료 · 다음 251번(4차수) 진행 예정"
+      "done_idx": 0,
+      "next_id": "1번",
+      "note": "수키(sukitravels) 댓글자 기반 알짜 100명 명단으로 전환 · 향이 비서 1번부터 진행 요청"
     }
   },
   "visitors": {
