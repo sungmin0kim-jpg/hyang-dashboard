@@ -323,6 +323,144 @@
   }
   .skeleton { height: 14px; border-radius: 7px; background: var(--card-soft); animation: pulse 1.2s ease-in-out infinite; }
   @keyframes pulse { 0%,100% { opacity: .6 } 50% { opacity: 1 } }
+
+  /* ══ 관리 모드 (Supabase 로그인 후) ═════════════════════════ */
+  .hero-top { row-gap: 10px; }
+  .hero-title { min-width: 0; }
+  .hero-auth { margin-left: auto; display: flex; gap: 8px; align-items: center; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    border: 1px solid var(--line); background: var(--card); color: var(--ink);
+    font: inherit; font-size: 13px; font-weight: 700; line-height: 1.2;
+    padding: 9px 13px; border-radius: 10px; cursor: pointer; text-decoration: none;
+    transition: transform .06s ease, border-color .15s ease, filter .15s ease;
+  }
+  .btn:hover { border-color: var(--ink-faint); }
+  .btn:active { transform: translateY(1px); }
+  .btn:disabled { opacity: .5; cursor: default; }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn.primary:hover { filter: brightness(1.07); }
+  .btn.danger { color: var(--rose); background: var(--rose-soft); border-color: #f0c6cf; }
+  .btn.sm { padding: 6px 10px; font-size: 12px; border-radius: 9px; }
+  @media (prefers-color-scheme: dark) { .btn.danger { border-color: #63202f; } }
+  .btn-ghost {
+    padding: 6px 11px; font-size: 12px; font-weight: 700; color: rgba(255,255,255,.9);
+    background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.22);
+    border-radius: 999px; cursor: pointer; font-family: inherit; white-space: nowrap;
+  }
+  .btn-ghost:hover { background: rgba(255,255,255,.22); }
+
+  .tabbar {
+    display: flex; gap: 4px; margin-top: 16px; padding: 6px;
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 14px; box-shadow: var(--shadow);
+    overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none;
+  }
+  .tabbar::-webkit-scrollbar { display: none; }
+  .tabbar button {
+    flex: 1 0 auto; white-space: nowrap; border: 0; background: transparent;
+    color: var(--ink-soft); font: inherit; font-size: 13px; font-weight: 700;
+    padding: 9px 12px; border-radius: 10px; cursor: pointer;
+  }
+  .tabbar button.is-active { background: var(--accent-soft); color: var(--accent); }
+
+  .field { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+  .field > label { font-size: 11.5px; font-weight: 800; color: var(--ink-faint); letter-spacing: .02em; }
+  .input {
+    font: inherit; font-size: 13.5px; color: var(--ink); background: var(--card-soft);
+    border: 1px solid var(--line); border-radius: 10px; padding: 9px 11px; width: 100%;
+    min-width: 0;
+  }
+  .input:focus { outline: 2px solid var(--accent-soft); outline-offset: 1px; border-color: var(--accent); }
+  textarea.input { min-height: 110px; resize: vertical; line-height: 1.65; }
+  .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  @media (max-width: 560px) { .form-grid { grid-template-columns: minmax(0, 1fr); } }
+
+  .adm-toolbar { display: flex; gap: 10px; align-items: center; justify-content: space-between; flex-wrap: wrap; margin-bottom: 12px; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; }
+  .chip {
+    border: 1px solid var(--line); background: var(--card); color: var(--ink-soft);
+    border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 12.5px;
+    font-weight: 700; cursor: pointer; white-space: nowrap;
+  }
+  .chip.is-active { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+
+  .adm-list { display: flex; flex-direction: column; }
+  .adm-row {
+    display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px;
+    align-items: center; padding: 11px 2px; border-top: 1px dashed var(--line);
+  }
+  .adm-row:first-child { border-top: 0; }
+  .adm-main { min-width: 0; }
+  .adm-title { font-size: 13.5px; font-weight: 700; letter-spacing: -.01em; overflow-wrap: anywhere; line-height: 1.4; }
+  .adm-sub { font-size: 11.5px; color: var(--ink-faint); margin-top: 3px; display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+  .adm-actions { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+  @media (max-width: 560px) {
+    .adm-row { grid-template-columns: minmax(0, 1fr); row-gap: 8px; }
+    .adm-actions { justify-content: flex-start; }
+  }
+  .st-idea { color: var(--violet); background: var(--violet-soft); }
+  .st-draft2 { color: var(--amber); background: var(--amber-soft); }
+  .st-sched { color: var(--blue); background: var(--blue-soft); }
+  .st-pub { color: #0f766e; background: #d9f2ee; }
+  @media (prefers-color-scheme: dark) { .st-pub { color: #6ee7d9; background: #10302d; } }
+  .empty {
+    padding: 22px 8px; text-align: center; font-size: 13px; color: var(--ink-faint);
+  }
+
+  .modal[hidden] { display: none; }
+  .modal {
+    position: fixed; inset: 0; z-index: 60; display: flex; align-items: flex-end;
+    justify-content: center; background: rgba(8, 13, 26, .58); backdrop-filter: blur(2px);
+  }
+  @media (min-width: 721px) { .modal { align-items: center; padding: 24px; } }
+  .modal-box {
+    width: 100%; max-width: 760px; max-height: 92vh; overflow: auto;
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 20px 20px 0 0; padding: 18px;
+    box-shadow: 0 -12px 40px rgba(0,0,0,.28);
+  }
+  @media (min-width: 721px) { .modal-box { border-radius: 20px; box-shadow: var(--shadow); } }
+  .modal-box.narrow { max-width: 430px; }
+  .modal-head { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+  .modal-head h3 { margin: 0; font-size: 16px; font-weight: 800; letter-spacing: -.01em; }
+  .modal-head .x {
+    margin-left: auto; border: 0; background: transparent; color: var(--ink-faint);
+    font-size: 18px; line-height: 1; cursor: pointer; padding: 4px 6px; border-radius: 8px;
+  }
+  .modal-head .x:hover { background: var(--card-soft); color: var(--ink); }
+  .modal-foot { display: flex; gap: 8px; justify-content: flex-end; margin-top: 16px; flex-wrap: wrap; }
+  .note-line { font-size: 11.5px; color: var(--ink-faint); line-height: 1.6; margin: 10px 0 0; word-break: keep-all; }
+
+  .ai-box { margin-top: 14px; padding: 12px; border-radius: 14px; background: var(--card-soft); border: 1px dashed var(--line); }
+  .ai-box .mini-title { margin-bottom: 8px; }
+  .ai-out {
+    margin: 10px 0 0; padding: 10px 12px; border-radius: 10px; background: var(--card);
+    border: 1px solid var(--line); font-size: 12.5px; line-height: 1.7; white-space: pre-wrap;
+    word-break: break-word; max-height: 240px; overflow: auto; font-family: inherit;
+  }
+  .ai-out[hidden] { display: none; }
+  .inline-form { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .inline-form .input { flex: 1 1 120px; width: auto; }
+
+  .day.is-editable { cursor: pointer; border-radius: 12px; transition: background .15s ease; }
+  .day.is-editable:hover { background: var(--card-soft); }
+  .day-add {
+    display: inline-block; margin-top: 5px; padding: 2px 8px; border-radius: 999px;
+    font: inherit; font-size: 10.5px; font-weight: 800; color: var(--accent);
+    background: var(--accent-soft); border: 1px solid transparent; cursor: pointer;
+  }
+  .day-add:hover { border-color: var(--accent); }
+
+  .toast {
+    position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%) translateY(8px);
+    background: #101b33; color: #fff; padding: 10px 16px; border-radius: 12px;
+    font-size: 13px; font-weight: 700; z-index: 90; box-shadow: 0 14px 34px rgba(0,0,0,.35);
+    opacity: 0; pointer-events: none; transition: opacity .18s ease, transform .18s ease;
+    max-width: calc(100vw - 32px); text-align: center;
+  }
+  .toast.is-on { opacity: 1; transform: translateX(-50%) translateY(0); }
+  .toast[hidden] { display: none; }
 </style>
 </head>
 <body>
@@ -331,9 +469,13 @@
   <header class="hero">
     <div class="hero-top">
       <div class="logo">향</div>
-      <div>
+      <div class="hero-title">
         <h1 id="blogName">향뜰리에</h1>
         <p class="sub" id="subtitle">블로그 운영 대시보드</p>
+      </div>
+      <div class="hero-auth">
+        <button type="button" class="btn-ghost" id="loginBtn">관리 로그인</button>
+        <button type="button" class="btn-ghost" id="logoutBtn" hidden>로그아웃</button>
       </div>
     </div>
     <div class="hero-meta">
@@ -345,6 +487,16 @@
   <div id="loadError" class="err" hidden>
     데이터를 불러오지 못했습니다. 잠시 후 새로고침해 주세요. (data.json)
   </div>
+
+  <nav class="tabbar" id="tabbar" hidden aria-label="관리 탭">
+    <button type="button" data-view="dashboard" class="is-active">대시보드</button>
+    <button type="button" data-view="posts">글·일정 관리</button>
+    <button type="button" data-view="backup">백업·복원</button>
+  </nav>
+
+  <div id="adminNotice" class="err" hidden></div>
+
+  <div class="view" id="view-dashboard">
 
   <section>
     <div class="card alarm-card" id="alarmCard">
@@ -412,6 +564,18 @@
         <span class="ico">🔄</span>
         <span id="visitorNote">—</span>
       </div>
+
+      <div id="visitorAdmin" hidden>
+        <hr class="hr" />
+        <div class="mini-title">방문자수 입력</div>
+        <div class="inline-form">
+          <input class="input" type="date" id="visitorDate" aria-label="날짜" />
+          <input class="input" type="number" id="visitorCount" min="0" step="1" inputmode="numeric" placeholder="방문자수" aria-label="방문자수" />
+          <button type="button" class="btn primary" id="visitorSave">저장</button>
+          <button type="button" class="btn" id="visitorReset">새로 입력</button>
+        </div>
+        <div class="adm-list" id="visitorList" style="margin-top:10px"></div>
+      </div>
     </div>
   </section>
 
@@ -423,376 +587,217 @@
     <div class="card"><div class="draft-list" id="drafts"></div></div>
   </section>
 
+  </div><!-- /view-dashboard -->
+
+  <div class="view" id="view-posts" hidden>
+    <div class="section-head">
+      <h2>글·일정 관리</h2>
+      <span class="hint" id="postsAdminHint">—</span>
+    </div>
+    <div class="card">
+      <div class="adm-toolbar">
+        <div class="chips" id="postFilter"></div>
+        <button type="button" class="btn primary" id="newPostBtn">+ 새 글·일정</button>
+      </div>
+      <div class="adm-list" id="postList"></div>
+      <div class="modal-foot" style="justify-content:center">
+        <button type="button" class="btn" id="postMore" hidden>더 보기</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="view" id="view-backup" hidden>
+    <div class="section-head">
+      <h2>백업·복원</h2>
+      <span class="hint">DB 전체를 JSON 한 파일로</span>
+    </div>
+    <div class="card">
+      <p style="font-size:13px;color:var(--ink-soft);margin:0 0 12px;line-height:1.7">
+        글·일정 · 이웃·답방 · 방문자 · AI 이력 · 설정을 한 파일로 내려받습니다.<br />
+        같은 id(방문자는 같은 날짜) 행은 복원할 때 덮어씁니다.
+      </p>
+      <div class="modal-foot" style="justify-content:flex-start;margin-top:0">
+        <button type="button" class="btn primary" id="exportBtn">JSON 내보내기</button>
+        <label class="btn" for="importFile">JSON 복원</label>
+        <input type="file" id="importFile" accept="application/json,.json" hidden />
+      </div>
+      <p class="hint" id="backupInfo" style="margin-top:12px"></p>
+    </div>
+  </div>
+
   <footer>
     <div id="privacyNote">공개 운영 통계만 표시합니다.</div>
     <div style="margin-top:6px"><b>갱신 방법</b> — <code>data.json</code>만 수정해 push하면 이 화면이 자동으로 반영됩니다.</div>
+    <div style="margin-top:4px"><b>관리 모드</b> — <code>관리 로그인</code> 후 글·사진·이웃·방문자 데이터를 직접 고칩니다.</div>
   </footer>
 
 </div>
 
-<script>
-(function () {
-  "use strict";
+<div class="toast" id="toast" hidden></div>
 
-  var STATUS_CLASS = {
-    "예정": "st-planned",
-    "임시저장": "st-draft",
-    "임시저장·서식수정": "st-draft",
-    "방문": "st-visit",
-    "미정": "st-tbd",
-    "발행완료": "st-done"
-  };
+<!-- ── 관리 로그인 모달 ─────────────────────────────────── -->
+<div class="modal" id="loginModal" hidden>
+  <div class="modal-box narrow" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+    <div class="modal-head">
+      <h3 id="loginTitle">관리 로그인</h3>
+      <button type="button" class="x" data-close="loginModal" aria-label="닫기">✕</button>
+    </div>
+    <form id="loginForm" autocomplete="on">
+      <div class="field">
+        <label for="loginEmail">이메일</label>
+        <input class="input" id="loginEmail" type="email" autocomplete="username" required />
+      </div>
+      <div class="field" style="margin-top:10px">
+        <label for="loginPw">비밀번호</label>
+        <input class="input" id="loginPw" type="password" autocomplete="current-password" required />
+      </div>
+      <div class="err" id="loginError" hidden style="margin-top:12px"></div>
+      <p class="note-line">개인 전용 계정으로만 로그인할 수 있습니다. 회원가입은 제공하지 않습니다.</p>
+      <div class="modal-foot">
+        <button type="button" class="btn" data-close="loginModal">닫기</button>
+        <button type="submit" class="btn primary" id="loginSubmit">로그인</button>
+      </div>
+    </form>
+    <div id="loginSetup" hidden>
+      <p class="note-line" style="margin-top:0">
+        아직 Supabase 프로젝트가 연결되지 않았습니다.<br />
+        <code>config.js</code> 의 <code>SUPABASE_URL</code> · <code>SUPABASE_ANON_KEY</code> 를 채우고
+        다시 새로고침해 주세요. (준비 절차는 <code>supabase/schema.sql</code> 상단 주석 참고)
+      </p>
+      <div class="modal-foot">
+        <button type="button" class="btn" data-close="loginModal">닫기</button>
+      </div>
+    </div>
+  </div>
+</div>
 
-  function el(tag, cls, text) {
-    var n = document.createElement(tag);
-    if (cls) n.className = cls;
-    if (text !== undefined && text !== null) n.textContent = text;
-    return n;
-  }
+<!-- ── 발행 계획: 날짜 배정 모달 ─────────────────────────── -->
+<div class="modal" id="assignModal" hidden>
+  <div class="modal-box narrow" role="dialog" aria-modal="true" aria-labelledby="assignTitle">
+    <div class="modal-head">
+      <h3 id="assignTitle">계획</h3>
+      <button type="button" class="x" data-close="assignModal" aria-label="닫기">✕</button>
+    </div>
 
-  function badge(status) {
-    var cls = STATUS_CLASS[status] || "st-tbd";
-    return el("span", "badge " + cls, status);
-  }
+    <div class="field">
+      <label for="assignNewTitle">새 글감·제목 바로 추가</label>
+      <input class="input" id="assignNewTitle" placeholder="예: 성수동 카페 후기" autocomplete="off" />
+    </div>
+    <div class="inline-form" style="margin-top:8px">
+      <select class="input" id="assignNewStatus" style="flex:0 0 110px" aria-label="상태">
+        <option value="scheduled">예약</option>
+        <option value="draft">초안</option>
+        <option value="idea">글감</option>
+      </select>
+      <button type="button" class="btn primary" id="assignAdd">추가하고 배정</button>
+    </div>
 
-  function fmtDateParts(iso) {
-    var p = String(iso).split("-");
-    return { md: Number(p[1]) + "/" + Number(p[2]), ymd: p.join(".") };
-  }
+    <hr class="hr" />
 
-  function renderKpis(list) {
-    var box = document.getElementById("kpis");
-    box.innerHTML = "";
-    (list || []).forEach(function (k) {
-      var c = el("div", "card kpi " + (k.tone || ""));
-      c.appendChild(el("div", "k-label", k.label));
-      var v = el("div", "k-value", k.value);
-      if (k.unit) v.appendChild(el("span", "u", k.unit));
-      c.appendChild(v);
-      if (k.note) c.appendChild(el("div", "k-note", k.note));
-      box.appendChild(c);
-    });
-  }
+    <div class="mini-title">이 날에 배정된 글</div>
+    <div class="adm-list" id="assignCurrent"></div>
 
-  function renderSchedule(days) {
-    var box = document.getElementById("schedule");
-    box.innerHTML = "";
-    (days || []).forEach(function (d) {
-      var row = el("div", "day" + (d.today ? " is-today" : ""));
-      var date = el("div", "day-date");
-      var parts = fmtDateParts(d.date);
-      date.appendChild(el("b", null, parts.md));
-      date.appendChild(document.createTextNode(d.dow + "요일"));
-      if (d.today) date.appendChild(el("span", "today-tag", "오늘"));
-      row.appendChild(date);
+    <div class="mini-title" style="margin-top:16px">글감·초안에서 고르기</div>
+    <div class="adm-list" id="assignCandidates"></div>
+    <p class="note-line" id="assignHint"></p>
+  </div>
+</div>
 
-      var items = el("div", "day-items");
-      (d.items || []).forEach(function (it) {
-        var r = el("div", "row-item");
-        r.appendChild(el("span", "t", it.title));
-        if (it.region) r.appendChild(el("span", "region", it.region));
-        r.appendChild(badge(it.status));
-        if (it.comments) r.appendChild(el("span", "region", "댓글 " + it.comments + "건"));
-        items.appendChild(r);
-        if (it.candidates && it.candidates.length) {
-          var cands = el("div", "cands");
-          it.candidates.forEach(function (c) { cands.appendChild(el("span", "cand", c)); });
-          items.appendChild(cands);
-        }
-      });
-      row.appendChild(items);
-      box.appendChild(row);
-    });
-  }
+<!-- ── 글 편집 모달 ─────────────────────────────────────── -->
+<div class="modal" id="postModal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="postModalTitle">
+    <div class="modal-head">
+      <h3 id="postModalTitle">새 글·일정</h3>
+      <button type="button" class="x" data-close="postModal" aria-label="닫기">✕</button>
+    </div>
 
-  function renderNeighbors(n) {
-    var box = document.getElementById("neighbors");
-    box.innerHTML = "";
-    var disc = n.discovery || {};
-    var pct = disc.total ? Math.round((disc.done / disc.total) * 100) : 0;
+    <div class="form-grid">
+      <div class="field" style="grid-column:1/-1">
+        <label for="pmTitle">제목</label>
+        <input class="input" id="pmTitle" autocomplete="off" />
+      </div>
+      <div class="field">
+        <label for="pmStatus">상태</label>
+        <select class="input" id="pmStatus">
+          <option value="idea">글감</option>
+          <option value="draft">초안</option>
+          <option value="scheduled">예약</option>
+          <option value="published">발행</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="pmScheduled">예약일</label>
+        <input class="input" id="pmScheduled" type="date" />
+      </div>
+      <div class="field">
+        <label for="pmPublished">발행일</label>
+        <input class="input" id="pmPublished" type="datetime-local" />
+      </div>
+      <div class="field">
+        <label for="pmRegion">지역</label>
+        <input class="input" id="pmRegion" placeholder="예: 서울" autocomplete="off" />
+      </div>
+      <div class="field">
+        <label for="pmCategory">분류</label>
+        <input class="input" id="pmCategory" placeholder="예: 호텔·맛집·여행" autocomplete="off" />
+      </div>
+      <div class="field">
+        <label for="pmComments">현재 댓글 수</label>
+        <input class="input" id="pmComments" type="number" min="0" step="1" inputmode="numeric" />
+      </div>
+      <div class="field">
+        <label for="pmReply">답방 상태</label>
+        <select class="input" id="pmReply">
+          <option value="수집중">수집중</option>
+          <option value="답방완료">답방완료</option>
+          <option value="답방제외">답방제외</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="pmBaseline">답방 기준 댓글 수</label>
+        <input class="input" id="pmBaseline" type="number" min="0" step="1" inputmode="numeric" placeholder="비우면 변동 없음" />
+      </div>
+      <div class="field" style="grid-column:1/-1">
+        <label for="pmHashtags">해시태그 (쉼표 또는 공백으로 구분)</label>
+        <input class="input" id="pmHashtags" placeholder="예: 이천맛집, 아기랑, 주차" autocomplete="off" />
+      </div>
+      <div class="field" style="grid-column:1/-1">
+        <label for="pmContent">본문 (Markdown)</label>
+        <textarea class="input" id="pmContent" rows="10"></textarea>
+      </div>
+      <div class="field" style="grid-column:1/-1">
+        <label for="pmNotes">메모</label>
+        <input class="input" id="pmNotes" autocomplete="off" />
+      </div>
+    </div>
 
-    var top = el("div", "prog-top");
-    var big = el("div", "big", String(disc.done || 0));
-    big.appendChild(el("span", null, " / " + (disc.total || 0) + "명"));
-    top.appendChild(big);
-    top.appendChild(el("div", "pct", pct + "%"));
-    box.appendChild(top);
-    box.appendChild(el("div", "mini-title", "신규 이웃 발굴 진행률"));
+    <div class="ai-box">
+      <div class="mini-title">AI 도우미</div>
+      <div class="adm-actions" style="justify-content:flex-start">
+        <button type="button" class="btn sm" data-ai="seo_titles">제목 추천</button>
+        <button type="button" class="btn sm" data-ai="draft_polish">본문 다듬기</button>
+        <button type="button" class="btn sm" data-ai="hashtags">해시태그</button>
+        <button type="button" class="btn sm" data-ai="comment_reply">댓글 답글</button>
+      </div>
+      <div class="field" style="margin-top:10px" id="pmAiCommentWrap" hidden>
+        <label for="pmAiComment">답글 달 댓글 내용</label>
+        <textarea class="input" id="pmAiComment" rows="3" style="min-height:70px"></textarea>
+      </div>
+      <pre class="ai-out" id="pmAiOut" hidden></pre>
+      <div class="adm-actions" id="pmAiActions" style="justify-content:flex-start;margin-top:8px" hidden>
+        <button type="button" class="btn sm" id="pmAiApply">결과 적용</button>
+        <button type="button" class="btn sm" id="pmAiCopy">복사</button>
+      </div>
+    </div>
 
-    var bar = el("div", "bar");
-    var fill = el("i");
-    fill.style.width = pct + "%";
-    bar.appendChild(fill);
-    box.appendChild(bar);
+    <div class="modal-foot">
+      <button type="button" class="btn" data-close="postModal">취소</button>
+      <button type="button" class="btn primary" id="pmSave">저장</button>
+    </div>
+  </div>
+</div>
 
-    var foot = el("div", "prog-foot");
-    foot.appendChild(el("span", null, "다음 " + (disc.next_index || "-") + "번부터"));
-    foot.appendChild(el("span", null, "전체 누적 방문(답방+발굴) " + (n.completed || 0) + "명"));
-    box.appendChild(foot);
-
-    box.appendChild(el("hr", "hr"));
-    box.appendChild(el("div", "mini-title", "최근 답방 마감"));
-
-    (n.recent_rounds || []).forEach(function (r) {
-      var row = el("div", "round");
-      row.appendChild(el("span", "n", r.name));
-      var right = el("span", "c", r.count + "건 · " + r.status);
-      row.appendChild(right);
-      box.appendChild(row);
-    });
-
-    if (n.next_target) {
-      var nt = el("div", "next-target");
-      nt.appendChild(el("span", "lbl", "다음 대상"));
-      nt.appendChild(el("span", "v", n.next_target));
-      box.appendChild(nt);
-    }
-
-    var excl = el("div", "prog-foot");
-    excl.style.marginTop = "10px";
-    excl.appendChild(el("span", null, "업체·스킵 제외 " + (n.excluded || 0) + "건"));
-    box.appendChild(excl);
-  }
-
-  function renderDrafts(d) {
-    var box = document.getElementById("drafts");
-    box.innerHTML = "";
-    (d.recent || []).forEach(function (item) {
-      var row = el("div", "draft");
-      row.appendChild(el("div", "d-time", item.at_label));
-      row.appendChild(el("div", "d-title", item.title));
-      var reg = el("div", "d-region", item.region || "—");
-      row.appendChild(reg);
-      box.appendChild(row);
-    });
-    var hint = document.getElementById("draftHint");
-    if (hint) hint.textContent = "전체 " + d.total + "개 중 최근 " + (d.recent || []).length + "건";
-  }
-
-  function renderChart(v) {
-    var canvas = document.getElementById("visitorChart");
-    var fallback = document.getElementById("chartFallback");
-    var days = (v && v.days) || [];
-    var note = document.getElementById("visitorNote");
-    if (note) note.textContent = (v && v.note) || "";
-
-    if (!days.length) { canvas.parentNode.style.display = "none"; return; }
-
-    var hasChart = typeof window.Chart !== "undefined";
-    if (!hasChart) {
-      canvas.parentNode.style.display = "none";
-      fallback.hidden = false;
-      var max = Math.max.apply(null, days.map(function (d) { return d.count; })) || 1;
-      days.forEach(function (d) {
-        var row = el("div", "cf-row");
-        row.appendChild(el("span", null, d.label));
-        var b = el("div", "cf-bar");
-        var i = el("i");
-        i.style.width = Math.round((d.count / max) * 100) + "%";
-        b.appendChild(i);
-        row.appendChild(b);
-        row.appendChild(el("span", null, d.count + "명"));
-        fallback.appendChild(row);
-      });
-      return;
-    }
-
-    var dark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-    var line = dark ? "#7ee7dc" : "#0f766e";
-    var grid = dark ? "rgba(255,255,255,.08)" : "rgba(16,27,51,.08)";
-    var tick = dark ? "#9aa7c2" : "#6b7794";
-
-    var ctx = canvas.getContext("2d");
-    var grad = ctx.createLinearGradient(0, 0, 0, 230);
-    grad.addColorStop(0, dark ? "rgba(126,231,220,.30)" : "rgba(15,118,110,.18)");
-    grad.addColorStop(1, dark ? "rgba(126,231,220,0)" : "rgba(15,118,110,0)");
-
-    var valueLabels = {
-      id: "valueLabels",
-      afterDatasetsDraw: function (chart) {
-        var c = chart.ctx;
-        var meta = chart.getDatasetMeta(0);
-        c.save();
-        c.font = "700 12px Pretendard, system-ui, sans-serif";
-        c.fillStyle = dark ? "#e8edf9" : "#16203a";
-        c.textAlign = "center";
-        meta.data.forEach(function (pt, i) {
-          var y = chart.config.type === "bar" ? pt.y - 8 : pt.y - 12;
-          c.fillText(days[i].count + "명", pt.x, y);
-        });
-        c.restore();
-      }
-    };
-
-    // 값이 2~3개뿐이면 꺾은선이 과장되므로 막대그래프로 보여준다.
-    var isBar = days.length <= 3;
-
-    new window.Chart(ctx, {
-      type: isBar ? "bar" : "line",
-      data: {
-        labels: days.map(function (d) { return d.label; }),
-        datasets: [{
-          data: days.map(function (d) { return d.count; }),
-          borderColor: line,
-          backgroundColor: isBar ? line : grad,
-          borderWidth: isBar ? 0 : 2.5,
-          borderRadius: isBar ? 10 : 0,
-          barThickness: isBar ? 46 : undefined,
-          maxBarThickness: 60,
-          fill: !isBar,
-          tension: 0.35,
-          pointRadius: 5,
-          pointHoverRadius: 7,
-          pointBackgroundColor: dark ? "#0b1020" : "#ffffff",
-          pointBorderColor: line,
-          pointBorderWidth: 2.5
-        }]
-      },
-      options: {
-        responsive: true,
-        maintainAspectRatio: false,
-        layout: { padding: { top: 26, right: 12, left: 4, bottom: 0 } },
-        plugins: {
-          legend: { display: false },
-          tooltip: {
-            backgroundColor: dark ? "#1c2740" : "#101b33",
-            padding: 10,
-            displayColors: false,
-            callbacks: { label: function (c) { return c.parsed.y + "명"; } }
-          }
-        },
-        scales: {
-          x: {
-            grid: { display: false },
-            ticks: { color: tick, font: { size: 12, weight: "600" } },
-            border: { color: grid }
-          },
-          y: {
-            beginAtZero: isBar,
-            grace: isBar ? "8%" : "18%",
-            grid: { 
-              color: grid, drawTicks: false,
-              display: true
-            },
-            border: { display: false },
-            ticks: { color: tick, font: { size: 11 }, maxTicksLimit: 5 }
-          }
-        }
-      },
-      plugins: [valueLabels]
-    });
-  }
-
-  function renderAlarm(c) {
-    var card = document.getElementById("alarmCard");
-    var icon = document.getElementById("alarmIcon");
-    var title = document.getElementById("alarmTitle");
-    var sub = document.getElementById("alarmSub");
-    var list = document.getElementById("alarmList");
-    if (!c) return;
-
-    var alarms = c.alarms || [];
-    if (c.checked_at) { /* ISO 시각은 checked_label 로 표시 */ }
-
-    if (alarms.length) {
-      card.classList.add("is-on");
-      icon.textContent = "🔔";
-      title.textContent = "새 댓글 " + (c.new_total || 0) + "건 · 답방 대기";
-      sub.textContent = "답방 완료한 글 " + alarms.length + "곳에서 댓글이 늘었습니다 · 최근 확인 " + (c.checked_label || "-");
-      list.hidden = false;
-      list.innerHTML = "";
-      alarms.forEach(function (a) {
-        var row = el("div", "alarm-item");
-        row.appendChild(el("span", "at", "+" + a.delta + " NEW"));
-        row.appendChild(el("span", "tt", a.title));
-        row.appendChild(el("span", "dd", "기록 " + a.prev_comments + " → 현재 " + a.comments));
-        list.appendChild(row);
-      });
-    } else {
-      icon.textContent = "✅";
-      title.textContent = "현재 배치 기준 새 댓글 변동 없음";
-      sub.textContent = "최근 확인 " + (c.checked_label || "-") + " · " + (c.count || 0) + "편 댓글 " + (c.total || 0) + "건 집계";
-      list.hidden = true;
-      list.innerHTML = "";
-    }
-  }
-
-  function renderPosts(list, c) {
-    var box = document.getElementById("posts");
-    box.innerHTML = "";
-    (list || []).forEach(function (p) {
-      var row = el("div", "post" + (p.has_new ? " is-new" : ""));
-      row.appendChild(el("div", "p-date", String(p.date).slice(5).replace("-", "/")));
-
-      var wrap = el("div", "p-titlewrap");
-      wrap.appendChild(el("div", "p-title", p.title));
-      if (p.new_comment_note) {
-        wrap.appendChild(el("div", "p-note" + (p.has_new ? " hot" : ""), p.new_comment_note));
-      }
-      row.appendChild(wrap);
-
-      var meta = el("div", "p-meta");
-      var cmt = el("div", "p-cmt");
-      cmt.appendChild(document.createTextNode(String(p.comments)));
-      cmt.appendChild(el("small", null, "개"));
-      meta.appendChild(cmt);
-
-      var d = el("span", "delta" + (p.delta > 0 ? " up" : (p.delta < 0 ? " down" : "")));
-      if (p.delta > 0) {
-        d.appendChild(document.createTextNode("+" + p.delta + " "));
-        d.appendChild(el("b", "new", "NEW"));
-      } else if (p.delta < 0) {
-        d.textContent = String(p.delta);
-      } else {
-        d.textContent = "–";
-      }
-      meta.appendChild(d);
-
-      meta.appendChild(el("span", "p-status " + (p.reply_status === "수집중" ? "collect" : "done"), p.reply_status));
-      row.appendChild(meta);
-      box.appendChild(row);
-    });
-
-    var hint = document.getElementById("postsHint");
-    if (hint) {
-      var n = (list || []).length;
-      var tot = (list || []).reduce(function (s, p) { return s + (p.comments || 0); }, 0);
-      var nw = (c && c.new_total) || 0;
-      hint.textContent = n + "편 · 총 댓글 " + tot.toLocaleString() + "건" + (nw ? " · NEW " + nw + "건" : "");
-    }
-  }
-
-  function render(data) {
-    var m = data.meta || {};
-    if (m.blog) document.getElementById("blogName").textContent = m.blog;
-    if (m.subtitle) document.getElementById("subtitle").textContent = m.subtitle;
-    if (m.updated_label) document.getElementById("updatedAt").textContent = m.updated_label;
-    if (m.period) document.getElementById("periodPill").textContent = "발행 일정 " + m.period;
-    if (m.privacy_note) document.getElementById("privacyNote").textContent = m.privacy_note;
-
-    var hint = document.getElementById("schedHint");
-    if (hint) hint.textContent = "상태: 발행완료 / 임시저장 / 예정 / 방문 / 미정";
-
-    renderKpis(data.kpis);
-    renderAlarm(data.comments || {});
-    renderSchedule(data.schedule);
-    renderPosts(data.posts_since_1109 || data.posts_since_1112 || [], data.comments || {});
-    renderNeighbors(data.neighbors || {});
-    renderDrafts(data.drafts || {});
-    renderChart(data.visitors || {});
-  }
-
-  fetch("./data.json", { cache: "no-store" })
-    .then(function (r) {
-      if (!r.ok) throw new Error("HTTP " + r.status);
-      return r.json();
-    })
-    .then(render)
-    .catch(function (e) {
-      document.getElementById("loadError").hidden = false;
-      console.error("data.json 로드 실패:", e);
-    });
-})();
-</script>
+<script src="./config.js"></script>
+<script src="./app.js"></script>
 </body>
 </html>
