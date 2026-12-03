@@ -215,6 +215,7 @@
   }
 
   function renderCalendar(box) {
+    box.innerHTML = "";
     var y = state.calYear;
     var m = state.calMonth;
     var today = todayISO();
