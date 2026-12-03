@@ -616,8 +616,12 @@
       .slice()
       .sort(function (a, b) { return String(b.updated_at || "").localeCompare(String(a.updated_at || "")); });
 
-    /* 방문자 (최근 10일) */
-    var vdays = state.visitors.slice(-10).map(function (v) {
+    /* 방문자 (최근 10일 · 오래된 날짜→최신 날짜 순으로 오른쪽이 최근) */
+    var vdays = state.visitors
+      .slice()
+      .sort(function (a, b) { return String(a.stat_date).localeCompare(String(b.stat_date)); })
+      .slice(-10)
+      .map(function (v) {
       var dd = dateOf(v.stat_date);
       return {
         date: String(v.stat_date).slice(0, 10),
