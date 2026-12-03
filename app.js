@@ -503,11 +503,11 @@
 
     if ($("schedHint")) $("schedHint").textContent = "상태: 발행완료 / 임시저장 / 예정 / 글감 / 미정";
 
-    renderKpis(data.kpis);
+    renderKpis((data.kpis || []).filter(function (k) { return k.id !== "kpi-discovery"; }));
     renderAlarm(data.comments || {});
     renderSchedule(data.schedule);
     renderPosts(data.posts_since_1109 || data.posts_since_1112 || [], data.comments || {});
-    renderNeighbors(data.neighbors || {});
+    if ($("neighbors")) renderNeighbors(data.neighbors || {});
     renderDrafts(data.drafts || {});
     renderChart(data.visitors || {});
   }
@@ -675,13 +675,6 @@
           unit: "건",
           note: "답방 대상에서 제외",
           tone: "slate"
-        },
-        {
-          label: "신규 이웃 발굴",
-          value: String(discDone),
-          unit: "/" + discTotal,
-          note: settings.discovery_note || "data.json 배치 기준",
-          tone: "blue"
         }
       ],
       comments: {
