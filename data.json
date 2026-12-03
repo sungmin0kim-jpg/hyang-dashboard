@@ -2,35 +2,35 @@
   "meta": {
     "blog": "향뜰리에",
     "subtitle": "블로그 운영 대시보드",
-    "period": "2026-12-01 ~ 2026-12-08",
+    "period": "2026-12-02 ~ 2026-12-09",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-02T21:17:21+09:00",
-    "updated_label": "2026-12-02 21:17",
+    "updated_at": "2026-12-03T09:04:17+09:00",
+    "updated_label": "2026-12-03 09:04",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
     {
       "id": "kpi-posts",
       "label": "11/9 이후 발행",
-      "value": "24",
+      "value": "25",
       "unit": "편",
-      "note": "최근 발행 12/02",
+      "note": "최근 발행 12/03",
       "tone": "indigo"
     },
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "1,668",
+      "value": "1,710",
       "unit": "개",
-      "note": "24편 합계 · 평균 69.5",
+      "note": "25편 합계 · 평균 68.4",
       "tone": "teal"
     },
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+1",
+      "value": "+2",
       "unit": "건",
-      "note": "답방 완료 글 1곳에서 증가",
+      "note": "답방 완료 글 2곳에서 증가",
       "tone": "rose"
     },
     {
@@ -59,14 +59,14 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-02T21:17:21+09:00",
-    "checked_label": "2026-12-02 21:17",
+    "checked_at": "2026-12-03T09:04:17+09:00",
+    "checked_label": "2026-12-03 09:04",
     "baseline": false,
-    "count": 24,
-    "total": 1668,
-    "avg": 69.5,
-    "new_total": 1,
-    "new_posts": 1,
+    "count": 25,
+    "total": 1710,
+    "avg": 68.4,
+    "new_total": 2,
+    "new_posts": 2,
     "alarms": [
       {
         "date": "2026-11-29",
@@ -79,126 +79,132 @@
         "new_comment_note": "기록 112건 → 현재 113건 · 새 댓글 1건",
         "reply_baseline": 112,
         "baseline": true
+      },
+      {
+        "date": "2026-11-26",
+        "title": "비스타 워커힐 더뷔페 후기｜2026 11월·12월 가격·할인·주차·한강뷰·아기랑 메뉴 총정리",
+        "comments": 108,
+        "prev_comments": 107,
+        "delta": 1,
+        "has_new": true,
+        "reply_status": "답방완료",
+        "new_comment_note": "기록 107건 → 현재 108건 · 새 댓글 1건",
+        "reply_baseline": 107,
+        "baseline": true
       }
     ]
   },
   "schedule": [
     {
-      "date": "2026-12-01",
-      "dow": "화",
-      "today": false,
-      "items": [
-        {
-          "title": "여의도 팔팔미담",
-          "region": "서울",
-          "status": "발행완료",
-          "comments": 86,
-          "note": "답방 완료 (86건)"
-        }
-      ]
-    },
-    {
       "date": "2026-12-02",
       "dow": "수",
-      "today": true,
+      "today": false,
       "items": [
         {
           "title": "레이크스 박물관",
           "region": "네덜란드",
           "status": "발행완료",
-          "comments": 55,
-          "note": "오늘 발행 완료 · 댓글 55건 수집 중"
+          "comments": 124,
+          "note": "댓글 124건 수집 중"
         }
       ]
     },
     {
       "date": "2026-12-03",
       "dow": "목",
+      "today": true,
       "items": [
         {
-          "title": "체험단 리뷰 (예비 · 미정)",
-          "region": "미정",
-          "status": "미정"
+          "title": "이천 면사부 체험단 후기",
+          "region": "이천",
+          "status": "발행완료",
+          "comments": 10,
+          "note": "오늘 발행 완료 · 댓글 10건 수집 중"
         }
-      ],
-      "today": false
+      ]
     },
     {
       "date": "2026-12-04",
       "dow": "금",
+      "today": false,
       "items": [
         {
           "title": "MOCO 미술관",
           "region": "네덜란드",
           "status": "임시저장"
         }
-      ],
-      "today": false
+      ]
     },
     {
       "date": "2026-12-05",
       "dow": "토",
+      "today": false,
       "items": [
         {
           "title": "아니다 파르크",
           "region": "서울",
           "status": "임시저장"
         }
-      ],
-      "today": false
+      ]
     },
     {
       "date": "2026-12-06",
       "dow": "일",
+      "today": false,
       "items": [
         {
           "title": "베이징 1day 코스",
           "region": "중국",
           "status": "임시저장"
         }
-      ],
-      "today": false
+      ]
     },
     {
       "date": "2026-12-07",
       "dow": "월",
+      "today": false,
       "items": [
         {
           "title": "신세계 남산 · 트웰브 남산점",
           "region": "서울",
           "status": "임시저장"
         }
-      ],
-      "today": false
+      ]
     },
     {
       "date": "2026-12-08",
       "dow": "화",
+      "today": false,
       "items": [
         {
           "title": "미정 (임시저장 대기 글 중 선택)",
           "region": "미정",
           "status": "미정"
         }
-      ],
-      "today": false
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "dow": "수",
+      "today": false,
+      "items": [
+        {
+          "title": "미정 (임시저장 대기 글 중 선택)",
+          "region": "미정",
+          "status": "미정"
+        }
+      ]
     }
   ],
   "drafts": {
-    "total": 33,
-    "recent_count": 7,
+    "total": 32,
+    "recent_count": 6,
     "recent": [
       {
         "title": "분당 스시야 디너 후기",
         "at": "2026-12-02T06:36",
         "at_label": "12/02 06:36",
         "region": "분당"
-      },
-      {
-        "title": "이천 면사부 체험단 후기",
-        "at": "2026-12-02T02:54",
-        "at_label": "12/02 02:54",
-        "region": "이천"
       },
       {
         "title": "신세계 남산 · 트웰브 남산점",
@@ -286,34 +292,51 @@
         "date": "2026-12-01",
         "label": "12/01 (화)",
         "count": 486
+      },
+      {
+        "date": "2026-12-02",
+        "label": "12/02 (수)",
+        "count": 501
       }
     ],
     "note": "방문자수는 매일 배치로 갱신됩니다. data.json만 고쳐 push하면 이 화면이 자동으로 반영됩니다."
   },
   "posts_since_1109": [
     {
-      "date": "2026-12-02",
-      "title": "암스테르담 레이크스박물관 관람 후기 | 렘브란트 야경, 반 고흐 자화상, 관람 포인트 총정리",
-      "comments": 96,
-      "prev_comments": 61,
-      "delta": 35,
+      "date": "2026-12-03",
+      "title": "이천하이닉스맛집 면사부 하이닉스직영점 후기｜자가생면·직화불고기·만두",
+      "comments": 10,
+      "prev_comments": 10,
+      "delta": 0,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 96건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 10건 쌓이는 중",
+      "reply_baseline": null,
+      "baseline": false
+    },
+    {
+      "date": "2026-12-02",
+      "title": "암스테르담 레이크스박물관 관람 후기 | 렘브란트 야경, 반 고흐 자화상, 관람 포인트 총정리",
+      "comments": 124,
+      "prev_comments": 96,
+      "delta": 28,
+      "has_new": false,
+      "reply_status": "수집중",
+      "new_comment_note": "답방 전 — 댓글 124건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
     {
       "date": "2026-12-01",
       "title": "여의도 국회의사당역 맛집 팔팔미담 여의도점 솥밥 후기｜2026 메뉴 가격·백명란 미나리·문어 전복내장·주차 총정리",
-      "comments": 90,
+      "comments": 93,
       "prev_comments": 90,
-      "delta": 0,
+      "delta": 3,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 90건 쌓이는 중",
-      "reply_baseline": null,
-      "baseline": false
+      "new_comment_note": "답방 전 — 댓글 93건 쌓이는 중",
+      "reply_baseline": 93,
+      "baseline": true
     },
     {
       "date": "2026-11-30",
@@ -354,12 +377,12 @@
     {
       "date": "2026-11-26",
       "title": "비스타 워커힐 더뷔페 후기｜2026 11월·12월 가격·할인·주차·한강뷰·아기랑 메뉴 총정리",
-      "comments": 107,
+      "comments": 108,
       "prev_comments": 107,
-      "delta": 0,
-      "has_new": false,
+      "delta": 1,
+      "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 107건 유지 — 새 댓글 없음",
+      "new_comment_note": "기록 107건 → 현재 108건 · 새 댓글 1건",
       "reply_baseline": 107,
       "baseline": true
     },
@@ -433,7 +456,7 @@
       "reply_status": "답방완료",
       "new_comment_note": "기록 48건 유지 — 새 댓글 없음",
       "reply_baseline": 48,
-      "baseline": false
+      "baseline": true
     },
     {
       "date": "2026-11-20",
@@ -457,7 +480,7 @@
       "reply_status": "답방완료",
       "new_comment_note": "기록 46건 유지 — 새 댓글 없음",
       "reply_baseline": 46,
-      "baseline": false
+      "baseline": true
     },
     {
       "date": "2026-11-18",
@@ -481,7 +504,7 @@
       "reply_status": "답방완료",
       "new_comment_note": "기록 62건 유지 — 새 댓글 없음",
       "reply_baseline": 62,
-      "baseline": false
+      "baseline": true
     },
     {
       "date": "2026-11-16",
@@ -541,7 +564,7 @@
       "reply_status": "답방완료",
       "new_comment_note": "기록 32건 유지 — 새 댓글 없음",
       "reply_baseline": 32,
-      "baseline": false
+      "baseline": true
     },
     {
       "date": "2026-11-11",
@@ -553,7 +576,7 @@
       "reply_status": "답방완료",
       "new_comment_note": "기록 18건 유지 — 새 댓글 없음",
       "reply_baseline": 18,
-      "baseline": false
+      "baseline": true
     },
     {
       "date": "2026-11-10",
@@ -565,7 +588,7 @@
       "reply_status": "답방완료",
       "new_comment_note": "기록 11건 유지 — 새 댓글 없음",
       "reply_baseline": 11,
-      "baseline": false
+      "baseline": true
     },
     {
       "date": "2026-11-09",
@@ -577,7 +600,7 @@
       "reply_status": "답방완료",
       "new_comment_note": "기록 3건 유지 — 새 댓글 없음",
       "reply_baseline": 3,
-      "baseline": false
+      "baseline": true
     }
   ]
 }
