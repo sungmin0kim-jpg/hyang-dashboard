@@ -186,6 +186,77 @@
     .st-done { color: #6ee7d9; background: #10302d; }
   }
 
+  /* ── calendar view ──────────────────── */
+  .sched-head-left { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .sched-tabs {
+    display: inline-flex; padding: 2px; border-radius: 999px;
+    background: var(--card-soft); border: 1px solid var(--line);
+  }
+  .sched-tab {
+    border: 0; background: transparent; color: var(--ink-soft);
+    font: inherit; font-size: 12px; font-weight: 700; padding: 4px 10px;
+    border-radius: 999px; cursor: pointer;
+  }
+  .sched-tab.is-active { background: var(--card); color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .cal-head {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 10px; margin-bottom: 12px; flex-wrap: wrap;
+  }
+  .cal-title { font-size: 16px; font-weight: 800; letter-spacing: -.02em; }
+  .cal-nav { display: flex; align-items: center; gap: 6px; }
+  .cal-btn {
+    border: 1px solid var(--line); background: var(--card-soft); color: var(--ink);
+    font: inherit; font-size: 12.5px; font-weight: 700; padding: 5px 10px;
+    border-radius: 9px; cursor: pointer;
+  }
+  .cal-btn:hover { border-color: var(--ink-faint); }
+  .cal-legend { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 11.5px; color: var(--ink-soft); }
+  .cal-legend-dot { display: inline-flex; align-items: center; gap: 4px; }
+  .cal-legend-dot i { width: 7px; height: 7px; border-radius: 50%; display: inline-block; }
+  .cal-grid {
+    display: grid; grid-template-columns: repeat(7, minmax(0, 1fr));
+    border-top: 1px solid var(--line); border-left: 1px solid var(--line);
+    border-radius: 12px; overflow: hidden;
+  }
+  .cal-dow {
+    padding: 8px 6px; text-align: center; font-size: 11.5px; font-weight: 700;
+    color: var(--ink-soft); background: var(--card-soft);
+    border-right: 1px solid var(--line); border-bottom: 1px solid var(--line);
+  }
+  .cal-dow.is-sun { color: var(--rose); }
+  .cal-dow.is-sat { color: var(--blue); }
+  .cal-cell {
+    min-height: 92px; padding: 6px; background: var(--card);
+    border-right: 1px solid var(--line); border-bottom: 1px solid var(--line);
+    display: flex; flex-direction: column; gap: 4px; min-width: 0;
+  }
+  .cal-cell.is-other { background: var(--card-soft); opacity: .55; }
+  .cal-cell.is-today { background: rgba(15, 118, 110, .06); box-shadow: inset 0 0 0 1.5px var(--accent); }
+  .cal-cell.is-editable { cursor: pointer; }
+  .cal-cell.is-editable:hover { background: var(--card-soft); }
+  .cal-cell-top { display: flex; align-items: center; justify-content: space-between; gap: 4px; }
+  .cal-daynum { font-size: 12px; font-weight: 700; color: var(--ink-soft); }
+  .cal-cell.is-sun .cal-daynum { color: var(--rose); }
+  .cal-cell.is-sat .cal-daynum { color: var(--blue); }
+  .cal-cell.is-today .cal-daynum {
+    color: #fff; background: var(--accent); padding: 1px 6px; border-radius: 999px; font-size: 11px;
+  }
+  .cal-add-hint { font-size: 11px; color: var(--ink-faint); opacity: 0; font-weight: 700; }
+  .cal-cell.is-editable:hover .cal-add-hint { opacity: 1; }
+  .cal-chips { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+  .cal-chip {
+    display: flex; align-items: center; gap: 4px;
+    font-size: 11px; font-weight: 600; line-height: 1.25;
+    padding: 3px 6px; border-radius: 6px;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .cal-chip-t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+  @media (max-width: 680px) {
+    .cal-cell { min-height: 70px; padding: 4px 3px; gap: 3px; }
+    .cal-daynum { font-size: 11px; }
+    .cal-chip { font-size: 10px; padding: 2px 4px; border-radius: 4px; }
+  }
+
   /* ── comment alarm ───────────────────── */
   .alarm-card { display: flex; flex-direction: column; gap: 12px; }
   .alarm-main { display: flex; align-items: flex-start; gap: 12px; }
@@ -525,7 +596,13 @@
 
   <section>
     <div class="section-head">
-      <h2>주간 발행 일정</h2>
+      <div class="sched-head-left">
+        <h2>발행 일정</h2>
+        <div class="sched-tabs" id="schedTabs" role="tablist" aria-label="일정 보기 방식">
+          <button type="button" class="sched-tab is-active" data-sched-view="calendar">달력</button>
+          <button type="button" class="sched-tab" data-sched-view="week">주간</button>
+        </div>
+      </div>
       <span class="hint" id="schedHint">—</span>
     </div>
     <div class="card"><div class="sched" id="schedule"></div></div>

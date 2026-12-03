@@ -46,6 +46,9 @@
     session: null,
     admin: false,
     view: "dashboard",
+    schedView: "calendar",
+    calYear: new Date().getFullYear(),
+    calMonth: new Date().getMonth(),
     staticData: null,
     posts: [],
     visitors: [],
@@ -175,10 +178,159 @@
     });
   }
 
+  function itemsForCalendarDate(isoDate) {
+    if (state.admin) {
+      var order = { published: 0, scheduled: 1, draft: 2, idea: 3 };
+      return (state.posts || [])
+        .filter(function (p) { return postDate(p) === isoDate; })
+        .slice()
+        .sort(function (a, b) {
+          return (order[a.status] === undefined ? 9 : order[a.status]) - (order[b.status] === undefined ? 9 : order[b.status]);
+        })
+        .map(function (p) {
+          return {
+            title: p.title || "(제목 없음)",
+            region: p.region || "",
+            status: SCHED_LABEL[p.status] || "미정",
+            comments: p.status === "published" ? num(p.comment_count) : 0
+          };
+        });
+    }
+    var st = state.staticData || {};
+    var map = {};
+    var out = [];
+    (st.schedule || []).forEach(function (d) {
+      if (d.date !== isoDate) return;
+      (d.items || []).forEach(function (it) {
+        if (!it || it.status === "미정") return;
+        map[it.title] = true;
+        out.push(it);
+      });
+    });
+    (st.posts_since_1109 || st.posts_since_1112 || []).forEach(function (p) {
+      if (p.date !== isoDate || map[p.title]) return;
+      out.push({ title: p.title, region: p.region || "", status: "발행완료", comments: num(p.comments) });
+    });
+    return out;
+  }
+
+  function renderCalendar(box) {
+    var y = state.calYear;
+    var m = state.calMonth;
+    var today = todayISO();
+
+    var head = el("div", "cal-head");
+    var nav = el("div", "cal-nav");
+    var prevBtn = el("button", "cal-btn", "‹");
+    prevBtn.type = "button";
+    prevBtn.setAttribute("aria-label", "이전 달");
+    prevBtn.addEventListener("click", function () {
+      if (state.calMonth === 0) { state.calYear -= 1; state.calMonth = 11; }
+      else { state.calMonth -= 1; }
+      renderCalendar(box);
+    });
+
+    var title = el("span", "cal-title", y + "년 " + (m + 1) + "월");
+
+    var nextBtn = el("button", "cal-btn", "›");
+    nextBtn.type = "button";
+    nextBtn.setAttribute("aria-label", "다음 달");
+    nextBtn.addEventListener("click", function () {
+      if (state.calMonth === 11) { state.calYear += 1; state.calMonth = 0; }
+      else { state.calMonth += 1; }
+      renderCalendar(box);
+    });
+
+    var todayBtn = el("button", "cal-btn", "오늘");
+    todayBtn.type = "button";
+    todayBtn.addEventListener("click", function () {
+      var now = new Date();
+      state.calYear = now.getFullYear();
+      state.calMonth = now.getMonth();
+      renderCalendar(box);
+    });
+
+    nav.appendChild(prevBtn);
+    nav.appendChild(title);
+    nav.appendChild(nextBtn);
+    nav.appendChild(todayBtn);
+    head.appendChild(nav);
+
+    var legend = el("div", "cal-legend");
+    [
+      { label: "발행완료", color: "#0f766e" },
+      { label: "예정", color: "var(--blue)" },
+      { label: "임시저장", color: "var(--amber)" },
+      { label: "글감", color: "var(--violet)" }
+    ].forEach(function (lg) {
+      var sp = el("span", "cal-legend-dot");
+      var dot = document.createElement("i");
+      dot.style.background = lg.color;
+      sp.appendChild(dot);
+      sp.appendChild(document.createTextNode(lg.label));
+      legend.appendChild(sp);
+    });
+    head.appendChild(legend);
+    box.appendChild(head);
+
+    var grid = el("div", "cal-grid");
+    DOW.forEach(function (d, idx) {
+      var cls = "cal-dow" + (idx === 0 ? " is-sun" : idx === 6 ? " is-sat" : "");
+      grid.appendChild(el("div", cls, d));
+    });
+
+    var firstDow = new Date(y, m, 1).getDay();
+    var daysInMonth = new Date(y, m + 1, 0).getDate();
+    var totalCells = Math.ceil((firstDow + daysInMonth) / 7) * 7;
+    var startDate = new Date(y, m, 1 - firstDow);
+
+    for (var i = 0; i < totalCells; i++) {
+      (function (offset) {
+        var cur = new Date(startDate.getFullYear(), startDate.getMonth(), startDate.getDate() + offset);
+        var iso = isoOf(cur);
+        var dow = cur.getDay();
+        var isOther = cur.getMonth() !== m;
+        var cls = "cal-cell"
+          + (isOther ? " is-other" : "")
+          + (iso === today ? " is-today" : "")
+          + (dow === 0 ? " is-sun" : dow === 6 ? " is-sat" : "")
+          + (state.admin ? " is-editable" : "");
+
+        var cell = el("div", cls);
+        var top = el("div", "cal-cell-top");
+        top.appendChild(el("span", "cal-daynum", String(cur.getDate())));
+        if (state.admin) top.appendChild(el("span", "cal-add-hint", "+"));
+        cell.appendChild(top);
+
+        var items = itemsForCalendarDate(iso);
+        if (items.length) {
+          var chips = el("div", "cal-chips");
+          items.forEach(function (it) {
+            var chip = el("div", "cal-chip " + (STATUS_CLASS[it.status] || "st-tbd"));
+            chip.title = "[" + it.status + "] " + it.title + (it.comments ? " (댓글 " + it.comments + "건)" : "");
+            chip.appendChild(el("span", "cal-chip-t", it.title));
+            chips.appendChild(chip);
+          });
+          cell.appendChild(chips);
+        }
+
+        if (state.admin) {
+          cell.addEventListener("click", function () { openAssign(iso); });
+        }
+        grid.appendChild(cell);
+      })(i);
+    }
+    box.appendChild(grid);
+  }
+
   function renderSchedule(days) {
     var box = $("schedule");
     if (!box) return;
     box.innerHTML = "";
+    if (state.schedView === "calendar") {
+      renderCalendar(box);
+      return;
+    }
     (days || []).forEach(function (d) {
       var row = el("div", "day" + (d.today ? " is-today" : ""));
       var date = el("div", "day-date");
@@ -1586,6 +1738,21 @@
         if (open) closeModal(open.id);
       }
     });
+
+    /* 일정 달력/주간 전환 */
+    var schedTabs = $("schedTabs");
+    if (schedTabs) {
+      schedTabs.querySelectorAll("[data-sched-view]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          state.schedView = btn.getAttribute("data-sched-view") || "calendar";
+          schedTabs.querySelectorAll("[data-sched-view]").forEach(function (b) {
+            b.classList.toggle("is-active", b === btn);
+          });
+          if (state.admin) renderAllAdmin();
+          else if (state.staticData) renderDashboard(state.staticData);
+        });
+      });
+    }
 
     /* 로그인 */
     var loginBtn = $("loginBtn");
