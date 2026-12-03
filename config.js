@@ -15,6 +15,6 @@
 // ============================================================================
 
 window.HYANG_CONFIG = {
-  SUPABASE_URL: "",
-  SUPABASE_ANON_KEY: ""
+  SUPABASE_URL: "https://lhiuqbpocfsmlzeakbbp.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_IDlSfDiBZa5vBM74Tauh_g_CsHzi4Vw"
 };
