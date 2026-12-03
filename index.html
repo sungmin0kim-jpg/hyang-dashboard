@@ -324,6 +324,9 @@
   .skeleton { height: 14px; border-radius: 7px; background: var(--card-soft); animation: pulse 1.2s ease-in-out infinite; }
   @keyframes pulse { 0%,100% { opacity: .6 } 50% { opacity: 1 } }
 
+  /* hidden 속성이 display 를 지정한 클래스(.tabbar·.btn·.field 등)에 지지 않도록 */
+  [hidden] { display: none !important; }
+
   /* ══ 관리 모드 (Supabase 로그인 후) ═════════════════════════ */
   .hero-top { row-gap: 10px; }
   .hero-title { min-width: 0; }
