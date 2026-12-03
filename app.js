@@ -532,7 +532,11 @@
 
   /* ═══════════════════════ DB → 대시보드 뷰모델 ═══════════════════════ */
   function postDate(p) {
-    if (p.published_at) return String(p.published_at).slice(0, 10);
+    /* published_at 은 UTC 로 내려오므로 브라우저(한국) 기준 날짜로 바꿔 쓴다. */
+    if (p.published_at) {
+      var d = new Date(p.published_at);
+      if (!isNaN(d.getTime())) return isoOf(d);
+    }
     if (p.scheduled_date) return String(p.scheduled_date).slice(0, 10);
     return null;
   }
