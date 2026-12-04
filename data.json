@@ -2,33 +2,33 @@
   "meta": {
     "blog": "향뜰리에",
     "subtitle": "블로그 운영 대시보드",
-    "period": "2026-12-02 ~ 2026-12-09",
+    "period": "2026-12-03 ~ 2026-12-10",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-03T15:03:24+09:00",
-    "updated_label": "2026-12-03 15:03",
+    "updated_at": "2026-12-04T09:04:24+09:00",
+    "updated_label": "2026-12-04 09:04",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
     {
       "id": "kpi-posts",
       "label": "11/9 이후 발행",
-      "value": "25",
+      "value": "26",
       "unit": "편",
-      "note": "최근 발행 12/03",
+      "note": "최근 발행 12/04",
       "tone": "indigo"
     },
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "1,757",
+      "value": "1,836",
       "unit": "개",
-      "note": "25편 합계 · 평균 70.3",
+      "note": "26편 합계 · 평균 70.6",
       "tone": "teal"
     },
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+7",
+      "value": "+10",
       "unit": "건",
       "note": "답방 완료 글 5곳에서 증가",
       "tone": "rose"
@@ -59,36 +59,36 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-03T15:03:24+09:00",
-    "checked_label": "2026-12-03 15:03",
+    "checked_at": "2026-12-04T09:04:24+09:00",
+    "checked_label": "2026-12-04 09:04",
     "baseline": false,
-    "count": 25,
-    "total": 1757,
-    "avg": 70.3,
-    "new_total": 7,
+    "count": 26,
+    "total": 1836,
+    "avg": 70.6,
+    "new_total": 10,
     "new_posts": 5,
     "alarms": [
       {
         "date": "2026-11-30",
         "title": "잔세스칸스 여행 코스 | 풍차마을, 치즈 농장, 나막신, 잔담 레고호텔 총정리",
-        "comments": 147,
+        "comments": 149,
         "prev_comments": 145,
-        "delta": 2,
+        "delta": 4,
         "has_new": true,
         "reply_status": "답방완료",
-        "new_comment_note": "기록 145건 → 현재 147건 · 새 댓글 2건",
+        "new_comment_note": "기록 145건 → 현재 149건 · 새 댓글 4건",
         "reply_baseline": 145,
         "baseline": true
       },
       {
         "date": "2026-11-29",
         "title": "서울 신라호텔 아리아께 아기랑 런치 후기｜2026 가격·예약 보증금·주차·룸 총정리",
-        "comments": 114,
+        "comments": 115,
         "prev_comments": 112,
-        "delta": 2,
+        "delta": 3,
         "has_new": true,
         "reply_status": "답방완료",
-        "new_comment_note": "기록 112건 → 현재 114건 · 새 댓글 2건",
+        "new_comment_note": "기록 112건 → 현재 115건 · 새 댓글 3건",
         "reply_baseline": 112,
         "baseline": true
       },
@@ -132,42 +132,30 @@
   },
   "schedule": [
     {
-      "date": "2026-12-02",
-      "dow": "수",
-      "today": false,
-      "items": [
-        {
-          "title": "레이크스 박물관",
-          "region": "네덜란드",
-          "status": "발행완료",
-          "comments": 124,
-          "note": "댓글 124건 수집 중"
-        }
-      ]
-    },
-    {
       "date": "2026-12-03",
       "dow": "목",
-      "today": true,
+      "today": false,
       "items": [
         {
           "title": "이천 면사부 체험단 후기",
           "region": "이천",
           "status": "발행완료",
-          "comments": 10,
-          "note": "오늘 발행 완료 · 댓글 10건 수집 중"
+          "comments": 101,
+          "note": "댓글 101건 수집 중"
         }
       ]
     },
     {
       "date": "2026-12-04",
       "dow": "금",
-      "today": false,
+      "today": true,
       "items": [
         {
           "title": "MOCO 미술관",
           "region": "네덜란드",
-          "status": "임시저장"
+          "status": "발행완료",
+          "comments": 3,
+          "note": "오늘 발행 완료 · 댓글 3건 수집 중"
         }
       ]
     },
@@ -222,6 +210,18 @@
     {
       "date": "2026-12-09",
       "dow": "수",
+      "today": false,
+      "items": [
+        {
+          "title": "미정 (임시저장 대기 글 중 선택)",
+          "region": "미정",
+          "status": "미정"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "dow": "목",
       "today": false,
       "items": [
         {
@@ -333,33 +333,50 @@
         "date": "2026-12-02",
         "label": "12/02 (수)",
         "count": 501
+      },
+      {
+        "date": "2026-12-03",
+        "label": "12/03 (목)",
+        "count": 464
       }
     ],
     "note": "방문자수는 매일 배치로 갱신됩니다. data.json만 고쳐 push하면 이 화면이 자동으로 반영됩니다."
   },
   "posts_since_1109": [
     {
-      "date": "2026-12-03",
-      "title": "이천하이닉스맛집 면사부 하이닉스직영점 후기｜자가생면·직화불고기·만두",
-      "comments": 41,
-      "prev_comments": 24,
-      "delta": 17,
+      "date": "2026-12-04",
+      "title": "암스테르담 MOCO 현대미술관 | 뱅크시, 쿠사마 야요이, 다니엘 아르샴 전시 후기",
+      "comments": 3,
+      "prev_comments": 3,
+      "delta": 0,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 41건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 3건 쌓이는 중",
+      "reply_baseline": null,
+      "baseline": false
+    },
+    {
+      "date": "2026-12-03",
+      "title": "이천하이닉스맛집 면사부 하이닉스직영점 후기｜자가생면·직화불고기·만두",
+      "comments": 101,
+      "prev_comments": 41,
+      "delta": 60,
+      "has_new": false,
+      "reply_status": "수집중",
+      "new_comment_note": "답방 전 — 댓글 101건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
     {
       "date": "2026-12-02",
       "title": "암스테르담 레이크스박물관 관람 후기 | 렘브란트 야경, 반 고흐 자화상, 관람 포인트 총정리",
-      "comments": 134,
-      "prev_comments": 129,
-      "delta": 5,
+      "comments": 147,
+      "prev_comments": 134,
+      "delta": 13,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 134건 쌓이는 중",
-      "reply_baseline": null,
+      "new_comment_note": "답방 전 — 댓글 147건 쌓이는 중",
+      "reply_baseline": 147,
       "baseline": true
     },
     {
@@ -377,24 +394,24 @@
     {
       "date": "2026-11-30",
       "title": "잔세스칸스 여행 코스 | 풍차마을, 치즈 농장, 나막신, 잔담 레고호텔 총정리",
-      "comments": 147,
+      "comments": 149,
       "prev_comments": 145,
-      "delta": 2,
+      "delta": 4,
       "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 145건 → 현재 147건 · 새 댓글 2건",
+      "new_comment_note": "기록 145건 → 현재 149건 · 새 댓글 4건",
       "reply_baseline": 145,
       "baseline": true
     },
     {
       "date": "2026-11-29",
       "title": "서울 신라호텔 아리아께 아기랑 런치 후기｜2026 가격·예약 보증금·주차·룸 총정리",
-      "comments": 114,
+      "comments": 115,
       "prev_comments": 112,
-      "delta": 2,
+      "delta": 3,
       "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 112건 → 현재 114건 · 새 댓글 2건",
+      "new_comment_note": "기록 112건 → 현재 115건 · 새 댓글 3건",
       "reply_baseline": 112,
       "baseline": true
     },
