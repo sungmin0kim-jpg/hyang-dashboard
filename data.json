@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-03 ~ 2026-12-10",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-04T16:03:27+09:00",
-    "updated_label": "2026-12-04 16:03",
+    "updated_at": "2026-12-04T17:03:49+09:00",
+    "updated_label": "2026-12-04 17:03",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,15 +20,15 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "1,901",
+      "value": "1,910",
       "unit": "개",
-      "note": "26편 합계 · 평균 73.1",
+      "note": "26편 합계 · 평균 73.5",
       "tone": "teal"
     },
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+11",
+      "value": "+12",
       "unit": "건",
       "note": "답방 완료 글 5곳에서 증가",
       "tone": "rose"
@@ -59,13 +59,13 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-04T16:03:27+09:00",
-    "checked_label": "2026-12-04 16:03",
+    "checked_at": "2026-12-04T17:03:49+09:00",
+    "checked_label": "2026-12-04 17:03",
     "baseline": false,
     "count": 26,
-    "total": 1901,
-    "avg": 73.1,
-    "new_total": 11,
+    "total": 1910,
+    "avg": 73.5,
+    "new_total": 12,
     "new_posts": 5,
     "alarms": [
       {
@@ -95,12 +95,12 @@
       {
         "date": "2026-11-28",
         "title": "암스테르담 핫플 4곳 | 아약스 아레나 투어, 하이네켄 익스피리언스, 카페 알토, 칸니발 로얄 총정리",
-        "comments": 83,
+        "comments": 84,
         "prev_comments": 82,
-        "delta": 1,
+        "delta": 2,
         "has_new": true,
         "reply_status": "답방완료",
-        "new_comment_note": "기록 82건 → 현재 83건 · 새 댓글 1건",
+        "new_comment_note": "기록 82건 → 현재 84건 · 새 댓글 2건",
         "reply_baseline": 82,
         "baseline": true
       },
@@ -346,24 +346,24 @@
     {
       "date": "2026-12-04",
       "title": "암스테르담 MOCO 현대미술관 | 뱅크시, 쿠사마 야요이, 다니엘 아르샴 전시 후기",
-      "comments": 67,
-      "prev_comments": 60,
+      "comments": 74,
+      "prev_comments": 67,
       "delta": 7,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 67건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 74건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
     {
       "date": "2026-12-03",
       "title": "이천하이닉스맛집 면사부 하이닉스직영점 후기｜자가생면·직화불고기·만두",
-      "comments": 101,
+      "comments": 102,
       "prev_comments": 101,
-      "delta": 0,
+      "delta": 1,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 101건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 102건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
@@ -418,12 +418,12 @@
     {
       "date": "2026-11-28",
       "title": "암스테르담 핫플 4곳 | 아약스 아레나 투어, 하이네켄 익스피리언스, 카페 알토, 칸니발 로얄 총정리",
-      "comments": 83,
+      "comments": 84,
       "prev_comments": 82,
-      "delta": 1,
+      "delta": 2,
       "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 82건 → 현재 83건 · 새 댓글 1건",
+      "new_comment_note": "기록 82건 → 현재 84건 · 새 댓글 2건",
       "reply_baseline": 82,
       "baseline": true
     },
