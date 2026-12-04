@@ -2,27 +2,27 @@
   "meta": {
     "blog": "향뜰리에",
     "subtitle": "블로그 운영 대시보드",
-    "period": "2026-12-03 ~ 2026-12-10",
+    "period": "2026-12-04 ~ 2026-12-11",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-04T21:03:49+09:00",
-    "updated_label": "2026-12-04 21:03",
+    "updated_at": "2026-12-05T08:04:08+09:00",
+    "updated_label": "2026-12-05 08:04",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
     {
       "id": "kpi-posts",
       "label": "11/9 이후 발행",
-      "value": "26",
+      "value": "27",
       "unit": "편",
-      "note": "최근 발행 12/04",
+      "note": "최근 발행 12/05",
       "tone": "indigo"
     },
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "1,931",
+      "value": "1,959",
       "unit": "개",
-      "note": "26편 합계 · 평균 74.3",
+      "note": "27편 합계 · 평균 72.6",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-04T21:03:49+09:00",
-    "checked_label": "2026-12-04 21:03",
+    "checked_at": "2026-12-05T08:04:08+09:00",
+    "checked_label": "2026-12-05 08:04",
     "baseline": false,
-    "count": 26,
-    "total": 1931,
-    "avg": 74.3,
+    "count": 27,
+    "total": 1959,
+    "avg": 72.6,
     "new_total": 14,
     "new_posts": 6,
     "alarms": [
@@ -144,42 +144,30 @@
   },
   "schedule": [
     {
-      "date": "2026-12-03",
-      "dow": "목",
-      "today": false,
-      "items": [
-        {
-          "title": "이천 면사부 체험단 후기",
-          "region": "이천",
-          "status": "발행완료",
-          "comments": 101,
-          "note": "댓글 101건 수집 중"
-        }
-      ]
-    },
-    {
       "date": "2026-12-04",
       "dow": "금",
-      "today": true,
+      "today": false,
       "items": [
         {
           "title": "MOCO 미술관",
           "region": "네덜란드",
           "status": "발행완료",
-          "comments": 3,
-          "note": "오늘 발행 완료 · 댓글 3건 수집 중"
+          "comments": 116,
+          "note": "댓글 116건 수집 중"
         }
       ]
     },
     {
       "date": "2026-12-05",
       "dow": "토",
-      "today": false,
+      "today": true,
       "items": [
         {
           "title": "아니다 파르크",
           "region": "서울",
-          "status": "임시저장"
+          "status": "발행완료",
+          "comments": 0,
+          "note": "오늘 발행 완료 · 댓글 수집 중"
         }
       ]
     },
@@ -234,6 +222,18 @@
     {
       "date": "2026-12-10",
       "dow": "목",
+      "today": false,
+      "items": [
+        {
+          "title": "미정 (임시저장 대기 글 중 선택)",
+          "region": "미정",
+          "status": "미정"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "dow": "금",
       "today": false,
       "items": [
         {
@@ -350,56 +350,73 @@
         "date": "2026-12-03",
         "label": "12/03 (목)",
         "count": 464
+      },
+      {
+        "date": "2026-12-04",
+        "label": "12/04 (금)",
+        "count": 476
       }
     ],
     "note": "방문자수는 매일 배치로 갱신됩니다. data.json만 고쳐 push하면 이 화면이 자동으로 반영됩니다."
   },
   "posts_since_1109": [
     {
-      "date": "2026-12-04",
-      "title": "암스테르담 MOCO 현대미술관 | 뱅크시, 쿠사마 야요이, 다니엘 아르샴 전시 후기",
-      "comments": 91,
-      "prev_comments": 89,
-      "delta": 2,
+      "date": "2026-12-05",
+      "title": "선정릉 브런치 맛집 아니다 파르크 후기｜아기랑 강남 정원 뷰·메뉴 가격·발렛 주차·예약 총정리",
+      "comments": 0,
+      "prev_comments": 0,
+      "delta": 0,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 91건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 0건 쌓이는 중",
+      "reply_baseline": null,
+      "baseline": false
+    },
+    {
+      "date": "2026-12-04",
+      "title": "암스테르담 MOCO 현대미술관 | 뱅크시, 쿠사마 야요이, 다니엘 아르샴 전시 후기",
+      "comments": 116,
+      "prev_comments": 91,
+      "delta": 25,
+      "has_new": false,
+      "reply_status": "수집중",
+      "new_comment_note": "답방 전 — 댓글 116건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
     {
       "date": "2026-12-03",
       "title": "이천하이닉스맛집 면사부 하이닉스직영점 후기｜자가생면·직화불고기·만두",
-      "comments": 104,
-      "prev_comments": 103,
+      "comments": 105,
+      "prev_comments": 104,
       "delta": 1,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 104건 쌓이는 중",
-      "reply_baseline": null,
+      "new_comment_note": "답방 전 — 댓글 105건 쌓이는 중",
+      "reply_baseline": 105,
       "baseline": true
     },
     {
       "date": "2026-12-02",
       "title": "암스테르담 레이크스박물관 관람 후기 | 렘브란트 야경, 반 고흐 자화상, 관람 포인트 총정리",
-      "comments": 147,
+      "comments": 148,
       "prev_comments": 147,
-      "delta": 0,
+      "delta": 1,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 147건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 148건 쌓이는 중",
       "reply_baseline": 147,
       "baseline": true
     },
     {
       "date": "2026-12-01",
       "title": "여의도 국회의사당역 맛집 팔팔미담 여의도점 솥밥 후기｜2026 메뉴 가격·백명란 미나리·문어 전복내장·주차 총정리",
-      "comments": 94,
+      "comments": 95,
       "prev_comments": 93,
-      "delta": 1,
+      "delta": 2,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 94건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 95건 쌓이는 중",
       "reply_baseline": 93,
       "baseline": true
     },
