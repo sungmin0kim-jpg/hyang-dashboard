@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-03 ~ 2026-12-10",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-04T20:03:49+09:00",
-    "updated_label": "2026-12-04 20:03",
+    "updated_at": "2026-12-04T21:03:49+09:00",
+    "updated_label": "2026-12-04 21:03",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "1,928",
+      "value": "1,931",
       "unit": "개",
-      "note": "26편 합계 · 평균 74.2",
+      "note": "26편 합계 · 평균 74.3",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-04T20:03:49+09:00",
-    "checked_label": "2026-12-04 20:03",
+    "checked_at": "2026-12-04T21:03:49+09:00",
+    "checked_label": "2026-12-04 21:03",
     "baseline": false,
     "count": 26,
-    "total": 1928,
-    "avg": 74.2,
+    "total": 1931,
+    "avg": 74.3,
     "new_total": 14,
     "new_posts": 6,
     "alarms": [
@@ -358,24 +358,24 @@
     {
       "date": "2026-12-04",
       "title": "암스테르담 MOCO 현대미술관 | 뱅크시, 쿠사마 야요이, 다니엘 아르샴 전시 후기",
-      "comments": 89,
-      "prev_comments": 85,
-      "delta": 4,
+      "comments": 91,
+      "prev_comments": 89,
+      "delta": 2,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 89건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 91건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
     {
       "date": "2026-12-03",
       "title": "이천하이닉스맛집 면사부 하이닉스직영점 후기｜자가생면·직화불고기·만두",
-      "comments": 103,
+      "comments": 104,
       "prev_comments": 103,
-      "delta": 0,
+      "delta": 1,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 103건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 104건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
