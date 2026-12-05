@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-04 ~ 2026-12-11",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-05T17:03:34+09:00",
-    "updated_label": "2026-12-05 17:03",
+    "updated_at": "2026-12-05T18:03:44+09:00",
+    "updated_label": "2026-12-05 18:03",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "1,992",
+      "value": "1,997",
       "unit": "개",
-      "note": "27편 합계 · 평균 73.8",
+      "note": "27편 합계 · 평균 74.0",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-05T17:03:34+09:00",
-    "checked_label": "2026-12-05 17:03",
+    "checked_at": "2026-12-05T18:03:44+09:00",
+    "checked_label": "2026-12-05 18:03",
     "baseline": false,
     "count": 27,
-    "total": 1992,
-    "avg": 73.8,
+    "total": 1997,
+    "avg": 74.0,
     "new_total": 14,
     "new_posts": 6,
     "alarms": [
@@ -166,8 +166,8 @@
           "title": "아니다 파르크",
           "region": "서울",
           "status": "발행완료",
-          "comments": 30,
-          "note": "오늘 발행 완료 · 댓글 30건 수집 중"
+          "comments": 34,
+          "note": "오늘 발행 완료 · 댓글 34건 수집 중"
         }
       ]
     },
@@ -363,24 +363,24 @@
     {
       "date": "2026-12-05",
       "title": "선정릉 브런치 맛집 아니다 파르크 후기｜아기랑 강남 정원 뷰·메뉴 가격·발렛 주차·예약 총정리",
-      "comments": 30,
-      "prev_comments": 28,
-      "delta": 2,
+      "comments": 34,
+      "prev_comments": 30,
+      "delta": 4,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 30건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 34건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
     {
       "date": "2026-12-04",
       "title": "암스테르담 MOCO 현대미술관 | 뱅크시, 쿠사마 야요이, 다니엘 아르샴 전시 후기",
-      "comments": 118,
+      "comments": 119,
       "prev_comments": 118,
-      "delta": 0,
+      "delta": 1,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 118건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 119건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
