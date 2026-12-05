@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-04 ~ 2026-12-11",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-05T12:03:23+09:00",
-    "updated_label": "2026-12-05 12:03",
+    "updated_at": "2026-12-05T13:03:31+09:00",
+    "updated_label": "2026-12-05 13:03",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "1,977",
+      "value": "1,979",
       "unit": "개",
-      "note": "27편 합계 · 평균 73.2",
+      "note": "27편 합계 · 평균 73.3",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-05T12:03:23+09:00",
-    "checked_label": "2026-12-05 12:03",
+    "checked_at": "2026-12-05T13:03:31+09:00",
+    "checked_label": "2026-12-05 13:03",
     "baseline": false,
     "count": 27,
-    "total": 1977,
-    "avg": 73.2,
+    "total": 1979,
+    "avg": 73.3,
     "new_total": 14,
     "new_posts": 6,
     "alarms": [
@@ -166,8 +166,8 @@
           "title": "아니다 파르크",
           "region": "서울",
           "status": "발행완료",
-          "comments": 15,
-          "note": "오늘 발행 완료 · 댓글 15건 수집 중"
+          "comments": 17,
+          "note": "오늘 발행 완료 · 댓글 17건 수집 중"
         }
       ]
     },
@@ -363,12 +363,12 @@
     {
       "date": "2026-12-05",
       "title": "선정릉 브런치 맛집 아니다 파르크 후기｜아기랑 강남 정원 뷰·메뉴 가격·발렛 주차·예약 총정리",
-      "comments": 15,
-      "prev_comments": 9,
-      "delta": 6,
+      "comments": 17,
+      "prev_comments": 15,
+      "delta": 2,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 15건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 17건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
