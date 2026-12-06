@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-05 ~ 2026-12-12",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-06T10:01:28+09:00",
-    "updated_label": "2026-12-06 10:01",
+    "updated_at": "2026-12-06T11:01:44+09:00",
+    "updated_label": "2026-12-06 11:01",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "2,039",
+      "value": "2,046",
       "unit": "개",
-      "note": "28편 합계 · 평균 72.8",
+      "note": "28편 합계 · 평균 73.1",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-06T10:01:28+09:00",
-    "checked_label": "2026-12-06 10:01",
+    "checked_at": "2026-12-06T11:01:44+09:00",
+    "checked_label": "2026-12-06 11:01",
     "baseline": false,
     "count": 28,
-    "total": 2039,
-    "avg": 72.8,
+    "total": 2046,
+    "avg": 73.1,
     "new_total": 15,
     "new_posts": 6,
     "alarms": [
@@ -363,12 +363,12 @@
     {
       "date": "2026-12-06",
       "title": "암스테르담 시티카드 2026 총정리 | 요금·무료 입장 명소·구매처·주의사항",
-      "comments": 2,
-      "prev_comments": 1,
-      "delta": 1,
+      "comments": 9,
+      "prev_comments": 2,
+      "delta": 7,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 2건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 9건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
