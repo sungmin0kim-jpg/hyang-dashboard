@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-05 ~ 2026-12-12",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-07T10:02:01+09:00",
-    "updated_label": "2026-12-07 10:02",
+    "updated_at": "2026-12-07T11:01:31+09:00",
+    "updated_label": "2026-12-07 11:01",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "2,143",
+      "value": "2,162",
       "unit": "개",
-      "note": "29편 합계 · 평균 73.9",
+      "note": "29편 합계 · 평균 74.6",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-07T10:02:01+09:00",
-    "checked_label": "2026-12-07 10:02",
+    "checked_at": "2026-12-07T11:01:31+09:00",
+    "checked_label": "2026-12-07 11:01",
     "baseline": false,
     "count": 29,
-    "total": 2143,
-    "avg": 73.9,
+    "total": 2162,
+    "avg": 74.6,
     "new_total": 16,
     "new_posts": 6,
     "alarms": [
@@ -363,24 +363,24 @@
     {
       "date": "2026-12-07",
       "title": "시그니엘 서울 아기랑 호캉스 94층 한강뷰 객실, 85층 수영장 주차까지 후기",
-      "comments": 17,
-      "prev_comments": 10,
-      "delta": 7,
+      "comments": 35,
+      "prev_comments": 17,
+      "delta": 18,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 17건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 35건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
     {
       "date": "2026-12-06",
       "title": "암스테르담 시티카드 2026 총정리 | 요금·무료 입장 명소·구매처·주의사항",
-      "comments": 82,
-      "prev_comments": 81,
+      "comments": 83,
+      "prev_comments": 82,
       "delta": 1,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 82건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 83건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
