@@ -442,6 +442,150 @@
     if (hint) hint.textContent = "전체 " + num(d.total) + "개 중 최근 " + (d.recent || []).length + "건";
   }
 
+  /* ── AI 브리핑 인용수 ──────────────────────────────────────────
+     data.json 의 ai_briefing 을 그린다.
+       as_of · total_citations("1만") · dec_citations("2.1천") · oct_baseline(408)
+       history: [{ date, month, total }]  ← 매일 아침 전일 스냅샷이 쌓인다 */
+  function parseCount(v) {
+    if (v === null || v === undefined || v === "") return null;
+    if (typeof v === "number") return isFinite(v) ? Math.round(v) : null;
+    var s = String(v).trim().replace(/,/g, "").replace(/\s+/g, "");
+    var m = s.match(/^([0-9]*\.?[0-9]+)(만|천)?$/);
+    if (!m) return null;
+    var n = parseFloat(m[1]);
+    if (!isFinite(n)) return null;
+    if (m[2] === "만") n *= 10000;
+    else if (m[2] === "천") n *= 1000;
+    return Math.round(n);
+  }
+
+  function fmtShortCount(n) {
+    if (n === null || n === undefined || !isFinite(n)) return "—";
+    var a = Math.abs(n);
+    if (a >= 10000) return (n / 10000).toFixed(1).replace(/\.0$/, "") + "만";
+    if (a >= 100) return (n / 1000).toFixed(1).replace(/\.0$/, "") + "천";
+    return String(Math.round(n));
+  }
+
+  function mdLabel(iso) {
+    var p = String(iso || "").slice(0, 10).split("-");
+    return p.length === 3 ? p[1] + "/" + p[2] : String(iso || "");
+  }
+
+  function renderAIBriefing(b) {
+    var sec = $("aiBriefSection");
+    if (!sec) return;
+    b = b || {};
+
+    var hist = (b.history || [])
+      .filter(function (h) { return h && h.date; })
+      .slice()
+      .sort(function (a, c) { return String(a.date).localeCompare(String(c.date)); });
+
+    if (!b.total_citations && !b.dec_citations && !b.oct_baseline && !hist.length) {
+      sec.hidden = true;
+      return;
+    }
+    sec.hidden = false;
+
+    /* 기준일 배지 — as_of 가 있으면 그 날짜를, 없으면 마지막 스냅샷 날짜를 쓴다 */
+    var asOf = String(b.as_of || (hist.length ? hist[hist.length - 1].date : "")).slice(0, 10);
+    var asOfBox = $("aiBriefAsOf");
+    if (asOfBox) asOfBox.textContent = asOf ? asOf + " 기준" : "기준일 미정";
+
+    /* 전일 대비 — 마지막 두 스냅샷의 월 누적 차이 */
+    var deltaBox = $("aiBriefDelta");
+    if (deltaBox) {
+      var last = hist[hist.length - 1];
+      var prev = hist[hist.length - 2];
+      var lastN = last ? (typeof last.month_num === "number" ? last.month_num : parseCount(last.month)) : null;
+      var prevN = prev ? (typeof prev.month_num === "number" ? prev.month_num : parseCount(prev.month)) : null;
+      if (lastN !== null && prevN !== null) {
+        var diff = lastN - prevN;
+        deltaBox.textContent = "전일 대비 " + (diff > 0 ? "+" : diff < 0 ? "-" : "±") + fmtShortCount(Math.abs(diff));
+        deltaBox.title = mdLabel(prev.date) + " " + (prev.month || "—") + " → " + mdLabel(last.date) + " " + (last.month || "—");
+        deltaBox.hidden = false;
+      } else {
+        deltaBox.hidden = true;
+      }
+    }
+
+    /* 3개 지표 */
+    var box = $("aiBriefStats");
+    if (box) {
+      box.innerHTML = "";
+      var stats = [
+        {
+          cls: "is-main",
+          label: "누적 인용수",
+          value: b.total_citations || "—",
+          note: b.total_visitors ? "블로그 전체 방문 " + Number(b.total_visitors).toLocaleString() + "명" : "",
+          title: ""
+        },
+        {
+          cls: "is-month",
+          label: "12월 인용수",
+          value: b.dec_citations || "—",
+          note: b.dec_label || "12월 누적 · 매일 갱신",
+          title: ""
+        },
+        {
+          cls: "is-base",
+          label: "10월 인용수",
+          value: (b.oct_baseline === null || b.oct_baseline === undefined) ? "—" : String(b.oct_baseline),
+          note: "12월 대상자 선정 기준",
+          title: b.oct_label || ""
+        }
+      ];
+      stats.forEach(function (s) {
+        var c = el("div", "ai-stat " + s.cls);
+        if (s.title) c.title = s.title;
+        c.appendChild(el("div", "s-label", s.label));
+        c.appendChild(el("div", "s-value", s.value));
+        if (s.note) c.appendChild(el("div", "s-note", s.note));
+        box.appendChild(c);
+      });
+    }
+
+    /* 최근 기록 — 2건 이상일 때만. 최신이 앞. */
+    var hbox = $("aiBriefHist");
+    if (hbox) {
+      hbox.innerHTML = "";
+      hbox.hidden = hist.length < 2;
+      if (hist.length >= 2) {
+        hbox.appendChild(el("span", "hist-lbl", "최근 기록"));
+        var from = Math.max(0, hist.length - 7);
+        for (var i = hist.length - 1; i >= from; i--) {
+          var h = hist[i];
+          var p = i > 0 ? hist[i - 1] : null;
+          var chip = el("span", "hist-chip" + (i === hist.length - 1 ? " is-latest" : ""));
+          chip.appendChild(el("b", null, mdLabel(h.date)));
+          chip.appendChild(document.createTextNode(h.month || "—"));
+          var hN = typeof h.month_num === "number" ? h.month_num : parseCount(h.month);
+          var pN = p ? (typeof p.month_num === "number" ? p.month_num : parseCount(p.month)) : null;
+          if (hN !== null && pN !== null) {
+            var d = hN - pN;
+            chip.appendChild(el("i", null, (d > 0 ? "+" : d < 0 ? "-" : "±") + fmtShortCount(Math.abs(d))));
+            chip.title = mdLabel(p.date) + " " + (p.month || "—") + " → " + mdLabel(h.date) + " " + (h.month || "—");
+          }
+          hbox.appendChild(chip);
+        }
+      }
+    }
+
+    var note = $("aiBriefNote");
+    if (note) {
+      note.innerHTML = "";
+      if (b.note) {
+        note.hidden = false;
+        note.appendChild(el("span", "ico", "📈"));
+        note.appendChild(el("span", null, b.note));
+      } else {
+        note.hidden = true;
+      }
+    }
+  }
+
   function renderChart(v) {
     var canvas = $("visitorChart");
     var fallback = $("chartFallback");
@@ -662,6 +806,7 @@
     renderPosts(data.posts_since_1109 || data.posts_since_1112 || [], data.comments || {});
     if ($("neighbors")) renderNeighbors(data.neighbors || {});
     renderDrafts(data.drafts || {});
+    renderAIBriefing(data.ai_briefing || (state.staticData && state.staticData.ai_briefing) || null);
     renderChart(data.visitors || {});
   }
 
