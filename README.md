@@ -7,13 +7,14 @@
 - 11/9 이후 발행 글 목록과 글별 댓글 수 · 댓글 변동(NEW) 알람
 - 이웃 답방 진행 현황 (누적 소통 · 제외 · 신규 발굴)
 - 일별 방문자수 추이
+- AI 브리핑 인용수 (누적 · 월 누적 · 전월 기준선 + 최근 기록)
 - **관리 모드**(로그인 시): 날짜별 글감 배정, 글감·초안 CRUD + AI 도우미, 백업·복원
 
 ## 구성
 
 | 파일 | 역할 |
 | --- | --- |
-| `index.html` | 화면. 기존 대시보드 7개 섹션 + 관리 탭 3개(대시보드 · 글·일정 관리 · 백업·복원). |
+| `index.html` | 화면. 기존 대시보드 8개 섹션 + 관리 탭 3개(대시보드 · 글·일정 관리 · 백업·복원). |
 | `app.js` | 렌더링과 관리 기능 전체(바닐라 JS, 빌드 없음). |
 | `config.js` | `SUPABASE_URL` / `SUPABASE_ANON_KEY` 자리. 비워 두면 읽기 전용으로만 동작합니다. |
 | `data.json` | 비로그인 화면에 표시할 수치·목록. **이 파일만 고쳐 push 해도 화면이 바로 갱신됩니다.** |
@@ -65,6 +66,20 @@
    - `comments.checked_label` / `comments.checked_at` — 댓글 확인 시각
    - `posts_since_1109[]` — 글별 `comments`(현재 댓글) / `prev_comments`(기록 기준) / `delta` / `has_new` / `reply_status` / `new_comment_note`
    - `comments.new_total`, `comments.new_posts`, `comments.alarms` — 요약과 알람 목록
+   - `ai_briefing` — AI 브리핑 인용수. 매일 아침 전일 수치를 받으면 아래처럼 한 줄을 더합니다.
+     ```json
+     "ai_briefing": {
+       "as_of": "2026-12-10",
+       "total_citations": "1만",
+       "dec_citations": "2.3천",
+       "oct_baseline": 408,
+       "total_visitors": 267033,
+       "history": [ …, { "date": "2026-12-10", "month": "2.3천", "total": "1만" } ]
+     }
+     ```
+     `history` 는 날짜 오름차순 스냅샷이고, 마지막 두 줄의 `month` 차이로 화면에 **전일 대비**(예: +0.4천)와
+     최근 기록 칩이 자동으로 붙습니다. `month`/`total` 은 표시 문자열(`"2.1천"`, `"1만"`)만으로도 계산되지만,
+     정확한 일일 증감을 보려면 `month_num`(예: `2100`)·`total_num` 을 함께 넣어도 됩니다.
 2. `git add data.json && git commit -m "Update dashboard data" && git push`
 3. 1~2분 뒤 페이지를 새로고침합니다.
 
