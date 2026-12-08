@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-05 ~ 2026-12-12",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-08T13:05:32+09:00",
-    "updated_label": "2026-12-08 13:05",
+    "updated_at": "2026-12-08T14:08:47+09:00",
+    "updated_label": "2026-12-08 14:08",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "2,310",
+      "value": "2,317",
       "unit": "개",
-      "note": "30편 합계 · 평균 77.0",
+      "note": "30편 합계 · 평균 77.2",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-08T13:05:32+09:00",
-    "checked_label": "2026-12-08 13:05",
+    "checked_at": "2026-12-08T14:08:47+09:00",
+    "checked_label": "2026-12-08 14:08",
     "baseline": false,
     "count": 30,
-    "total": 2310,
-    "avg": 77.0,
+    "total": 2317,
+    "avg": 77.2,
     "new_total": 12,
     "new_posts": 5,
     "alarms": [
@@ -350,25 +350,25 @@
   "posts_since_1109": [
     {
       "date": "2026-12-08",
-      "title": "베이징 스탑오버 당일치기 코스 | 천안문 광장, 자금성, 베이징덕 먹거리 총정리",
-      "comments": 41,
-      "prev_comments": 31,
-      "delta": 10,
+      "title": "베이징 스탑오버 당일치기 천안문 광장, 자금성 예약과 왕푸징 베이징덕 코스",
+      "comments": 47,
+      "prev_comments": 47,
+      "delta": 0,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 41건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 47건 쌓이는 중",
       "reply_baseline": null,
-      "baseline": true
+      "baseline": false
     },
     {
       "date": "2026-12-07",
       "title": "시그니엘 서울 아기랑 호캉스 94층 한강뷰 객실, 85층 수영장 주차까지 후기",
-      "comments": 139,
+      "comments": 140,
       "prev_comments": 139,
-      "delta": 0,
+      "delta": 1,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 139건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 140건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
