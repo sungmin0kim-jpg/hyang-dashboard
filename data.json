@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-05 ~ 2026-12-12",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-09T07:25:59+09:00",
-    "updated_label": "2026-12-09 07:25",
+    "updated_at": "2026-12-09T08:03:46+09:00",
+    "updated_label": "2026-12-09 08:03",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -59,8 +59,8 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-09T07:25:59+09:00",
-    "checked_label": "2026-12-09 07:25",
+    "checked_at": "2026-12-09T08:03:46+09:00",
+    "checked_label": "2026-12-09 08:03",
     "baseline": false,
     "count": 32,
     "total": 2390,
@@ -397,7 +397,7 @@
       "reply_status": "수집중",
       "new_comment_note": "답방 전 — 댓글 0건 쌓이는 중",
       "reply_baseline": null,
-      "baseline": false
+      "baseline": true
     },
     {
       "date": "2026-12-08",
@@ -409,14 +409,14 @@
       "reply_status": "수집중",
       "new_comment_note": "답방 전 — 댓글 13건 쌓이는 중",
       "reply_baseline": null,
-      "baseline": false
+      "baseline": true
     },
     {
       "date": "2026-12-08",
       "title": "베이징 스탑오버 당일치기 천안문 광장, 자금성 예약과 왕푸징 베이징덕 코스",
       "comments": 104,
-      "prev_comments": 93,
-      "delta": 11,
+      "prev_comments": 104,
+      "delta": 0,
       "has_new": false,
       "reply_status": "수집중",
       "new_comment_note": "답방 전 — 댓글 104건 쌓이는 중",
