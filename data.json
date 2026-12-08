@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-05 ~ 2026-12-12",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-08T17:05:38+09:00",
-    "updated_label": "2026-12-08 17:05",
+    "updated_at": "2026-12-08T18:05:54+09:00",
+    "updated_label": "2026-12-08 18:05",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "2,338",
+      "value": "2,348",
       "unit": "개",
-      "note": "30편 합계 · 평균 77.9",
+      "note": "30편 합계 · 평균 78.3",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-08T17:05:38+09:00",
-    "checked_label": "2026-12-08 17:05",
+    "checked_at": "2026-12-08T18:05:54+09:00",
+    "checked_label": "2026-12-08 18:05",
     "baseline": false,
     "count": 30,
-    "total": 2338,
-    "avg": 77.9,
+    "total": 2348,
+    "avg": 78.3,
     "new_total": 12,
     "new_posts": 5,
     "alarms": [
@@ -351,12 +351,12 @@
     {
       "date": "2026-12-08",
       "title": "베이징 스탑오버 당일치기 천안문 광장, 자금성 예약과 왕푸징 베이징덕 코스",
-      "comments": 68,
-      "prev_comments": 63,
-      "delta": 5,
+      "comments": 78,
+      "prev_comments": 68,
+      "delta": 10,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 68건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 78건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
@@ -374,15 +374,15 @@
     },
     {
       "date": "2026-12-06",
-      "title": "암스테르담 시티카드 2026 총정리 | 요금·무료 입장 명소·구매처·주의사항",
+      "title": "암스테르담 시티카드 2026, 그냥사람친구 네덜란드 자유여행 교통·입장권 정리",
       "comments": 84,
       "prev_comments": 84,
       "delta": 0,
       "has_new": false,
-      "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 84건 쌓이는 중",
+      "reply_status": "답방완료",
+      "new_comment_note": "기록 84건 유지 — 새 댓글 없음",
       "reply_baseline": 84,
-      "baseline": true
+      "baseline": false
     },
     {
       "date": "2026-12-05",
@@ -422,7 +422,7 @@
     },
     {
       "date": "2026-12-02",
-      "title": "암스테르담 레이크스박물관 후기｜렘브란트 야경·반고흐 관람 팁",
+      "title": "그냥사람친구 암스테르담 국립미술관 레이크스박물관 렘브란트·반고흐 후기",
       "comments": 150,
       "prev_comments": 150,
       "delta": 0,
@@ -430,7 +430,7 @@
       "reply_status": "답방완료",
       "new_comment_note": "기록 150건 유지 — 새 댓글 없음",
       "reply_baseline": 150,
-      "baseline": true
+      "baseline": false
     },
     {
       "date": "2026-12-01",
@@ -514,7 +514,7 @@
       "reply_status": "답방완료",
       "new_comment_note": "기록 110건 유지 — 새 댓글 없음",
       "reply_baseline": 110,
-      "baseline": false
+      "baseline": true
     },
     {
       "date": "2026-11-24",
@@ -638,7 +638,7 @@
     },
     {
       "date": "2026-11-14",
-      "title": "네덜란드 암스테르담 여행 1일 코스 🇳🇱 센트럴역 짐보관부터 오믈레그·국립미술관·크리스마스마켓 동선 총정리",
+      "title": "그냥사람친구 네덜란드 암스테르담 여행 1일 코스, 국립미술관 맛집 추천",
       "comments": 59,
       "prev_comments": 59,
       "delta": 0,
@@ -646,7 +646,7 @@
       "reply_status": "답방완료",
       "new_comment_note": "기록 59건 유지 — 새 댓글 없음",
       "reply_baseline": 59,
-      "baseline": true
+      "baseline": false
     },
     {
       "date": "2026-11-13",
