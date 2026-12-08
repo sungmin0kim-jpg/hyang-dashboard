@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-05 ~ 2026-12-12",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-08T18:05:54+09:00",
-    "updated_label": "2026-12-08 18:05",
+    "updated_at": "2026-12-08T21:54:57+09:00",
+    "updated_label": "2026-12-08 21:54",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "2,348",
+      "value": "2,365",
       "unit": "개",
-      "note": "30편 합계 · 평균 78.3",
+      "note": "30편 합계 · 평균 78.8",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-08T18:05:54+09:00",
-    "checked_label": "2026-12-08 18:05",
+    "checked_at": "2026-12-08T21:54:57+09:00",
+    "checked_label": "2026-12-08 21:54",
     "baseline": false,
     "count": 30,
-    "total": 2348,
-    "avg": 78.3,
+    "total": 2365,
+    "avg": 78.8,
     "new_total": 12,
     "new_posts": 5,
     "alarms": [
@@ -351,24 +351,24 @@
     {
       "date": "2026-12-08",
       "title": "베이징 스탑오버 당일치기 천안문 광장, 자금성 예약과 왕푸징 베이징덕 코스",
-      "comments": 78,
-      "prev_comments": 68,
-      "delta": 10,
+      "comments": 93,
+      "prev_comments": 78,
+      "delta": 15,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 78건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 93건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
     {
       "date": "2026-12-07",
       "title": "시그니엘 서울 아기랑 호캉스 94층 한강뷰 객실, 85층 수영장 주차까지 후기",
-      "comments": 140,
+      "comments": 142,
       "prev_comments": 140,
-      "delta": 0,
+      "delta": 2,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 140건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 142건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
@@ -382,7 +382,7 @@
       "reply_status": "답방완료",
       "new_comment_note": "기록 84건 유지 — 새 댓글 없음",
       "reply_baseline": 84,
-      "baseline": false
+      "baseline": true
     },
     {
       "date": "2026-12-05",
@@ -430,7 +430,7 @@
       "reply_status": "답방완료",
       "new_comment_note": "기록 150건 유지 — 새 댓글 없음",
       "reply_baseline": 150,
-      "baseline": false
+      "baseline": true
     },
     {
       "date": "2026-12-01",
@@ -646,7 +646,7 @@
       "reply_status": "답방완료",
       "new_comment_note": "기록 59건 유지 — 새 댓글 없음",
       "reply_baseline": 59,
-      "baseline": false
+      "baseline": true
     },
     {
       "date": "2026-11-13",
