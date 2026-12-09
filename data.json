@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-05 ~ 2026-12-12",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-09T17:03:40+09:00",
-    "updated_label": "2026-12-09 17:03",
+    "updated_at": "2026-12-09T18:04:11+09:00",
+    "updated_label": "2026-12-09 18:04",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "2,447",
+      "value": "2,454",
       "unit": "개",
-      "note": "32편 합계 · 평균 76.5",
+      "note": "32편 합계 · 평균 76.7",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-09T17:03:40+09:00",
-    "checked_label": "2026-12-09 17:03",
+    "checked_at": "2026-12-09T18:04:11+09:00",
+    "checked_label": "2026-12-09 18:04",
     "baseline": false,
     "count": 32,
-    "total": 2447,
-    "avg": 76.5,
+    "total": 2454,
+    "avg": 76.7,
     "new_total": 14,
     "new_posts": 7,
     "alarms": [
@@ -402,17 +402,17 @@
     {
       "date": "2026-12-09",
       "title": "시그니엘 서울 STAY 조식 가격과 운영시간 아기랑 후기",
-      "comments": 48,
-      "prev_comments": 40,
-      "delta": 8,
+      "comments": 55,
+      "prev_comments": 48,
+      "delta": 7,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 48건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 55건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "title": "위례 미용실 제오헤어 위례점, 남편 드롭컷 다운펌 후기",
       "comments": 18,
       "prev_comments": 18,
@@ -427,8 +427,8 @@
       "date": "2026-12-08",
       "title": "베이징 스탑오버 당일치기 천안문 광장, 자금성 예약과 왕푸징 베이징덕 코스",
       "comments": 106,
-      "prev_comments": 105,
-      "delta": 1,
+      "prev_comments": 106,
+      "delta": 0,
       "has_new": false,
       "reply_status": "수집중",
       "new_comment_note": "답방 전 — 댓글 106건 쌓이는 중",
