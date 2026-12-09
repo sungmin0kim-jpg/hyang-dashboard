@@ -2,27 +2,27 @@
   "meta": {
     "blog": "향뜰리에",
     "subtitle": "블로그 운영 대시보드",
-    "period": "2026-12-05 ~ 2026-12-12",
+    "period": "2026-12-09 ~ 2026-12-16",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-10T07:22:18+09:00",
-    "updated_label": "2026-12-10 07:22",
+    "updated_at": "2026-12-10T08:01:20+09:00",
+    "updated_label": "2026-12-10 08:01",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
     {
       "id": "kpi-posts",
       "label": "11/9 이후 발행",
-      "value": "33",
+      "value": "34",
       "unit": "편",
-      "note": "최근 발행 12/09",
+      "note": "최근 발행 12/10",
       "tone": "indigo"
     },
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "2,492",
+      "value": "2,495",
       "unit": "개",
-      "note": "33편 합계 · 평균 75.5",
+      "note": "34편 합계 · 평균 73.4",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-10T07:22:18+09:00",
-    "checked_label": "2026-12-10 07:22",
+    "checked_at": "2026-12-10T08:01:20+09:00",
+    "checked_label": "2026-12-10 08:01",
     "baseline": false,
-    "count": 33,
-    "total": 2492,
-    "avg": 75.5,
+    "count": 34,
+    "total": 2495,
+    "avg": 73.4,
     "new_total": 14,
     "new_posts": 7,
     "alarms": [
@@ -156,78 +156,37 @@
   },
   "schedule": [
     {
-      "date": "2026-12-05",
-      "dow": "토",
-      "today": false,
-      "items": [
-        {
-          "title": "아니다 파르크",
-          "region": "서울",
-          "status": "발행완료",
-          "comments": 45,
-          "note": "댓글 45건 수집 중"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "dow": "일",
-      "today": true,
-      "items": [
-        {
-          "title": "I amsterdam City Card",
-          "region": "네덜란드",
-          "status": "발행완료",
-          "comments": 1,
-          "note": "오늘 발행 완료 · 댓글 1건 수집 중"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "dow": "월",
-      "today": false,
-      "items": [
-        {
-          "title": "신세계 남산 · 트웰브 남산점",
-          "region": "서울",
-          "status": "임시저장"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "dow": "화",
-      "today": false,
-      "items": [
-        {
-          "title": "미정 (임시저장 대기 글 중 선택)",
-          "region": "미정",
-          "status": "미정"
-        }
-      ]
-    },
-    {
       "date": "2026-12-09",
       "dow": "수",
       "today": false,
       "items": [
         {
-          "title": "미정 (임시저장 대기 글 중 선택)",
-          "region": "미정",
-          "status": "미정"
+          "title": "위례 여권사진 면허증사진 깔끔하게 찍은 위례 증명사진 포토스미스",
+          "region": "",
+          "status": "발행완료",
+          "comments": 12,
+          "note": "댓글 12건 수집 중"
+        },
+        {
+          "title": "시그니엘 서울 STAY 조식 가격과 운영시간 아기랑 후기",
+          "region": "",
+          "status": "발행완료",
+          "comments": 82,
+          "note": "댓글 82건 수집 중"
         }
       ]
     },
     {
       "date": "2026-12-10",
       "dow": "목",
-      "today": false,
+      "today": true,
       "items": [
         {
-          "title": "미정 (임시저장 대기 글 중 선택)",
-          "region": "미정",
-          "status": "미정"
+          "title": "이천 시몬스 테라스 크리스마스 트리, 트윙클타임 주차 붕어빵 아기랑",
+          "region": "",
+          "status": "발행완료",
+          "comments": 0,
+          "note": "댓글 0건 수집 중"
         }
       ]
     },
@@ -246,6 +205,54 @@
     {
       "date": "2026-12-12",
       "dow": "토",
+      "today": false,
+      "items": [
+        {
+          "title": "미정 (임시저장 대기 글 중 선택)",
+          "region": "미정",
+          "status": "미정"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "dow": "일",
+      "today": false,
+      "items": [
+        {
+          "title": "미정 (임시저장 대기 글 중 선택)",
+          "region": "미정",
+          "status": "미정"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "dow": "월",
+      "today": false,
+      "items": [
+        {
+          "title": "미정 (임시저장 대기 글 중 선택)",
+          "region": "미정",
+          "status": "미정"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "dow": "화",
+      "today": false,
+      "items": [
+        {
+          "title": "미정 (임시저장 대기 글 중 선택)",
+          "region": "미정",
+          "status": "미정"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "dow": "수",
       "today": false,
       "items": [
         {
@@ -410,23 +417,35 @@
   },
   "posts_since_1109": [
     {
-      "date": "2026-12-09",
-      "title": "위례 여권사진 면허증사진 깔끔하게 찍은 위례 증명사진 포토스미스",
-      "comments": 9,
-      "prev_comments": 9,
+      "date": "2026-12-10",
+      "title": "이천 시몬스 테라스 크리스마스 트리, 트윙클타임 주차 붕어빵 아기랑",
+      "comments": 0,
+      "prev_comments": 0,
       "delta": 0,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 9건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 0건 쌓이는 중",
       "reply_baseline": null,
       "baseline": false
     },
     {
       "date": "2026-12-09",
+      "title": "위례 여권사진 면허증사진 깔끔하게 찍은 위례 증명사진 포토스미스",
+      "comments": 12,
+      "prev_comments": 9,
+      "delta": 3,
+      "has_new": false,
+      "reply_status": "수집중",
+      "new_comment_note": "답방 전 — 댓글 12건 쌓이는 중",
+      "reply_baseline": null,
+      "baseline": true
+    },
+    {
+      "date": "2026-12-09",
       "title": "시그니엘 서울 STAY 조식 가격과 운영시간 아기랑 후기",
       "comments": 82,
-      "prev_comments": 69,
-      "delta": 13,
+      "prev_comments": 82,
+      "delta": 0,
       "has_new": false,
       "reply_status": "수집중",
       "new_comment_note": "답방 전 — 댓글 82건 쌓이는 중",
