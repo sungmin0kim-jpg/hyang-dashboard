@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-05 ~ 2026-12-12",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-09T12:03:57+09:00",
-    "updated_label": "2026-12-09 12:03",
+    "updated_at": "2026-12-09T13:03:20+09:00",
+    "updated_label": "2026-12-09 13:03",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "2,422",
+      "value": "2,425",
       "unit": "개",
-      "note": "32편 합계 · 평균 75.7",
+      "note": "32편 합계 · 평균 75.8",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-09T12:03:57+09:00",
-    "checked_label": "2026-12-09 12:03",
+    "checked_at": "2026-12-09T13:03:20+09:00",
+    "checked_label": "2026-12-09 13:03",
     "baseline": false,
     "count": 32,
-    "total": 2422,
-    "avg": 75.7,
+    "total": 2425,
+    "avg": 75.8,
     "new_total": 13,
     "new_posts": 6,
     "alarms": [
@@ -390,12 +390,12 @@
     {
       "date": "2026-12-09",
       "title": "시그니엘 서울 STAY 조식 가격과 운영시간 아기랑 후기",
-      "comments": 27,
-      "prev_comments": 21,
-      "delta": 6,
+      "comments": 30,
+      "prev_comments": 27,
+      "delta": 3,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 27건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 30건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
@@ -403,8 +403,8 @@
       "date": "2026-12-08",
       "title": "위례 미용실 제오헤어 위례점, 남편 드롭컷 다운펌 후기",
       "comments": 17,
-      "prev_comments": 16,
-      "delta": 1,
+      "prev_comments": 17,
+      "delta": 0,
       "has_new": false,
       "reply_status": "수집중",
       "new_comment_note": "답방 전 — 댓글 17건 쌓이는 중",
@@ -415,8 +415,8 @@
       "date": "2026-12-08",
       "title": "베이징 스탑오버 당일치기 천안문 광장, 자금성 예약과 왕푸징 베이징덕 코스",
       "comments": 105,
-      "prev_comments": 104,
-      "delta": 1,
+      "prev_comments": 105,
+      "delta": 0,
       "has_new": false,
       "reply_status": "수집중",
       "new_comment_note": "답방 전 — 댓글 105건 쌓이는 중",
