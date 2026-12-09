@@ -4,15 +4,15 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-05 ~ 2026-12-12",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-09T21:03:43+09:00",
-    "updated_label": "2026-12-09 21:03",
+    "updated_at": "2026-12-10T07:22:18+09:00",
+    "updated_label": "2026-12-10 07:22",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
     {
       "id": "kpi-posts",
       "label": "11/9 이후 발행",
-      "value": "32",
+      "value": "33",
       "unit": "편",
       "note": "최근 발행 12/09",
       "tone": "indigo"
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "2,470",
+      "value": "2,492",
       "unit": "개",
-      "note": "32편 합계 · 평균 77.2",
+      "note": "33편 합계 · 평균 75.5",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-09T21:03:43+09:00",
-    "checked_label": "2026-12-09 21:03",
+    "checked_at": "2026-12-10T07:22:18+09:00",
+    "checked_label": "2026-12-10 07:22",
     "baseline": false,
-    "count": 32,
-    "total": 2470,
-    "avg": 77.2,
+    "count": 33,
+    "total": 2492,
+    "avg": 75.5,
     "new_total": 14,
     "new_posts": 7,
     "alarms": [
@@ -367,15 +367,20 @@
         "date": "2026-12-08",
         "label": "12/08 (화)",
         "count": 432
+      },
+      {
+        "date": "2026-12-09",
+        "label": "12/09 (수)",
+        "count": 444
       }
     ],
     "note": "방문자수는 매일 배치로 갱신됩니다. data.json만 고쳐 push하면 이 화면이 자동으로 반영됩니다."
   },
   "ai_briefing": {
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "total_citations": "1만",
     "dec_citations": "2.1천",
-    "dec_label": "12월 1~9일 누적 추정",
+    "dec_label": "12월 1~10일 누적 추정",
     "oct_baseline": 408,
     "oct_label": "10월 인용수 (12월 대상자 선정 기준)",
     "total_visitors": 267033,
@@ -395,24 +400,41 @@
         "date": "2026-12-09",
         "month": "2.1천",
         "total": "1만"
+      },
+      {
+        "date": "2026-12-10",
+        "month": "2.1천",
+        "total": null
       }
     ]
   },
   "posts_since_1109": [
     {
       "date": "2026-12-09",
-      "title": "시그니엘 서울 STAY 조식 가격과 운영시간 아기랑 후기",
-      "comments": 69,
-      "prev_comments": 67,
-      "delta": 2,
+      "title": "위례 여권사진 면허증사진 깔끔하게 찍은 위례 증명사진 포토스미스",
+      "comments": 9,
+      "prev_comments": 9,
+      "delta": 0,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 69건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 9건 쌓이는 중",
+      "reply_baseline": null,
+      "baseline": false
+    },
+    {
+      "date": "2026-12-09",
+      "title": "시그니엘 서울 STAY 조식 가격과 운영시간 아기랑 후기",
+      "comments": 82,
+      "prev_comments": 69,
+      "delta": 13,
+      "has_new": false,
+      "reply_status": "수집중",
+      "new_comment_note": "답방 전 — 댓글 82건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-08",
       "title": "위례 미용실 제오헤어 위례점, 남편 드롭컷 다운펌 후기",
       "comments": 19,
       "prev_comments": 19,
@@ -420,7 +442,7 @@
       "has_new": false,
       "reply_status": "수집중",
       "new_comment_note": "답방 전 — 댓글 19건 쌓이는 중",
-      "reply_baseline": null,
+      "reply_baseline": 19,
       "baseline": true
     },
     {
@@ -432,7 +454,7 @@
       "has_new": false,
       "reply_status": "수집중",
       "new_comment_note": "답방 전 — 댓글 107건 쌓이는 중",
-      "reply_baseline": null,
+      "reply_baseline": 107,
       "baseline": true
     },
     {
