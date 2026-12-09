@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-05 ~ 2026-12-12",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-09T20:03:37+09:00",
-    "updated_label": "2026-12-09 20:03",
+    "updated_at": "2026-12-09T21:03:43+09:00",
+    "updated_label": "2026-12-09 21:03",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "2,468",
+      "value": "2,470",
       "unit": "개",
-      "note": "32편 합계 · 평균 77.1",
+      "note": "32편 합계 · 평균 77.2",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-09T20:03:37+09:00",
-    "checked_label": "2026-12-09 20:03",
+    "checked_at": "2026-12-09T21:03:43+09:00",
+    "checked_label": "2026-12-09 21:03",
     "baseline": false,
     "count": 32,
-    "total": 2468,
-    "avg": 77.1,
+    "total": 2470,
+    "avg": 77.2,
     "new_total": 14,
     "new_posts": 7,
     "alarms": [
@@ -402,12 +402,12 @@
     {
       "date": "2026-12-09",
       "title": "시그니엘 서울 STAY 조식 가격과 운영시간 아기랑 후기",
-      "comments": 67,
-      "prev_comments": 60,
-      "delta": 7,
+      "comments": 69,
+      "prev_comments": 67,
+      "delta": 2,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 67건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 69건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
@@ -415,8 +415,8 @@
       "date": "2026-12-09",
       "title": "위례 미용실 제오헤어 위례점, 남편 드롭컷 다운펌 후기",
       "comments": 19,
-      "prev_comments": 18,
-      "delta": 1,
+      "prev_comments": 19,
+      "delta": 0,
       "has_new": false,
       "reply_status": "수집중",
       "new_comment_note": "답방 전 — 댓글 19건 쌓이는 중",
