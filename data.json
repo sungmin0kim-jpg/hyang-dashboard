@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-09 ~ 2026-12-16",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-10T18:05:20+09:00",
-    "updated_label": "2026-12-10 18:05",
+    "updated_at": "2026-12-10T19:03:03+09:00",
+    "updated_label": "2026-12-10 19:03",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "2,571",
+      "value": "2,574",
       "unit": "개",
-      "note": "34편 합계 · 평균 75.6",
+      "note": "34편 합계 · 평균 75.7",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-10T18:05:20+09:00",
-    "checked_label": "2026-12-10 18:05",
+    "checked_at": "2026-12-10T19:03:03+09:00",
+    "checked_label": "2026-12-10 19:03",
     "baseline": false,
     "count": 34,
-    "total": 2571,
-    "avg": 75.6,
+    "total": 2574,
+    "avg": 75.7,
     "new_total": 14,
     "new_posts": 7,
     "alarms": [
@@ -419,12 +419,12 @@
     {
       "date": "2026-12-10",
       "title": "이천 시몬스 테라스 크리스마스 트리, 트윙클타임 주차 붕어빵 아기랑",
-      "comments": 67,
-      "prev_comments": 59,
-      "delta": 8,
+      "comments": 70,
+      "prev_comments": 67,
+      "delta": 3,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 67건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 70건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
@@ -432,8 +432,8 @@
       "date": "2026-12-09",
       "title": "위례 여권사진 면허증사진 깔끔하게 찍은 위례 증명사진 포토스미스",
       "comments": 18,
-      "prev_comments": 17,
-      "delta": 1,
+      "prev_comments": 18,
+      "delta": 0,
       "has_new": false,
       "reply_status": "수집중",
       "new_comment_note": "답방 전 — 댓글 18건 쌓이는 중",
@@ -444,8 +444,8 @@
       "date": "2026-12-09",
       "title": "시그니엘 서울 STAY 조식 가격과 운영시간 아기랑 후기",
       "comments": 84,
-      "prev_comments": 83,
-      "delta": 1,
+      "prev_comments": 84,
+      "delta": 0,
       "has_new": false,
       "reply_status": "수집중",
       "new_comment_note": "답방 전 — 댓글 84건 쌓이는 중",
