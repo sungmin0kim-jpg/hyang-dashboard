@@ -2,19 +2,19 @@
   "meta": {
     "blog": "향뜰리에",
     "subtitle": "블로그 운영 대시보드",
-    "period": "2026-12-09 ~ 2026-12-16",
+    "period": "2026-12-10 ~ 2026-12-17",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-11T08:04:22+09:00",
-    "updated_label": "2026-12-11 08:04",
+    "updated_at": "2026-12-11T08:12:58+09:00",
+    "updated_label": "2026-12-11 08:12",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
     {
       "id": "kpi-posts",
       "label": "11/9 이후 발행",
-      "value": "34",
+      "value": "35",
       "unit": "편",
-      "note": "최근 발행 12/10",
+      "note": "최근 발행 12/11",
       "tone": "indigo"
     },
     {
@@ -22,7 +22,7 @@
       "label": "누적 댓글",
       "value": "2,600",
       "unit": "개",
-      "note": "34편 합계 · 평균 76.5",
+      "note": "35편 합계 · 평균 74.3",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-11T08:04:22+09:00",
-    "checked_label": "2026-12-11 08:04",
+    "checked_at": "2026-12-11T08:12:58+09:00",
+    "checked_label": "2026-12-11 08:12",
     "baseline": false,
-    "count": 34,
+    "count": 35,
     "total": 2600,
-    "avg": 76.5,
+    "avg": 74.3,
     "new_total": 14,
     "new_posts": 7,
     "alarms": [
@@ -156,49 +156,30 @@
   },
   "schedule": [
     {
-      "date": "2026-12-09",
-      "dow": "수",
-      "today": false,
-      "items": [
-        {
-          "title": "위례 여권사진 면허증사진 깔끔하게 찍은 위례 증명사진 포토스미스",
-          "region": "",
-          "status": "발행완료",
-          "comments": 12,
-          "note": "댓글 12건 수집 중"
-        },
-        {
-          "title": "시그니엘 서울 STAY 조식 가격과 운영시간 아기랑 후기",
-          "region": "",
-          "status": "발행완료",
-          "comments": 82,
-          "note": "댓글 82건 수집 중"
-        }
-      ]
-    },
-    {
       "date": "2026-12-10",
       "dow": "목",
-      "today": true,
+      "today": false,
       "items": [
         {
           "title": "이천 시몬스 테라스 크리스마스 트리, 트윙클타임 주차 붕어빵 아기랑",
           "region": "",
           "status": "발행완료",
-          "comments": 0,
-          "note": "댓글 0건 수집 중"
+          "comments": 95,
+          "note": "댓글 95건 수집 중"
         }
       ]
     },
     {
       "date": "2026-12-11",
       "dow": "금",
-      "today": false,
+      "today": true,
       "items": [
         {
-          "title": "미정 (임시저장 대기 글 중 선택)",
-          "region": "미정",
-          "status": "미정"
+          "title": "로마여행 트레비 분수 입장료 스페인 광장 도보 코스 후기",
+          "region": "이탈리아",
+          "status": "발행완료",
+          "comments": 0,
+          "note": "댓글 0건 수집 중"
         }
       ]
     },
@@ -253,6 +234,18 @@
     {
       "date": "2026-12-16",
       "dow": "수",
+      "today": false,
+      "items": [
+        {
+          "title": "미정 (임시저장 대기 글 중 선택)",
+          "region": "미정",
+          "status": "미정"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "dow": "목",
       "today": false,
       "items": [
         {
@@ -427,11 +420,23 @@
   },
   "posts_since_1109": [
     {
+      "date": "2026-12-11",
+      "title": "로마여행 트레비 분수 입장료 스페인 광장 도보 코스 후기",
+      "comments": 0,
+      "prev_comments": 0,
+      "delta": 0,
+      "has_new": false,
+      "reply_status": "수집중",
+      "new_comment_note": "답방 전 — 댓글 0건 쌓이는 중",
+      "reply_baseline": null,
+      "baseline": false
+    },
+    {
       "date": "2026-12-10",
       "title": "이천 시몬스 테라스 크리스마스 트리, 트윙클타임 주차 붕어빵 아기랑",
       "comments": 95,
-      "prev_comments": 77,
-      "delta": 18,
+      "prev_comments": 95,
+      "delta": 0,
       "has_new": false,
       "reply_status": "수집중",
       "new_comment_note": "답방 전 — 댓글 95건 쌓이는 중",
@@ -454,8 +459,8 @@
       "date": "2026-12-09",
       "title": "시그니엘 서울 STAY 조식 가격과 운영시간 아기랑 후기",
       "comments": 85,
-      "prev_comments": 84,
-      "delta": 1,
+      "prev_comments": 85,
+      "delta": 0,
       "has_new": false,
       "reply_status": "수집중",
       "new_comment_note": "답방 전 — 댓글 85건 쌓이는 중",
