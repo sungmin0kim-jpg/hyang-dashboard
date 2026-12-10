@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-09 ~ 2026-12-16",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-10T09:02:49+09:00",
-    "updated_label": "2026-12-10 09:02",
+    "updated_at": "2026-12-10T10:02:53+09:00",
+    "updated_label": "2026-12-10 10:02",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "2,501",
+      "value": "2,513",
       "unit": "개",
-      "note": "34편 합계 · 평균 73.6",
+      "note": "34편 합계 · 평균 73.9",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-10T09:02:49+09:00",
-    "checked_label": "2026-12-10 09:02",
+    "checked_at": "2026-12-10T10:02:53+09:00",
+    "checked_label": "2026-12-10 10:02",
     "baseline": false,
     "count": 34,
-    "total": 2501,
-    "avg": 73.6,
+    "total": 2513,
+    "avg": 73.9,
     "new_total": 14,
     "new_posts": 7,
     "alarms": [
@@ -419,24 +419,24 @@
     {
       "date": "2026-12-10",
       "title": "이천 시몬스 테라스 크리스마스 트리, 트윙클타임 주차 붕어빵 아기랑",
-      "comments": 5,
-      "prev_comments": 0,
-      "delta": 5,
+      "comments": 16,
+      "prev_comments": 5,
+      "delta": 11,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 5건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 16건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
     {
       "date": "2026-12-09",
       "title": "위례 여권사진 면허증사진 깔끔하게 찍은 위례 증명사진 포토스미스",
-      "comments": 12,
+      "comments": 13,
       "prev_comments": 12,
-      "delta": 0,
+      "delta": 1,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 12건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 13건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
