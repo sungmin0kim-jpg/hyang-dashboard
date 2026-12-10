@@ -1868,6 +1868,15 @@
         if (btn) showView(btn.getAttribute("data-view"));
       });
     }
+    ["backToDashTop", "backToDashBottom"].forEach(function (id) {
+      var b = $(id);
+      if (b) {
+        b.addEventListener("click", function () {
+          showView("dashboard");
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+    });
 
     /* 모달 닫기 */
     document.addEventListener("click", function (e) {

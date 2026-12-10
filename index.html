@@ -477,6 +477,7 @@
   .btn-ghost:hover { background: rgba(255,255,255,.22); }
 
   .tabbar {
+    position: sticky; top: 8px; z-index: 20;
     display: flex; gap: 4px; margin-top: 16px; padding: 6px;
     background: var(--card); border: 1px solid var(--line);
     border-radius: 14px; box-shadow: var(--shadow);
@@ -731,6 +732,7 @@
     <div class="section-head">
       <h2>글·일정 관리</h2>
       <span class="hint" id="postsAdminHint">—</span>
+      <button type="button" class="btn" id="backToDashTop" style="margin-left:auto">← 대시보드</button>
     </div>
     <div class="card">
       <div class="adm-toolbar">
@@ -740,6 +742,7 @@
       <div class="adm-list" id="postList"></div>
       <div class="modal-foot" style="justify-content:center">
         <button type="button" class="btn" id="postMore" hidden>더 보기</button>
+        <button type="button" class="btn" id="backToDashBottom">← 대시보드로 돌아가기</button>
       </div>
     </div>
   </div>
