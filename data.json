@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-10 ~ 2026-12-17",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-11T12:03:52+09:00",
-    "updated_label": "2026-12-11 12:03",
+    "updated_at": "2026-12-11T13:03:27+09:00",
+    "updated_label": "2026-12-11 13:03",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "2,622",
+      "value": "2,629",
       "unit": "개",
-      "note": "35편 합계 · 평균 74.9",
+      "note": "35편 합계 · 평균 75.1",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-11T12:03:52+09:00",
-    "checked_label": "2026-12-11 12:03",
+    "checked_at": "2026-12-11T13:03:27+09:00",
+    "checked_label": "2026-12-11 13:03",
     "baseline": false,
     "count": 35,
-    "total": 2622,
-    "avg": 74.9,
+    "total": 2629,
+    "avg": 75.1,
     "new_total": 14,
     "new_posts": 7,
     "alarms": [
@@ -422,12 +422,12 @@
     {
       "date": "2026-12-11",
       "title": "로마여행 트레비 분수 입장료 스페인 광장 도보 코스 후기",
-      "comments": 20,
-      "prev_comments": 18,
-      "delta": 2,
+      "comments": 26,
+      "prev_comments": 20,
+      "delta": 6,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 20건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 26건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
@@ -458,12 +458,12 @@
     {
       "date": "2026-12-09",
       "title": "시그니엘 서울 STAY 조식 가격과 운영시간 아기랑 후기",
-      "comments": 85,
+      "comments": 86,
       "prev_comments": 85,
-      "delta": 0,
+      "delta": 1,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 85건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 86건 쌓이는 중",
       "reply_baseline": 85,
       "baseline": true
     },
