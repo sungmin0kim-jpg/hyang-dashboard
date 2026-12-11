@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-10 ~ 2026-12-17",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-11T15:04:41+09:00",
-    "updated_label": "2026-12-11 15:04",
+    "updated_at": "2026-12-11T16:03:42+09:00",
+    "updated_label": "2026-12-11 16:03",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "2,637",
+      "value": "2,640",
       "unit": "개",
-      "note": "35편 합계 · 평균 75.3",
+      "note": "35편 합계 · 평균 75.4",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-11T15:04:41+09:00",
-    "checked_label": "2026-12-11 15:04",
+    "checked_at": "2026-12-11T16:03:42+09:00",
+    "checked_label": "2026-12-11 16:03",
     "baseline": false,
     "count": 35,
-    "total": 2637,
-    "avg": 75.3,
+    "total": 2640,
+    "avg": 75.4,
     "new_total": 14,
     "new_posts": 7,
     "alarms": [
@@ -422,12 +422,12 @@
     {
       "date": "2026-12-11",
       "title": "로마여행 트레비 분수 입장료 스페인 광장 도보 코스 후기",
-      "comments": 34,
-      "prev_comments": 31,
+      "comments": 37,
+      "prev_comments": 34,
       "delta": 3,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 34건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 37건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
