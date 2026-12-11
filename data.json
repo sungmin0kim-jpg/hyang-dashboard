@@ -175,9 +175,10 @@
       "today": true,
       "items": [
         {
-          "title": "미정 (임시저장 대기 글 중 선택)",
-          "region": "미정",
-          "status": "미정"
+          "title": "동박낭",
+          "region": "국내",
+          "status": "임시저장",
+          "note": "오늘(12/12) 발행 예정"
         }
       ]
     },
