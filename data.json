@@ -382,10 +382,10 @@
     "note": "방문자수는 매일 배치로 갱신됩니다. data.json만 고쳐 push하면 이 화면이 자동으로 반영됩니다."
   },
   "ai_briefing": {
-    "as_of": "2026-12-11",
+    "as_of": "2026-12-12",
     "total_citations": "1만",
-    "dec_citations": "2.9천",
-    "dec_label": "12월 1~11일 누적",
+    "dec_citations": "3.3천",
+    "dec_label": "12월 1~12일 누적",
     "oct_baseline": 408,
     "oct_label": "10월 인용수 (12월 대상자 선정 기준)",
     "total_visitors": 267033,
@@ -414,6 +414,11 @@
       {
         "date": "2026-12-11",
         "month": "2.9천",
+        "total": null
+      },
+      {
+        "date": "2026-12-12",
+        "month": "3.3천",
         "total": null
       }
     ]

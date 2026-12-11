@@ -2036,9 +2036,61 @@
     });
   }
 
+  /* ═══════════════════════ 섹션 접기/펼치기 ═══════════════════════ */
+  var COLLAPSE_KEY = "hyang_collapsed_sections_v1";
+
+  function loadCollapsedMap() {
+    try {
+      var raw = localStorage.getItem(COLLAPSE_KEY);
+      var parsed = raw ? JSON.parse(raw) : {};
+      return parsed && typeof parsed === "object" ? parsed : {};
+    } catch (_) {
+      return {};
+    }
+  }
+
+  function saveCollapsedMap(map) {
+    try {
+      localStorage.setItem(COLLAPSE_KEY, JSON.stringify(map));
+    } catch (_) {}
+  }
+
+  function applySectionCollapse(sec, collapsed) {
+    sec.classList.toggle("is-collapsed", !!collapsed);
+    var btn = sec.querySelector(".sec-toggle");
+    if (btn) {
+      btn.setAttribute("aria-expanded", collapsed ? "false" : "true");
+      btn.textContent = collapsed ? "펼치기" : "접기";
+    }
+    if (!collapsed && sec.getAttribute("data-collapse") === "visitors" && chartInst && typeof chartInst.resize === "function") {
+      setTimeout(function () { try { chartInst.resize(); } catch (_) {} }, 30);
+    }
+  }
+
+  function setupSectionCollapse() {
+    var map = loadCollapsedMap();
+    var secs = document.querySelectorAll("section[data-collapse]");
+    secs.forEach(function (sec) {
+      var id = sec.getAttribute("data-collapse");
+      if (!id) return;
+      if (map[id]) applySectionCollapse(sec, true);
+      var btn = sec.querySelector(".sec-toggle");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        var next = !sec.classList.contains("is-collapsed");
+        applySectionCollapse(sec, next);
+        var cur = loadCollapsedMap();
+        if (next) cur[id] = true;
+        else delete cur[id];
+        saveCollapsedMap(cur);
+      });
+    });
+  }
+
   /* ═══════════════════════ 시작 ═══════════════════════ */
   function boot() {
     wire();
+    setupSectionCollapse();
     detectConfig();
     loadStatic();
     if (state.configured) initSupabase();
