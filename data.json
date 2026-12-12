@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-11 ~ 2026-12-18",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-12T12:01:23+09:00",
-    "updated_label": "2026-12-12 12:01",
+    "updated_at": "2026-12-12T13:01:42+09:00",
+    "updated_label": "2026-12-12 13:01",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "2,697",
+      "value": "2,700",
       "unit": "개",
-      "note": "36편 합계 · 평균 74.9",
+      "note": "36편 합계 · 평균 75.0",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-12T12:01:23+09:00",
-    "checked_label": "2026-12-12 12:01",
+    "checked_at": "2026-12-12T13:01:42+09:00",
+    "checked_label": "2026-12-12 13:01",
     "baseline": false,
     "count": 36,
-    "total": 2697,
-    "avg": 74.9,
+    "total": 2700,
+    "avg": 75.0,
     "new_total": 14,
     "new_posts": 7,
     "alarms": [
@@ -432,12 +432,12 @@
     {
       "date": "2026-12-12",
       "title": "제주 1월 동백 명소 동박낭 입장료·포토존·주차 후기",
-      "comments": 15,
-      "prev_comments": 11,
-      "delta": 4,
+      "comments": 18,
+      "prev_comments": 15,
+      "delta": 3,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 15건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 18건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
