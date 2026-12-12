@@ -4,25 +4,25 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-11 ~ 2026-12-18",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-12T08:02:15+09:00",
-    "updated_label": "2026-12-12 08:02",
+    "updated_at": "2026-12-12T09:02:10+09:00",
+    "updated_label": "2026-12-12 09:02",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
     {
       "id": "kpi-posts",
       "label": "11/9 이후 발행",
-      "value": "35",
+      "value": "36",
       "unit": "편",
-      "note": "최근 발행 12/11",
+      "note": "최근 발행 12/12",
       "tone": "indigo"
     },
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "2,678",
+      "value": "2,681",
       "unit": "개",
-      "note": "35편 합계 · 평균 76.5",
+      "note": "36편 합계 · 평균 74.5",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-12T08:02:15+09:00",
-    "checked_label": "2026-12-12 08:02",
+    "checked_at": "2026-12-12T09:02:10+09:00",
+    "checked_label": "2026-12-12 09:02",
     "baseline": false,
-    "count": 35,
-    "total": 2678,
-    "avg": 76.5,
+    "count": 36,
+    "total": 2681,
+    "avg": 74.5,
     "new_total": 14,
     "new_posts": 7,
     "alarms": [
@@ -175,10 +175,11 @@
       "today": true,
       "items": [
         {
-          "title": "동박낭",
-          "region": "국내",
-          "status": "임시저장",
-          "note": "오늘(12/12) 발행 예정"
+          "title": "제주 1월 동백 명소 동박낭 입장료·포토존·주차 후기",
+          "region": "제주",
+          "status": "발행완료",
+          "comments": 0,
+          "note": "댓글 0건 수집 중"
         }
       ]
     },
@@ -429,14 +430,26 @@
   },
   "posts_since_1109": [
     {
-      "date": "2026-12-11",
-      "title": "로마여행 트레비 분수 입장료 스페인 광장 도보 코스 후기",
-      "comments": 70,
-      "prev_comments": 56,
-      "delta": 14,
+      "date": "2026-12-12",
+      "title": "제주 1월 동백 명소 동박낭 입장료·포토존·주차 후기",
+      "comments": 0,
+      "prev_comments": 0,
+      "delta": 0,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 70건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 0건 쌓이는 중",
+      "reply_baseline": null,
+      "baseline": false
+    },
+    {
+      "date": "2026-12-11",
+      "title": "로마여행 트레비 분수 입장료 스페인 광장 도보 코스 후기",
+      "comments": 73,
+      "prev_comments": 70,
+      "delta": 3,
+      "has_new": false,
+      "reply_status": "수집중",
+      "new_comment_note": "답방 전 — 댓글 73건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
@@ -444,8 +457,8 @@
       "date": "2026-12-10",
       "title": "이천 시몬스 테라스 크리스마스 트리, 트윙클타임 주차 붕어빵 아기랑",
       "comments": 99,
-      "prev_comments": 97,
-      "delta": 2,
+      "prev_comments": 99,
+      "delta": 0,
       "has_new": false,
       "reply_status": "수집중",
       "new_comment_note": "답방 전 — 댓글 99건 쌓이는 중",
