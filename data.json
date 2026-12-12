@@ -303,8 +303,8 @@
   },
   "ai_briefing": {
     "as_of": "2026-12-12",
-    "total_citations": "1만",
-    "dec_citations": "3.3천",
+    "total_citations": "1.2만",
+    "dec_citations": "3.7천",
     "dec_label": "12월 1~12일 누적",
     "oct_baseline": 408,
     "oct_label": "10월 인용수 (12월 대상자 선정 기준)",
@@ -328,18 +328,18 @@
       },
       {
         "date": "2026-12-10",
-        "month": "2.1천",
-        "total": null
-      },
-      {
-        "date": "2026-12-11",
         "month": "2.9천",
         "total": null
       },
       {
-        "date": "2026-12-12",
+        "date": "2026-12-11",
         "month": "3.3천",
         "total": null
+      },
+      {
+        "date": "2026-12-12",
+        "month": "3.7천",
+        "total": "1.2만"
       }
     ]
   },
