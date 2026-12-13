@@ -684,6 +684,19 @@
       </div>
       <div class="ai-brief-stats" id="aiBriefStats"></div>
       <div class="ai-brief-hist" id="aiBriefHist" hidden></div>
+      <div class="ai-chart-wrap" id="aiBriefChartWrap" style="margin-top:16px" hidden>
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px">
+          <span class="hist-lbl" style="margin:0">인용수 추이</span>
+          <div class="chips" id="aiChartMode" style="margin:0">
+            <button type="button" class="chip is-active" data-aimode="daily">일별 증가</button>
+            <button type="button" class="chip" data-aimode="monthly">12월 누적</button>
+            <button type="button" class="chip" data-aimode="total">전체 누적</button>
+          </div>
+        </div>
+        <div class="chart-holder" style="height:210px">
+          <canvas id="aiBriefChart" aria-label="AI 브리핑 인용수 추이 그래프" role="img"></canvas>
+        </div>
+      </div>
       <div class="ai-brief-note" id="aiBriefNote" hidden></div>
     </div>
     </div>

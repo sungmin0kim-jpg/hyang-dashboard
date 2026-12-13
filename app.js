@@ -63,6 +63,8 @@
   };
 
   var chartInst = null;
+  var aiChartInst = null;
+  var aiChartMode = "daily";
 
   /* ─────────────────────────── 작은 도구들 ─────────────────────────── */
   function $(id) {
@@ -574,6 +576,8 @@
       }
     }
 
+    renderAIBriefChart(hist, b);
+
     var note = $("aiBriefNote");
     if (note) {
       note.innerHTML = "";
@@ -585,6 +589,154 @@
         note.hidden = true;
       }
     }
+  }
+
+  function renderAIBriefChart(hist, b) {
+    var wrap = $("aiBriefChartWrap");
+    var canvas = $("aiBriefChart");
+    if (!wrap || !canvas) return;
+
+    if (!hist || hist.length < 2) {
+      wrap.hidden = true;
+      if (aiChartInst) { aiChartInst.destroy(); aiChartInst = null; }
+      return;
+    }
+    wrap.hidden = false;
+
+    /* 모드 버튼 바인딩 (한 번만) */
+    var chips = document.querySelectorAll("#aiChartMode button");
+    for (var m = 0; m < chips.length; m++) {
+      chips[m].onclick = function () {
+        aiChartMode = this.getAttribute("data-aimode");
+        for (var k = 0; k < chips.length; k++) {
+          if (chips[k] === this) chips[k].classList.add("is-active");
+          else chips[k].classList.remove("is-active");
+        }
+        renderAIBriefChart(hist, b);
+      };
+    }
+
+    if (aiChartInst) { aiChartInst.destroy(); aiChartInst = null; }
+    if (typeof window.Chart === "undefined") return;
+
+    var dark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var purpleLine = dark ? "#c084fc" : "#7c3aed";
+    var purpleFill = dark ? "rgba(192,132,252,.18)" : "rgba(124,58,237,.12)";
+
+    var labels = [];
+    var points = [];
+    var displayUnits = [];
+
+    if (aiChartMode === "daily") {
+      /* 일별 순증가분 */
+      for (var i = 1; i < hist.length; i++) {
+        var curr = hist[i];
+        var prev = hist[i - 1];
+        var cN = typeof curr.month_num === "number" ? curr.month_num : parseCount(curr.month);
+        var pN = typeof prev.month_num === "number" ? prev.month_num : parseCount(prev.month);
+        labels.push(mdLabel(curr.date));
+        if (cN !== null && pN !== null) {
+          var delta = cN - pN;
+          points.push(delta);
+          displayUnits.push((delta > 0 ? "+" : "") + delta.toLocaleString() + "회");
+        } else {
+          points.push(0);
+          displayUnits.push("—");
+        }
+      }
+    } else if (aiChartMode === "monthly") {
+      /* 당월(12월) 누적 */
+      hist.forEach(function (h) {
+        labels.push(mdLabel(h.date));
+        var val = typeof h.month_num === "number" ? h.month_num : parseCount(h.month);
+        points.push(val !== null ? val : 0);
+        displayUnits.push(h.month || "—");
+      });
+    } else {
+      /* 전체 누적 (스냅샷이 없으면 당월 누적 기반 추정) */
+      hist.forEach(function (h) {
+        labels.push(mdLabel(h.date));
+        var totVal = typeof h.total_num === "number" ? h.total_num : parseCount(h.total);
+        if (totVal === null) {
+          var mVal = typeof h.month_num === "number" ? h.month_num : parseCount(h.month);
+          totVal = mVal;
+        }
+        points.push(totVal !== null ? totVal : 0);
+        displayUnits.push(h.total || h.month || "—");
+      });
+    }
+
+    var ctx = canvas.getContext("2d");
+    var isBar = aiChartMode === "daily";
+
+    var aiValueLabels = {
+      id: "aiValueLabels",
+      afterDatasetsDraw: function (chart) {
+        var c = chart.ctx;
+        var meta = chart.getDatasetMeta(0);
+        c.save();
+        c.font = "700 11px Pretendard, system-ui, sans-serif";
+        c.fillStyle = dark ? "#e8edf9" : "#16203a";
+        c.textAlign = "center";
+        meta.data.forEach(function (pt, idx) {
+          var y = isBar ? pt.y - 6 : pt.y - 10;
+          c.fillText(displayUnits[idx] || "", pt.x, y);
+        });
+        c.restore();
+      }
+    };
+
+    aiChartInst = new window.Chart(ctx, {
+      type: isBar ? "bar" : "line",
+      data: {
+        labels: labels,
+        datasets: [{
+          data: points,
+          borderColor: purpleLine,
+          backgroundColor: isBar ? purpleLine : purpleFill,
+          borderWidth: isBar ? 0 : 2.5,
+          borderRadius: isBar ? 8 : 0,
+          barThickness: isBar ? 32 : undefined,
+          maxBarThickness: 48,
+          fill: !isBar,
+          tension: 0.35,
+          pointRadius: 4.5,
+          pointHoverRadius: 6.5,
+          pointBackgroundColor: dark ? "#0b1020" : "#ffffff",
+          pointBorderColor: purpleLine,
+          pointBorderWidth: 2.5
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        layout: { padding: { top: 22, right: 12, left: 6, bottom: 0 } },
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            backgroundColor: dark ? "#1c2740" : "#101b33",
+            padding: 8,
+            displayColors: false,
+            callbacks: {
+              label: function (c) {
+                return displayUnits[c.dataIndex] || (c.parsed.y + "회");
+              }
+            }
+          }
+        },
+        scales: {
+          x: {
+            grid: { display: false },
+            ticks: { color: dark ? "#9aa7c2" : "#6b7794", font: { size: 11 } }
+          },
+          y: {
+            display: false,
+            suggestedMin: 0
+          }
+        }
+      },
+      plugins: [aiValueLabels]
+    });
   }
 
   function renderChart(v) {
