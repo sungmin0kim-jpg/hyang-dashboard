@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-11 ~ 2026-12-18",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-13T09:11:53+09:00",
-    "updated_label": "2026-12-13 09:11",
+    "updated_at": "2026-12-13T10:03:32+09:00",
+    "updated_label": "2026-12-13 10:03",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "2,742",
+      "value": "2,744",
       "unit": "개",
-      "note": "37편 합계 · 평균 74.1",
+      "note": "37편 합계 · 평균 74.2",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-13T09:11:53+09:00",
-    "checked_label": "2026-12-13 09:11",
+    "checked_at": "2026-12-13T10:03:32+09:00",
+    "checked_label": "2026-12-13 10:03",
     "baseline": false,
     "count": 37,
-    "total": 2742,
-    "avg": 74.1,
+    "total": 2744,
+    "avg": 74.2,
     "new_total": 0,
     "new_posts": 0,
     "alarms": []
@@ -352,14 +352,14 @@
     {
       "date": "2026-12-13",
       "title": "제주 안돌오름 비밀의 숲 후기 입장료·가는길·사진 포인트",
-      "comments": 0,
+      "comments": 2,
       "prev_comments": 0,
-      "delta": 0,
+      "delta": 2,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 0건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 2건 쌓이는 중",
       "reply_baseline": null,
-      "baseline": false
+      "baseline": true
     },
     {
       "date": "2026-12-12",
