@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-11 ~ 2026-12-18",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-13T21:03:27+09:00",
-    "updated_label": "2026-12-13 21:03",
+    "updated_at": "2026-12-14T08:10:38+09:00",
+    "updated_label": "2026-12-14 08:10",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "2,774",
+      "value": "2,790",
       "unit": "개",
-      "note": "37편 합계 · 평균 75.0",
+      "note": "37편 합계 · 평균 75.4",
       "tone": "teal"
     },
     {
@@ -59,49 +59,35 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-13T21:03:27+09:00",
-    "checked_label": "2026-12-13 21:03",
+    "checked_at": "2026-12-14T08:10:38+09:00",
+    "checked_label": "2026-12-14 08:10",
     "baseline": false,
     "count": 37,
-    "total": 2774,
-    "avg": 75.0,
+    "total": 2790,
+    "avg": 75.4,
     "new_total": 0,
     "new_posts": 0,
     "alarms": []
   },
   "schedule": [
     {
-      "date": "2026-12-12",
-      "dow": "토",
-      "today": false,
-      "items": [
-        {
-          "title": "제주 1월 동백 명소 동박낭 입장료·포토존·주차 후기",
-          "region": "제주",
-          "status": "발행완료",
-          "comments": 60,
-          "note": "댓글 60건"
-        }
-      ]
-    },
-    {
       "date": "2026-12-13",
       "dow": "일",
-      "today": true,
+      "today": false,
       "items": [
         {
           "title": "제주 안돌오름 비밀의 숲 후기 입장료·가는길·사진 포인트",
           "region": "제주",
           "status": "발행완료",
-          "comments": 0,
-          "note": "댓글 0건 수집 중"
+          "comments": 46,
+          "note": "댓글 46건"
         }
       ]
     },
     {
       "date": "2026-12-14",
       "dow": "월",
-      "today": false,
+      "today": true,
       "items": [
         {
           "title": "미정 (임시저장 대기 글 중 선택)",
@@ -161,6 +147,18 @@
     {
       "date": "2026-12-19",
       "dow": "토",
+      "today": false,
+      "items": [
+        {
+          "title": "미정 (임시저장 대기 글 중 선택)",
+          "region": "미정",
+          "status": "미정"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "dow": "일",
       "today": false,
       "items": [
         {
@@ -362,24 +360,24 @@
     {
       "date": "2026-12-13",
       "title": "제주 안돌오름 비밀의 숲 후기 입장료·가는길·사진 포인트",
-      "comments": 31,
-      "prev_comments": 29,
-      "delta": 2,
+      "comments": 46,
+      "prev_comments": 31,
+      "delta": 15,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 31건 쌓이는 중",
-      "reply_baseline": null,
+      "new_comment_note": "답방 전 — 댓글 46건 쌓이는 중",
+      "reply_baseline": 46,
       "baseline": true
     },
     {
       "date": "2026-12-12",
       "title": "제주 1월 동백 명소 동박낭 입장료·포토존·주차 후기",
-      "comments": 61,
+      "comments": 62,
       "prev_comments": 60,
-      "delta": 1,
+      "delta": 2,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 61건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 62건 쌓이는 중",
       "reply_baseline": 60,
       "baseline": true
     },
