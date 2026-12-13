@@ -876,7 +876,11 @@
     <div class="mini-title">이 날에 배정된 글</div>
     <div class="adm-list" id="assignCurrent"></div>
 
-    <div class="mini-title" style="margin-top:16px">글감·초안에서 고르기</div>
+    <div class="mini-title" style="margin-top:16px;display:flex;align-items:center;justify-content:space-between">
+      <span>글감·초안에서 고르기</span>
+      <span class="hint" id="assignCountHint" style="font-size:12px;font-weight:normal"></span>
+    </div>
+    <div class="chips" id="assignFilter" style="margin:8px 0"></div>
     <div class="adm-list" id="assignCandidates"></div>
     <p class="note-line" id="assignHint"></p>
   </div>

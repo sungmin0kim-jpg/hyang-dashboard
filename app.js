@@ -58,6 +58,7 @@
     postFilter: "all",
     postShown: PAGE_SIZE,
     assignDate: null,
+    assignFilter: "all",
     busy: false
   };
 
@@ -1243,23 +1244,53 @@
       cur.appendChild(row);
     });
 
-    /* 고를 수 있는 글감·초안 */
+    /* 고를 수 있는 글감·초안 (필터 및 액션 버튼 지원) */
+    var chips = $("assignFilter");
+    var countHint = $("assignCountHint");
+    var counts = { all: 0, idea: 0, draft: 0, scheduled: 0 };
     var rank = { scheduled: 0, draft: 1, idea: 2 };
-    var pool = state.posts.filter(function (p) {
-      return p.status === "idea" || p.status === "draft" || p.status === "scheduled";
+
+    var poolAll = state.posts.filter(function (p) {
+      if (p.status === "idea" || p.status === "draft" || p.status === "scheduled") {
+        counts.all += 1;
+        if (counts[p.status] !== undefined) counts[p.status] += 1;
+        return true;
+      }
+      return false;
     }).sort(function (a, b) {
       return ((rank[a.status] === undefined ? 9 : rank[a.status]) - (rank[b.status] === undefined ? 9 : rank[b.status])) ||
         String(b.updated_at || "").localeCompare(String(a.updated_at || ""));
     });
 
-    if (!pool.length) {
-      cand.appendChild(emptyRow("글감·초안이 없습니다. 위에서 제목을 입력해 바로 추가할 수 있습니다."));
-      if (hint) hint.textContent = "";
-    } else if (hint) {
-      hint.textContent = "글감을 고르면 예약으로 바뀌고, 초안·예약 글은 상태 그대로 이 날로 옮겨집니다.";
+    if (chips) {
+      chips.innerHTML = "";
+      [["all", "전체"], ["idea", "글감"], ["draft", "초안"], ["scheduled", "예약"]].forEach(function (f) {
+        var b = el("button", "chip" + (state.assignFilter === f[0] ? " is-active" : ""), f[1] + " " + counts[f[0]]);
+        b.type = "button";
+        b.addEventListener("click", function () {
+          state.assignFilter = f[0];
+          renderAssign();
+        });
+        chips.appendChild(b);
+      });
     }
 
-    pool.slice(0, 40).forEach(function (p) {
+    var pool = poolAll.filter(function (p) {
+      return state.assignFilter === "all" || p.status === state.assignFilter;
+    });
+
+    if (countHint) {
+      countHint.textContent = (state.assignFilter === "all" ? "전체 " : (POST_LABEL[state.assignFilter] || "") + " ") + pool.length + "개";
+    }
+
+    if (!pool.length) {
+      cand.appendChild(emptyRow("해당 상태의 글감·초안이 없습니다."));
+      if (hint) hint.textContent = "";
+    } else if (hint) {
+      hint.textContent = "글감을 고르면 예약으로 바뀌고, [수정]·[삭제]로 불필요한 글감을 바로 정리할 수 있습니다.";
+    }
+
+    pool.slice(0, 50).forEach(function (p) {
       var row = el("div", "adm-row");
       var main = el("div", "adm-main");
       main.appendChild(el("div", "adm-title", p.title || "(제목 없음)"));
@@ -1277,6 +1308,30 @@
       pick.type = "button";
       pick.addEventListener("click", function () { assignPost(p, date); });
       acts.appendChild(pick);
+
+      var edit = el("button", "btn sm", "수정");
+      edit.type = "button";
+      edit.addEventListener("click", function () {
+        closeModal("assignModal");
+        openPostEditor(p.id);
+      });
+      acts.appendChild(edit);
+
+      var del = el("button", "btn sm danger", "삭제");
+      del.type = "button";
+      del.addEventListener("click", function () {
+        if (!window.confirm("'" + (p.title || "(제목 없음)") + "' 글감을 삭제할까요? (되돌릴 수 없습니다)")) return;
+        state.sb.from("blog_posts").delete().eq("id", p.id)
+          .then(function (res) {
+            if (res.error) throw res.error;
+            toast("삭제했습니다.");
+            return loadLiveData();
+          })
+          .then(function () { renderAssign(); })
+          .catch(function (e) { toast("삭제 실패: " + msgOf(e)); });
+      });
+      acts.appendChild(del);
+
       row.appendChild(acts);
       cand.appendChild(row);
     });
