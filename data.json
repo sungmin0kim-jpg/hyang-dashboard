@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-11 ~ 2026-12-18",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-15T05:12:00+09:00",
-    "updated_label": "2026-12-15 05:12",
+    "updated_at": "2026-12-15T08:02:50+09:00",
+    "updated_label": "2026-12-15 08:02",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "2,867",
+      "value": "2,891",
       "unit": "개",
-      "note": "38편 합계 · 평균 75.4",
+      "note": "38편 합계 · 평균 76.1",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-14T21:06:04+09:00",
-    "checked_label": "2026-12-14 21:06",
+    "checked_at": "2026-12-15T08:02:50+09:00",
+    "checked_label": "2026-12-15 08:02",
     "baseline": false,
     "count": 38,
-    "total": 2867,
-    "avg": 75.4,
+    "total": 2891,
+    "avg": 76.1,
     "new_total": 1,
     "new_posts": 1,
     "alarms": [
@@ -84,37 +84,23 @@
   },
   "schedule": [
     {
-      "date": "2026-12-13",
-      "dow": "일",
-      "today": false,
-      "items": [
-        {
-          "title": "제주 안돌오름 비밀의 숲 후기 입장료·가는길·사진 포인트",
-          "region": "제주",
-          "status": "발행완료",
-          "comments": 75,
-          "note": "댓글 75건"
-        }
-      ]
-    },
-    {
       "date": "2026-12-14",
       "dow": "월",
-      "today": true,
+      "today": false,
       "items": [
         {
           "title": "바티칸 박물관 반나절 코스 동선, 성 베드로 광장 올드브리지 젤라또 후기",
           "region": "로마",
           "status": "발행완료",
-          "comments": 35,
-          "note": "댓글 35건 수집 중"
+          "comments": 63,
+          "note": "댓글 63건 수집 중"
         }
       ]
     },
     {
       "date": "2026-12-15",
       "dow": "화",
-      "today": false,
+      "today": true,
       "items": [
         {
           "title": "바티칸 박물관 입장료 예약 방법 로마 지하철 가는 법 2026",
@@ -176,6 +162,18 @@
     {
       "date": "2026-12-20",
       "dow": "일",
+      "today": false,
+      "items": [
+        {
+          "title": "미정 (임시저장 대기 글 중 선택)",
+          "region": "미정",
+          "status": "미정"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "dow": "월",
       "today": false,
       "items": [
         {
@@ -387,36 +385,36 @@
     {
       "date": "2026-12-14",
       "title": "바티칸 박물관 반나절 코스 동선, 성 베드로 광장 올드브리지 젤라또 후기",
-      "comments": 43,
-      "prev_comments": 40,
-      "delta": 3,
+      "comments": 63,
+      "prev_comments": 43,
+      "delta": 20,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 43건 쌓이는 중",
-      "reply_baseline": null,
+      "new_comment_note": "답방 전 — 댓글 63건 쌓이는 중",
+      "reply_baseline": 63,
       "baseline": true
     },
     {
       "date": "2026-12-13",
       "title": "제주 안돌오름 비밀의 숲 후기 입장료·가는길·사진 포인트",
-      "comments": 77,
+      "comments": 80,
       "prev_comments": 46,
-      "delta": 31,
+      "delta": 34,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 77건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 80건 쌓이는 중",
       "reply_baseline": 46,
       "baseline": true
     },
     {
       "date": "2026-12-12",
       "title": "제주 1월 동백 명소 동박낭 입장료·포토존·주차 후기",
-      "comments": 64,
+      "comments": 65,
       "prev_comments": 60,
-      "delta": 4,
+      "delta": 5,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 64건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 65건 쌓이는 중",
       "reply_baseline": 60,
       "baseline": true
     },
