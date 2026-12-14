@@ -332,7 +332,7 @@
   "ai_briefing": {
     "as_of": "2026-12-14",
     "total_citations": "1.2만",
-    "dec_citations": "4.0천",
+    "dec_citations": "4.3천",
     "dec_label": "12월 1~14일 누적",
     "oct_baseline": 408,
     "oct_label": "10월 인용수 (12월 대상자 선정 기준)",
@@ -376,7 +376,7 @@
       },
       {
         "date": "2026-12-14",
-        "month": "4.0천",
+        "month": "4.3천",
         "total": "1.2만"
       }
     ]
