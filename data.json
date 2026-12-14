@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-11 ~ 2026-12-18",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-14T09:10:43+09:00",
-    "updated_label": "2026-12-14 09:10",
+    "updated_at": "2026-12-14T10:08:54+09:00",
+    "updated_label": "2026-12-14 10:08",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "2,793",
+      "value": "2,801",
       "unit": "개",
-      "note": "37편 합계 · 평균 75.5",
+      "note": "37편 합계 · 평균 75.7",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-14T09:10:43+09:00",
-    "checked_label": "2026-12-14 09:10",
+    "checked_at": "2026-12-14T10:08:54+09:00",
+    "checked_label": "2026-12-14 10:08",
     "baseline": false,
     "count": 37,
-    "total": 2793,
-    "avg": 75.5,
+    "total": 2801,
+    "avg": 75.7,
     "new_total": 1,
     "new_posts": 1,
     "alarms": [
@@ -373,24 +373,24 @@
     {
       "date": "2026-12-13",
       "title": "제주 안돌오름 비밀의 숲 후기 입장료·가는길·사진 포인트",
-      "comments": 48,
+      "comments": 55,
       "prev_comments": 46,
-      "delta": 2,
+      "delta": 9,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 48건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 55건 쌓이는 중",
       "reply_baseline": 46,
       "baseline": true
     },
     {
       "date": "2026-12-12",
       "title": "제주 1월 동백 명소 동박낭 입장료·포토존·주차 후기",
-      "comments": 62,
+      "comments": 63,
       "prev_comments": 60,
-      "delta": 2,
+      "delta": 3,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 62건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 63건 쌓이는 중",
       "reply_baseline": 60,
       "baseline": true
     },
