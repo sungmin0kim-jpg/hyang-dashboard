@@ -4,25 +4,25 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-11 ~ 2026-12-18",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-14T13:04:20+09:00",
-    "updated_label": "2026-12-14 13:04",
+    "updated_at": "2026-12-14T14:09:43+09:00",
+    "updated_label": "2026-12-14 14:09",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
     {
       "id": "kpi-posts",
       "label": "11/9 이후 발행",
-      "value": "37",
+      "value": "38",
       "unit": "편",
-      "note": "최근 발행 12/13",
+      "note": "최근 발행 12/14",
       "tone": "indigo"
     },
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "2,819",
+      "value": "2,826",
       "unit": "개",
-      "note": "37편 합계 · 평균 76.2",
+      "note": "38편 합계 · 평균 74.4",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-14T13:04:20+09:00",
-    "checked_label": "2026-12-14 13:04",
+    "checked_at": "2026-12-14T14:09:43+09:00",
+    "checked_label": "2026-12-14 14:09",
     "baseline": false,
-    "count": 37,
-    "total": 2819,
-    "avg": 76.2,
+    "count": 38,
+    "total": 2826,
+    "avg": 74.4,
     "new_total": 1,
     "new_posts": 1,
     "alarms": [
@@ -92,8 +92,8 @@
           "title": "제주 안돌오름 비밀의 숲 후기 입장료·가는길·사진 포인트",
           "region": "제주",
           "status": "발행완료",
-          "comments": 46,
-          "note": "댓글 46건"
+          "comments": 75,
+          "note": "댓글 75건"
         }
       ]
     },
@@ -103,9 +103,11 @@
       "today": true,
       "items": [
         {
-          "title": "미정 (임시저장 대기 글 중 선택)",
-          "region": "미정",
-          "status": "미정"
+          "title": "바티칸 박물관 반나절 코스 동선, 성 베드로 광장 올드브리지 젤라또 후기",
+          "region": "로마",
+          "status": "발행완료",
+          "comments": 5,
+          "note": "댓글 5건 수집 중"
         }
       ]
     },
@@ -371,14 +373,26 @@
   },
   "posts_since_1109": [
     {
-      "date": "2026-12-13",
-      "title": "제주 안돌오름 비밀의 숲 후기 입장료·가는길·사진 포인트",
-      "comments": 73,
-      "prev_comments": 46,
-      "delta": 27,
+      "date": "2026-12-14",
+      "title": "바티칸 박물관 반나절 코스 동선, 성 베드로 광장 올드브리지 젤라또 후기",
+      "comments": 5,
+      "prev_comments": 5,
+      "delta": 0,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 73건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 5건 쌓이는 중",
+      "reply_baseline": null,
+      "baseline": false
+    },
+    {
+      "date": "2026-12-13",
+      "title": "제주 안돌오름 비밀의 숲 후기 입장료·가는길·사진 포인트",
+      "comments": 75,
+      "prev_comments": 46,
+      "delta": 29,
+      "has_new": false,
+      "reply_status": "수집중",
+      "new_comment_note": "답방 전 — 댓글 75건 쌓이는 중",
       "reply_baseline": 46,
       "baseline": true
     },
