@@ -2,10 +2,10 @@
   "meta": {
     "blog": "향뜰리에",
     "subtitle": "블로그 운영 대시보드",
-    "period": "2026-12-11 ~ 2026-12-18",
+    "period": "2026-12-15 ~ 2026-12-22",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-15T21:02:47+09:00",
-    "updated_label": "2026-12-15 21:02",
+    "updated_at": "2026-12-16T08:03:55+09:00",
+    "updated_label": "2026-12-16 08:03",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "2,936",
+      "value": "2,963",
       "unit": "개",
-      "note": "39편 합계 · 평균 75.3",
+      "note": "39편 합계 · 평균 76.0",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-15T21:02:47+09:00",
-    "checked_label": "2026-12-15 21:02",
+    "checked_at": "2026-12-16T08:03:55+09:00",
+    "checked_label": "2026-12-16 08:03",
     "baseline": false,
     "count": 39,
-    "total": 2936,
-    "avg": 75.3,
+    "total": 2963,
+    "avg": 76.0,
     "new_total": 1,
     "new_posts": 1,
     "alarms": [
@@ -84,43 +84,29 @@
   },
   "schedule": [
     {
-      "date": "2026-12-14",
-      "dow": "월",
-      "today": false,
-      "items": [
-        {
-          "title": "바티칸 박물관 반나절 코스 동선, 성 베드로 광장 올드브리지 젤라또 후기",
-          "region": "로마",
-          "status": "발행완료",
-          "comments": 67,
-          "note": "댓글 67건 수집 중"
-        }
-      ]
-    },
-    {
       "date": "2026-12-15",
       "dow": "화",
-      "today": true,
+      "today": false,
       "items": [
         {
           "title": "바티칸 박물관 입장료 예약 방법 로마 지하철 가는 법",
           "region": "로마",
           "status": "발행완료",
-          "comments": 41,
-          "note": "댓글 41건 수집 중"
+          "comments": 66,
+          "note": "댓글 66건 수집 중"
         }
       ]
     },
     {
       "date": "2026-12-16",
       "dow": "수",
-      "today": false,
+      "today": true,
       "items": [
         {
-          "title": "잠실 롯데타운 크리스마스 마켓 2026 무료입장 송파구청 주차 꿀팁",
+          "title": "잠실 롯데타운 크리스마스 마켓 2026 무료입장 회전목마 송파구청 주차 꿀팁",
           "region": "서울",
           "status": "예정",
-          "note": "신규 · 사진 19장"
+          "note": "오늘 오전 발행 예정 · 사진 19장"
         }
       ]
     },
@@ -130,9 +116,10 @@
       "today": false,
       "items": [
         {
-          "title": "미정 (임시저장 대기 글 중 선택)",
-          "region": "미정",
-          "status": "미정"
+          "title": "서울 호텔 크리스마스트리 5곳 신라 시그니엘 콘래드 하얏트 워커힐",
+          "region": "서울",
+          "status": "예정",
+          "note": "신규 비교 · 사진 18장 · 양쪽 비서 검수 완료"
         }
       ]
     },
@@ -142,9 +129,10 @@
       "today": false,
       "items": [
         {
-          "title": "미정 (임시저장 대기 글 중 선택)",
-          "region": "미정",
-          "status": "미정"
+          "title": "그랜드 하얏트 서울 아기랑 크리스마스 트리 아이스링크 뷰 수영장 주차",
+          "region": "서울",
+          "status": "예정",
+          "note": "신규 · 사진 27장 · 양쪽 비서 검수 완료"
         }
       ]
     },
@@ -154,9 +142,10 @@
       "today": false,
       "items": [
         {
-          "title": "미정 (임시저장 대기 글 중 선택)",
-          "region": "미정",
-          "status": "미정"
+          "title": "그랜드 하얏트 서울 조식 더 테라스 키친 가격 메뉴 2026 후기",
+          "region": "서울",
+          "status": "예정",
+          "note": "신규 · 사진 20장 · 양쪽 비서 검수 완료"
         }
       ]
     },
@@ -168,7 +157,8 @@
         {
           "title": "미정 (임시저장 대기 글 중 선택)",
           "region": "미정",
-          "status": "미정"
+          "status": "미정",
+          "note": "로마 도보 1·2편, 분당 스시야 등 대기"
         }
       ]
     },
@@ -180,7 +170,21 @@
         {
           "title": "미정 (임시저장 대기 글 중 선택)",
           "region": "미정",
-          "status": "미정"
+          "status": "미정",
+          "note": "로마 도보 1·2편, 분당 스시야 등 대기"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "dow": "화",
+      "today": false,
+      "items": [
+        {
+          "title": "미정 (임시저장 대기 글 중 선택)",
+          "region": "미정",
+          "status": "미정",
+          "note": "로마 도보 1·2편, 분당 스시야 등 대기"
         }
       ]
     }
@@ -396,36 +400,36 @@
     {
       "date": "2026-12-15",
       "title": "바티칸 박물관 입장료 예약 방법 로마 지하철 가는 법",
-      "comments": 41,
-      "prev_comments": 35,
-      "delta": 6,
+      "comments": 66,
+      "prev_comments": 41,
+      "delta": 25,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 41건 쌓이는 중",
-      "reply_baseline": null,
+      "new_comment_note": "답방 전 — 댓글 66건 쌓이는 중",
+      "reply_baseline": 66,
       "baseline": true
     },
     {
       "date": "2026-12-14",
       "title": "바티칸 박물관 반나절 코스 동선, 성 베드로 광장 올드브리지 젤라또 후기",
-      "comments": 67,
+      "comments": 68,
       "prev_comments": 63,
-      "delta": 4,
+      "delta": 5,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 67건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 68건 쌓이는 중",
       "reply_baseline": 63,
       "baseline": true
     },
     {
       "date": "2026-12-13",
       "title": "제주 안돌오름 비밀의 숲 후기 입장료·가는길·사진 포인트",
-      "comments": 80,
+      "comments": 81,
       "prev_comments": 46,
-      "delta": 34,
+      "delta": 35,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 80건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 81건 쌓이는 중",
       "reply_baseline": 46,
       "baseline": true
     },
