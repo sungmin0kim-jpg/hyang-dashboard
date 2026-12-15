@@ -4,25 +4,25 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-11 ~ 2026-12-18",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-15T09:03:34+09:00",
-    "updated_label": "2026-12-15 09:03",
+    "updated_at": "2026-12-15T10:03:31+09:00",
+    "updated_label": "2026-12-15 10:03",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
     {
       "id": "kpi-posts",
       "label": "11/9 이후 발행",
-      "value": "38",
+      "value": "39",
       "unit": "편",
-      "note": "최근 발행 12/14",
+      "note": "최근 발행 12/15",
       "tone": "indigo"
     },
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "2,892",
+      "value": "2,896",
       "unit": "개",
-      "note": "38편 합계 · 평균 76.1",
+      "note": "39편 합계 · 평균 74.3",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-15T09:03:34+09:00",
-    "checked_label": "2026-12-15 09:03",
+    "checked_at": "2026-12-15T10:03:31+09:00",
+    "checked_label": "2026-12-15 10:03",
     "baseline": false,
-    "count": 38,
-    "total": 2892,
-    "avg": 76.1,
+    "count": 39,
+    "total": 2896,
+    "avg": 74.3,
     "new_total": 1,
     "new_posts": 1,
     "alarms": [
@@ -92,8 +92,8 @@
           "title": "바티칸 박물관 반나절 코스 동선, 성 베드로 광장 올드브리지 젤라또 후기",
           "region": "로마",
           "status": "발행완료",
-          "comments": 64,
-          "note": "댓글 64건 수집 중"
+          "comments": 66,
+          "note": "댓글 66건 수집 중"
         }
       ]
     },
@@ -103,10 +103,11 @@
       "today": true,
       "items": [
         {
-          "title": "바티칸 박물관 입장료 예약 방법 로마 지하철 가는 법 2026",
+          "title": "바티칸 박물관 입장료 예약 방법 로마 지하철 가는 법",
           "region": "로마",
-          "status": "예정",
-          "note": "바티칸 2편"
+          "status": "발행완료",
+          "comments": 2,
+          "note": "댓글 2건 수집 중"
         }
       ]
     },
@@ -383,14 +384,26 @@
   },
   "posts_since_1109": [
     {
-      "date": "2026-12-14",
-      "title": "바티칸 박물관 반나절 코스 동선, 성 베드로 광장 올드브리지 젤라또 후기",
-      "comments": 64,
-      "prev_comments": 63,
-      "delta": 1,
+      "date": "2026-12-15",
+      "title": "바티칸 박물관 입장료 예약 방법 로마 지하철 가는 법",
+      "comments": 2,
+      "prev_comments": 2,
+      "delta": 0,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 64건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 2건 쌓이는 중",
+      "reply_baseline": null,
+      "baseline": false
+    },
+    {
+      "date": "2026-12-14",
+      "title": "바티칸 박물관 반나절 코스 동선, 성 베드로 광장 올드브리지 젤라또 후기",
+      "comments": 66,
+      "prev_comments": 63,
+      "delta": 3,
+      "has_new": false,
+      "reply_status": "수집중",
+      "new_comment_note": "답방 전 — 댓글 66건 쌓이는 중",
       "reply_baseline": 63,
       "baseline": true
     },
