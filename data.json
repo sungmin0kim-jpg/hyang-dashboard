@@ -326,15 +326,20 @@
         "date": "2026-12-14",
         "label": "12/14 (월)",
         "count": 450
+      },
+      {
+        "date": "2026-12-15",
+        "label": "12/15 (화)",
+        "count": 373
       }
     ],
     "note": "방문자수는 매일 배치로 갱신됩니다. data.json만 고쳐 push하면 이 화면이 자동으로 반영됩니다."
   },
   "ai_briefing": {
-    "as_of": "2026-12-14",
-    "total_citations": "1.2만",
-    "dec_citations": "4.3천",
-    "dec_label": "12월 1~14일 누적",
+    "as_of": "2026-12-15",
+    "total_citations": "1.3만",
+    "dec_citations": "4.7천",
+    "dec_label": "12월 1~15일 누적",
     "oct_baseline": 408,
     "oct_label": "10월 인용수 (12월 대상자 선정 기준)",
     "total_visitors": 267033,
@@ -379,6 +384,11 @@
         "date": "2026-12-14",
         "month": "4.3천",
         "total": "1.2만"
+      },
+      {
+        "date": "2026-12-15",
+        "month": "4.7천",
+        "total": "1.3만"
       }
     ]
   },
