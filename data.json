@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-15 ~ 2026-12-22",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-16T18:03:39+09:00",
-    "updated_label": "2026-12-16 18:03",
+    "updated_at": "2026-12-16T19:02:55+09:00",
+    "updated_label": "2026-12-16 19:02",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,7 +20,7 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,021",
+      "value": "3,022",
       "unit": "개",
       "note": "40편 합계 · 평균 75.5",
       "tone": "teal"
@@ -59,11 +59,11 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-16T18:03:39+09:00",
-    "checked_label": "2026-12-16 18:03",
+    "checked_at": "2026-12-16T19:02:55+09:00",
+    "checked_label": "2026-12-16 19:02",
     "baseline": false,
     "count": 40,
-    "total": 3021,
+    "total": 3022,
     "avg": 75.5,
     "new_total": 1,
     "new_posts": 1,
@@ -106,8 +106,8 @@
           "title": "잠실 롯데타운 크리스마스 마켓 2026 회전목마 무료입장 잠실역 주차 꿀팁",
           "region": "서울",
           "status": "발행완료",
-          "note": "오늘 발행 완료 · 댓글 58건",
-          "comments": 58
+          "note": "오늘 발행 완료 · 댓글 59건",
+          "comments": 59
         }
       ]
     },
@@ -401,12 +401,12 @@
     {
       "date": "2026-12-16",
       "title": "잠실 롯데타운 크리스마스 마켓 2026 회전목마 무료입장 잠실역 주차 꿀팁",
-      "comments": 58,
-      "prev_comments": 52,
-      "delta": 6,
+      "comments": 59,
+      "prev_comments": 58,
+      "delta": 1,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 58건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 59건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
