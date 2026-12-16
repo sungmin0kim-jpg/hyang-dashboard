@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-15 ~ 2026-12-22",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-16T16:02:48+09:00",
-    "updated_label": "2026-12-16 16:02",
+    "updated_at": "2026-12-16T17:03:25+09:00",
+    "updated_label": "2026-12-16 17:03",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,009",
+      "value": "3,014",
       "unit": "개",
-      "note": "40편 합계 · 평균 75.2",
+      "note": "40편 합계 · 평균 75.3",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-16T16:02:48+09:00",
-    "checked_label": "2026-12-16 16:02",
+    "checked_at": "2026-12-16T17:03:25+09:00",
+    "checked_label": "2026-12-16 17:03",
     "baseline": false,
     "count": 40,
-    "total": 3009,
-    "avg": 75.2,
+    "total": 3014,
+    "avg": 75.3,
     "new_total": 1,
     "new_posts": 1,
     "alarms": [
@@ -106,8 +106,8 @@
           "title": "잠실 롯데타운 크리스마스 마켓 2026 회전목마 무료입장 잠실역 주차 꿀팁",
           "region": "서울",
           "status": "발행완료",
-          "note": "오늘 발행 완료 · 댓글 46건",
-          "comments": 46
+          "note": "오늘 발행 완료 · 댓글 52건",
+          "comments": 52
         }
       ]
     },
@@ -401,12 +401,12 @@
     {
       "date": "2026-12-16",
       "title": "잠실 롯데타운 크리스마스 마켓 2026 회전목마 무료입장 잠실역 주차 꿀팁",
-      "comments": 46,
-      "prev_comments": 41,
-      "delta": 5,
+      "comments": 52,
+      "prev_comments": 46,
+      "delta": 6,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 46건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 52건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
@@ -581,12 +581,12 @@
     {
       "date": "2026-12-03",
       "title": "이천하이닉스맛집 면사부 하이닉스직영점 후기｜자가생면·직화불고기·만두",
-      "comments": 107,
+      "comments": 106,
       "prev_comments": 107,
-      "delta": 0,
+      "delta": -1,
       "has_new": false,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 107건 유지 — 새 댓글 없음",
+      "new_comment_note": "기록 107건 → 현재 106건 (감소)",
       "reply_baseline": 107,
       "baseline": true
     },
