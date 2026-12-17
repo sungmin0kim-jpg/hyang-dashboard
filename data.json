@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-15 ~ 2026-12-22",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-17T17:07:06+09:00",
-    "updated_label": "2026-12-17 17:07",
+    "updated_at": "2026-12-17T18:06:37+09:00",
+    "updated_label": "2026-12-17 18:06",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,096",
+      "value": "3,102",
       "unit": "개",
-      "note": "41편 합계 · 평균 75.5",
+      "note": "41편 합계 · 평균 75.7",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-17T17:07:06+09:00",
-    "checked_label": "2026-12-17 17:07",
+    "checked_at": "2026-12-17T18:06:37+09:00",
+    "checked_label": "2026-12-17 18:06",
     "baseline": false,
     "count": 41,
-    "total": 3096,
-    "avg": 75.5,
+    "total": 3102,
+    "avg": 75.7,
     "new_total": 3,
     "new_posts": 3,
     "alarms": [
@@ -119,7 +119,8 @@
           "note": "댓글 78건",
           "comments": 78
         }
-      ]
+      ],
+      "note": "발행 완료 · 댓글 79건 수집중"
     },
     {
       "date": "2026-12-17",
@@ -134,7 +135,7 @@
           "comments": 19
         }
       ],
-      "note": "발행 완료 · 댓글 51건 수집중"
+      "note": "발행 완료 · 댓글 56건 수집중"
     },
     {
       "date": "2026-12-18",
@@ -436,24 +437,24 @@
     {
       "date": "2026-12-17",
       "title": "서울 호텔 크리스마스트리 5곳 신라 시그니엘 콘래드 하얏트 워커힐",
-      "comments": 51,
-      "prev_comments": 44,
-      "delta": 7,
+      "comments": 56,
+      "prev_comments": 51,
+      "delta": 5,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 51건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 56건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
     {
       "date": "2026-12-16",
       "title": "잠실 롯데타운 크리스마스 마켓 2026 회전목마 무료입장 잠실역 주차 꿀팁",
-      "comments": 78,
+      "comments": 79,
       "prev_comments": 77,
-      "delta": 1,
+      "delta": 2,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 78건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 79건 쌓이는 중",
       "reply_baseline": 77,
       "baseline": true
     },
