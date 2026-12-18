@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-17 ~ 2026-12-24",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-18T11:04:01+09:00",
-    "updated_label": "2026-12-18 11:04",
+    "updated_at": "2026-12-18T12:03:26+09:00",
+    "updated_label": "2026-12-18 12:03",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,145",
+      "value": "3,148",
       "unit": "개",
-      "note": "42편 합계 · 평균 74.9",
+      "note": "42편 합계 · 평균 75.0",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-18T11:04:01+09:00",
-    "checked_label": "2026-12-18 11:04",
+    "checked_at": "2026-12-18T12:03:26+09:00",
+    "checked_label": "2026-12-18 12:03",
     "baseline": false,
     "count": 42,
-    "total": 3145,
-    "avg": 74.9,
+    "total": 3148,
+    "avg": 75.0,
     "new_total": 4,
     "new_posts": 3,
     "alarms": [
@@ -442,12 +442,12 @@
     {
       "date": "2026-12-18",
       "title": "그랜드 하얏트 서울 아기랑 크리스마스 트리 아이스링크 뷰 수영장 주차",
-      "comments": 19,
-      "prev_comments": 9,
-      "delta": 10,
+      "comments": 22,
+      "prev_comments": 19,
+      "delta": 3,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 19건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 22건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
