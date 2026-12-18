@@ -475,10 +475,25 @@
     return p.length === 3 ? p[1] + "/" + p[2] : String(iso || "");
   }
 
-  function renderAIBriefing(b) {
+  var aiBlogMode = "hyang";
+
+  function renderAIBriefing(hyangB, largegomB) {
     var sec = $("aiBriefSection");
     if (!sec) return;
-    b = b || {};
+
+    var sw = document.querySelectorAll("#aiBlogSwitch button");
+    for (var sIdx = 0; sIdx < sw.length; sIdx++) {
+      sw[sIdx].onclick = function () {
+        aiBlogMode = this.getAttribute("data-aiblog") || "hyang";
+        for (var k = 0; k < sw.length; k++) {
+          if (sw[k] === this) sw[k].classList.add("is-active");
+          else sw[k].classList.remove("is-active");
+        }
+        renderAIBriefing(hyangB, largegomB);
+      };
+    }
+
+    var b = (aiBlogMode === "largegom" ? largegomB : hyangB) || {};
 
     var hist = (b.history || [])
       .filter(function (h) { return h && h.date; })
@@ -959,7 +974,10 @@
     renderPosts(data.posts_since_1109 || data.posts_since_1112 || [], data.comments || {});
     if ($("neighbors")) renderNeighbors(data.neighbors || {});
     renderDrafts(data.drafts || {});
-    renderAIBriefing(data.ai_briefing || (state.staticData && state.staticData.ai_briefing) || null);
+    renderAIBriefing(
+      data.ai_briefing || (state.staticData && state.staticData.ai_briefing) || null,
+      data.ai_briefing_largegom || (state.staticData && state.staticData.ai_briefing_largegom) || null
+    );
     renderChart(data.visitors || {});
   }
 

@@ -384,10 +384,10 @@
     "note": "방문자수는 매일 배치로 갱신됩니다. data.json만 고쳐 push하면 이 화면이 자동으로 반영됩니다."
   },
   "ai_briefing": {
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-18",
     "total_citations": "1.3만",
-    "dec_citations": "5.0천",
-    "dec_label": "12월 1~16일 누적",
+    "dec_citations": "5.6천",
+    "dec_label": "12월 1~18일 누적",
     "oct_baseline": 408,
     "oct_label": "10월 인용수 (12월 대상자 선정 기준)",
     "total_visitors": 267033,
@@ -441,6 +441,16 @@
       {
         "date": "2026-12-16",
         "month": "5.0천",
+        "total": "1.3만"
+      },
+      {
+        "date": "2026-12-17",
+        "month": "5.3천",
+        "total": "1.3만"
+      },
+      {
+        "date": "2026-12-18",
+        "month": "5.6천",
         "total": "1.3만"
       }
     ]
@@ -950,5 +960,21 @@
       "reply_baseline": 3,
       "baseline": true
     }
-  ]
+  ],
+  "ai_briefing_largegom": {
+    "as_of": "2026-12-17",
+    "total_citations": "1.9천",
+    "dec_citations": "1.9천",
+    "dec_label": "12월 누적 · pureperfume0 (라지곰)",
+    "oct_baseline": null,
+    "oct_label": "10월 인용수 (신규 개시)",
+    "note": "라지곰(pureperfume0) 재테크 블로그 AI 브리핑 인용수 — 어제(12/17) 하루 글 3편으로 1,900건 돌파",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "month": "1.9천",
+        "total": "1.9천"
+      }
+    ]
+  }
 }
