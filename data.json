@@ -962,18 +962,23 @@
     }
   ],
   "ai_briefing_largegom": {
-    "as_of": "2026-12-17",
-    "total_citations": "1.9천",
-    "dec_citations": "1.9천",
+    "as_of": "2026-12-18",
+    "total_citations": "8.4천",
+    "dec_citations": "8.4천",
     "dec_label": "12월 누적 · pureperfume0 (라지곰)",
     "oct_baseline": null,
     "oct_label": "10월 인용수 (신규 개시)",
-    "note": "라지곰(pureperfume0) 재테크 블로그 AI 브리핑 인용수 — 어제(12/17) 하루 글 3편으로 1,900건 돌파",
+    "note": "라지곰(pureperfume0) 재테크 블로그 AI 브리핑 인용수 — 12/17 1.9천 → 12/18 8.4천(+6.5천)",
     "history": [
       {
         "date": "2026-12-17",
         "month": "1.9천",
         "total": "1.9천"
+      },
+      {
+        "date": "2026-12-18",
+        "month": "8.4천",
+        "total": "8.4천"
       }
     ]
   }
