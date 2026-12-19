@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-17 ~ 2026-12-24",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-19T10:06:15+09:00",
-    "updated_label": "2026-12-19 10:06",
+    "updated_at": "2026-12-19T11:05:59+09:00",
+    "updated_label": "2026-12-19 11:05",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,203",
+      "value": "3,206",
       "unit": "개",
-      "note": "43편 합계 · 평균 74.5",
+      "note": "43편 합계 · 평균 74.6",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-19T10:06:15+09:00",
-    "checked_label": "2026-12-19 10:06",
+    "checked_at": "2026-12-19T11:05:59+09:00",
+    "checked_label": "2026-12-19 11:05",
     "baseline": false,
     "count": 43,
-    "total": 3203,
-    "avg": 74.5,
+    "total": 3206,
+    "avg": 74.6,
     "new_total": 4,
     "new_posts": 3,
     "alarms": [
@@ -461,14 +461,14 @@
     {
       "date": "2026-12-19",
       "title": "그랜드 하얏트 서울 조식 더 테라스 키친 가격 메뉴 2026 후기",
-      "comments": 3,
+      "comments": 6,
       "prev_comments": 3,
-      "delta": 0,
+      "delta": 3,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 3건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 6건 쌓이는 중",
       "reply_baseline": null,
-      "baseline": false
+      "baseline": true
     },
     {
       "date": "2026-12-18",
