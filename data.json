@@ -1520,13 +1520,13 @@
     }
   ],
   "ai_briefing_largegom": {
-    "as_of": "2026-12-18",
-    "total_citations": "8.4천",
-    "dec_citations": "8.4천",
+    "as_of": "2026-12-19",
+    "total_citations": "1.2만",
+    "dec_citations": "1.2만",
     "dec_label": "12월 누적 · pureperfume0 (라지곰)",
     "oct_baseline": null,
     "oct_label": "10월 인용수 (신규 개시)",
-    "note": "라지곰(pureperfume0) 재테크 블로그 AI 브리핑 인용수 — 12/17 1.9천 → 12/18 8.4천(+6.5천)",
+    "note": "라지곰(pureperfume0) 재테크 블로그 AI 브리핑 인용수 — 12/17 1.9천 → 12/18 8.4천 → 12/19 1.2만(+3.6천)",
     "history": [
       {
         "date": "2026-12-16",
@@ -1548,6 +1548,13 @@
         "total": "8.4천",
         "month_num": 8400,
         "total_num": 8400
+      },
+      {
+        "date": "2026-12-19",
+        "month": "1.2만",
+        "total": "1.2만",
+        "month_num": 12000,
+        "total_num": 12000
       }
     ]
   }
