@@ -681,6 +681,12 @@
       });
     }
 
+    if (labels.length > 10) {
+      labels = labels.slice(-10);
+      points = points.slice(-10);
+      displayUnits = displayUnits.slice(-10);
+    }
+
     var ctx = canvas.getContext("2d");
     var isBar = aiChartMode === "daily";
 
@@ -710,9 +716,9 @@
           borderColor: purpleLine,
           backgroundColor: isBar ? purpleLine : purpleFill,
           borderWidth: isBar ? 0 : 2.5,
-          borderRadius: isBar ? 8 : 0,
-          barThickness: isBar ? 32 : undefined,
-          maxBarThickness: 48,
+          borderRadius: isBar ? 6 : 0,
+          barThickness: isBar ? 12 : undefined,
+          maxBarThickness: 16,
           fill: !isBar,
           tension: 0.35,
           pointRadius: 4.5,
@@ -759,7 +765,7 @@
     var fallback = $("chartFallback");
     if (!canvas) return;
     var holder = canvas.parentNode;
-    var days = (v && v.days) || [];
+    var days = ((v && v.days) || []).slice(-10);
     var note = $("visitorNote");
     if (note) note.textContent = (v && v.note) || "";
 
