@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-17 ~ 2026-12-24",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-20T12:03:32+09:00",
-    "updated_label": "2026-12-20 12:03",
+    "updated_at": "2026-12-20T13:03:32+09:00",
+    "updated_label": "2026-12-20 13:03",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,7 +20,7 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,263",
+      "value": "3,266",
       "unit": "개",
       "note": "44편 합계 · 평균 74.2",
       "tone": "teal"
@@ -59,11 +59,11 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-20T12:03:32+09:00",
-    "checked_label": "2026-12-20 12:03",
+    "checked_at": "2026-12-20T13:03:32+09:00",
+    "checked_label": "2026-12-20 13:03",
     "baseline": false,
     "count": 44,
-    "total": 3263,
+    "total": 3266,
     "avg": 74.2,
     "new_total": 7,
     "new_posts": 5,
@@ -1017,12 +1017,12 @@
     {
       "date": "2026-12-20",
       "title": "로마 여행 콜로세움 포토스팟, 포로 로마노 베네치아 광장 코스",
-      "comments": 8,
-      "prev_comments": 6,
-      "delta": 2,
+      "comments": 11,
+      "prev_comments": 8,
+      "delta": 3,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 8건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 11건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
