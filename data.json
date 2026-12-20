@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-17 ~ 2026-12-24",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-20T21:03:35+09:00",
-    "updated_label": "2026-12-20 21:03",
+    "updated_at": "2026-12-21T06:32:41+09:00",
+    "updated_label": "2026-12-21 06:32",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -944,18 +944,25 @@
         "count": 500,
         "ai_month": 5900,
         "ai_total": 13000
+      },
+      {
+        "date": "2026-12-20",
+        "label": "12/20 (일)",
+        "count": 458,
+        "ai_month": 6700,
+        "ai_total": 15000
       }
     ],
     "note": "방문자수는 매일 배치로 갱신됩니다. data.json만 고쳐 push하면 이 화면이 자동으로 반영됩니다."
   },
   "ai_briefing": {
-    "as_of": "2026-12-19",
-    "total_citations": "1.3만",
-    "dec_citations": "5.9천",
-    "dec_label": "12월 1~19일 누적",
+    "as_of": "2026-12-20",
+    "total_citations": "1.5만",
+    "dec_citations": "6.7천",
+    "dec_label": "12월 1~20일 누적",
     "oct_baseline": 408,
     "oct_label": "10월 인용수 (12월 대상자 선정 기준)",
-    "total_visitors": 267533,
+    "total_visitors": 267991,
     "note": "네이버 AI 브리핑 인용수 — 매일 아침 전일 수치를 받아 갱신합니다.",
     "history": [
       {
@@ -1022,6 +1029,11 @@
         "date": "2026-12-19",
         "month": "5.9천",
         "total": "1.3만"
+      },
+      {
+        "date": "2026-12-20",
+        "month": "6.7천",
+        "total": "1.5만"
       }
     ]
   },
@@ -1556,13 +1568,13 @@
     }
   ],
   "ai_briefing_largegom": {
-    "as_of": "2026-12-19",
-    "total_citations": "1.2만",
-    "dec_citations": "1.2만",
+    "as_of": "2026-12-20",
+    "total_citations": "1.7만",
+    "dec_citations": "1.7만",
     "dec_label": "12월 누적 · pureperfume0 (라지곰)",
     "oct_baseline": null,
     "oct_label": "10월 인용수 (신규 개시)",
-    "note": "라지곰(pureperfume0) 재테크 블로그 AI 브리핑 인용수 — 12/17 1.9천 → 12/18 8.4천 → 12/19 1.2만(+3.6천)",
+    "note": "라지곰(pureperfume0) 재테크 블로그 AI 브리핑 인용수 — 12/17 1.9천 → 12/18 8.4천 → 12/19 1.2만 → 12/20 1.7만(+5.0천)",
     "history": [
       {
         "date": "2026-12-16",
@@ -1591,6 +1603,13 @@
         "total": "1.2만",
         "month_num": 12000,
         "total_num": 12000
+      },
+      {
+        "date": "2026-12-20",
+        "month": "1.7만",
+        "total": "1.7만",
+        "month_num": 17000,
+        "total_num": 17000
       }
     ]
   }
