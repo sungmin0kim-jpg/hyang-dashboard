@@ -4,33 +4,33 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-17 ~ 2026-12-24",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-20T09:03:58+09:00",
-    "updated_label": "2026-12-20 09:03",
+    "updated_at": "2026-12-20T10:03:26+09:00",
+    "updated_label": "2026-12-20 10:03",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
     {
       "id": "kpi-posts",
       "label": "11/9 이후 발행",
-      "value": "43",
+      "value": "44",
       "unit": "편",
-      "note": "최근 발행 12/19",
+      "note": "최근 발행 12/20",
       "tone": "indigo"
     },
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,253",
+      "value": "3,256",
       "unit": "개",
-      "note": "43편 합계 · 평균 75.7",
+      "note": "44편 합계 · 평균 74.0",
       "tone": "teal"
     },
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+5",
+      "value": "+7",
       "unit": "건",
-      "note": "답방 완료 글 4곳에서 증가",
+      "note": "답방 완료 글 5곳에서 증가",
       "tone": "rose"
     },
     {
@@ -59,15 +59,27 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-20T09:03:58+09:00",
-    "checked_label": "2026-12-20 09:03",
+    "checked_at": "2026-12-20T10:03:26+09:00",
+    "checked_label": "2026-12-20 10:03",
     "baseline": false,
-    "count": 43,
-    "total": 3253,
-    "avg": 75.7,
-    "new_total": 5,
-    "new_posts": 4,
+    "count": 44,
+    "total": 3256,
+    "avg": 74.0,
+    "new_total": 7,
+    "new_posts": 5,
     "alarms": [
+      {
+        "date": "2026-12-19",
+        "title": "그랜드 하얏트 서울 조식 더 테라스 키친 가격 메뉴 2026 후기",
+        "comments": 53,
+        "prev_comments": 51,
+        "delta": 2,
+        "has_new": true,
+        "reply_status": "답방완료",
+        "new_comment_note": "기록 51건 → 현재 53건 · 새 댓글 2건",
+        "reply_baseline": 51,
+        "baseline": true
+      },
       {
         "date": "2026-12-17",
         "title": "서울 호텔 크리스마스트리 5곳 신라 시그니엘 콘래드 하얏트 워커힐",
@@ -1003,14 +1015,26 @@
   },
   "posts_since_1109": [
     {
-      "date": "2026-12-19",
-      "title": "그랜드 하얏트 서울 조식 더 테라스 키친 가격 메뉴 2026 후기",
-      "comments": 51,
-      "prev_comments": 51,
+      "date": "2026-12-20",
+      "title": "로마 여행 콜로세움 포토스팟, 포로 로마노 베네치아 광장 코스",
+      "comments": 1,
+      "prev_comments": 1,
       "delta": 0,
       "has_new": false,
+      "reply_status": "수집중",
+      "new_comment_note": "답방 전 — 댓글 1건 쌓이는 중",
+      "reply_baseline": null,
+      "baseline": false
+    },
+    {
+      "date": "2026-12-19",
+      "title": "그랜드 하얏트 서울 조식 더 테라스 키친 가격 메뉴 2026 후기",
+      "comments": 53,
+      "prev_comments": 51,
+      "delta": 2,
+      "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 51건 유지 — 새 댓글 없음",
+      "new_comment_note": "기록 51건 → 현재 53건 · 새 댓글 2건",
       "reply_baseline": 51,
       "baseline": true
     },
