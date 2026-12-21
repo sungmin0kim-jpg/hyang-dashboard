@@ -1000,18 +1000,25 @@
         "count": 458,
         "ai_month": 6700,
         "ai_total": 15000
+      },
+      {
+        "date": "2026-12-21",
+        "label": "12/21 (월)",
+        "count": 454,
+        "ai_month": 7400,
+        "ai_total": 15000
       }
     ],
     "note": "방문자수는 매일 배치로 갱신됩니다. data.json만 고쳐 push하면 이 화면이 자동으로 반영됩니다."
   },
   "ai_briefing": {
-    "as_of": "2026-12-20",
+    "as_of": "2026-12-21",
     "total_citations": "1.5만",
-    "dec_citations": "6.7천",
-    "dec_label": "12월 1~20일 누적",
+    "dec_citations": "7.4천",
+    "dec_label": "12월 1~21일 누적",
     "oct_baseline": 408,
     "oct_label": "10월 인용수 (12월 대상자 선정 기준)",
-    "total_visitors": 267991,
+    "total_visitors": 268445,
     "note": "네이버 AI 브리핑 인용수 — 매일 아침 전일 수치를 받아 갱신합니다.",
     "history": [
       {
@@ -1082,6 +1089,11 @@
       {
         "date": "2026-12-20",
         "month": "6.7천",
+        "total": "1.5만"
+      },
+      {
+        "date": "2026-12-21",
+        "month": "7.4천",
         "total": "1.5만"
       }
     ]
@@ -1629,13 +1641,13 @@
     }
   ],
   "ai_briefing_largegom": {
-    "as_of": "2026-12-20",
-    "total_citations": "1.7만",
-    "dec_citations": "1.7만",
+    "as_of": "2026-12-21",
+    "total_citations": "1.9만",
+    "dec_citations": "1.8만",
     "dec_label": "12월 누적 · pureperfume0 (라지곰)",
     "oct_baseline": null,
     "oct_label": "10월 인용수 (신규 개시)",
-    "note": "라지곰(pureperfume0) 재테크 블로그 AI 브리핑 인용수 — 12/17 1.9천 → 12/18 8.4천 → 12/19 1.2만 → 12/20 1.7만(+5.0천)",
+    "note": "라지곰(pureperfume0) 재테크 블로그 AI 브리핑 인용수 — 12/17 1.9천 → 12/18 8.4천 → 12/19 1.2만 → 12/20 1.7만 → 12/21 1.8만(누적 1.9만)",
     "history": [
       {
         "date": "2026-12-16",
@@ -1671,6 +1683,13 @@
         "total": "1.7만",
         "month_num": 17000,
         "total_num": 17000
+      },
+      {
+        "date": "2026-12-21",
+        "month": "1.8만",
+        "total": "1.9만",
+        "month_num": 18000,
+        "total_num": 19000
       }
     ]
   }
