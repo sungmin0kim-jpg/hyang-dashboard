@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-17 ~ 2026-12-24",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-21T11:04:42+09:00",
-    "updated_label": "2026-12-21 11:04",
+    "updated_at": "2026-12-21T12:04:37+09:00",
+    "updated_label": "2026-12-21 12:04",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,321",
+      "value": "3,328",
       "unit": "개",
-      "note": "45편 합계 · 평균 73.8",
+      "note": "45편 합계 · 평균 74.0",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-21T11:04:42+09:00",
-    "checked_label": "2026-12-21 11:04",
+    "checked_at": "2026-12-21T12:04:37+09:00",
+    "checked_label": "2026-12-21 12:04",
     "baseline": false,
     "count": 45,
-    "total": 3321,
-    "avg": 73.8,
+    "total": 3328,
+    "avg": 74.0,
     "new_total": 16,
     "new_posts": 8,
     "alarms": [
@@ -1066,12 +1066,12 @@
     {
       "date": "2026-12-21",
       "title": "로마 여행 판테온 나보나 광장 산탄젤로 성 반나절 도보 코스",
-      "comments": 10,
-      "prev_comments": 8,
-      "delta": 2,
+      "comments": 17,
+      "prev_comments": 10,
+      "delta": 7,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 10건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 17건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
