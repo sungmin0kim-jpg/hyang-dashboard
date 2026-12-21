@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-17 ~ 2026-12-24",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-21T12:04:37+09:00",
-    "updated_label": "2026-12-21 12:04",
+    "updated_at": "2026-12-21T13:04:29+09:00",
+    "updated_label": "2026-12-21 13:04",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,7 +20,7 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,328",
+      "value": "3,332",
       "unit": "개",
       "note": "45편 합계 · 평균 74.0",
       "tone": "teal"
@@ -28,9 +28,9 @@
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+16",
+      "value": "+17",
       "unit": "건",
-      "note": "답방 완료 글 8곳에서 증가",
+      "note": "답방 완료 글 9곳에서 증가",
       "tone": "rose"
     },
     {
@@ -59,14 +59,14 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-21T12:04:37+09:00",
-    "checked_label": "2026-12-21 12:04",
+    "checked_at": "2026-12-21T13:04:29+09:00",
+    "checked_label": "2026-12-21 13:04",
     "baseline": false,
     "count": 45,
-    "total": 3328,
+    "total": 3332,
     "avg": 74.0,
-    "new_total": 16,
-    "new_posts": 8,
+    "new_total": 17,
+    "new_posts": 9,
     "alarms": [
       {
         "date": "2026-12-20",
@@ -114,6 +114,18 @@
         "reply_status": "답방완료",
         "new_comment_note": "기록 78건 → 현재 79건 · 새 댓글 1건",
         "reply_baseline": 78,
+        "baseline": true
+      },
+      {
+        "date": "2026-12-12",
+        "title": "제주 1월 동백 명소 동박낭 입장료·포토존·주차 후기",
+        "comments": 69,
+        "prev_comments": 68,
+        "delta": 1,
+        "has_new": true,
+        "reply_status": "답방완료",
+        "new_comment_note": "기록 68건 → 현재 69건 · 새 댓글 1건",
+        "reply_baseline": 68,
         "baseline": true
       },
       {
@@ -1066,12 +1078,12 @@
     {
       "date": "2026-12-21",
       "title": "로마 여행 판테온 나보나 광장 산탄젤로 성 반나절 도보 코스",
-      "comments": 17,
-      "prev_comments": 10,
-      "delta": 7,
+      "comments": 20,
+      "prev_comments": 17,
+      "delta": 3,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 17건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 20건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
@@ -1174,12 +1186,12 @@
     {
       "date": "2026-12-12",
       "title": "제주 1월 동백 명소 동박낭 입장료·포토존·주차 후기",
-      "comments": 68,
+      "comments": 69,
       "prev_comments": 68,
-      "delta": 0,
-      "has_new": false,
+      "delta": 1,
+      "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 68건 유지 — 새 댓글 없음",
+      "new_comment_note": "기록 68건 → 현재 69건 · 새 댓글 1건",
       "reply_baseline": 68,
       "baseline": true
     },
