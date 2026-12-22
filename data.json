@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-17 ~ 2026-12-24",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-22T11:03:27+09:00",
-    "updated_label": "2026-12-22 11:03",
+    "updated_at": "2026-12-22T12:03:38+09:00",
+    "updated_label": "2026-12-22 12:03",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,15 +20,15 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,396",
+      "value": "3,401",
       "unit": "개",
-      "note": "46편 합계 · 평균 73.8",
+      "note": "46편 합계 · 평균 73.9",
       "tone": "teal"
     },
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+35",
+      "value": "+36",
       "unit": "건",
       "note": "답방 완료 글 11곳에서 증가",
       "tone": "rose"
@@ -59,24 +59,24 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-22T11:03:27+09:00",
-    "checked_label": "2026-12-22 11:03",
+    "checked_at": "2026-12-22T12:03:38+09:00",
+    "checked_label": "2026-12-22 12:03",
     "baseline": false,
     "count": 46,
-    "total": 3396,
-    "avg": 73.8,
-    "new_total": 35,
+    "total": 3401,
+    "avg": 73.9,
+    "new_total": 36,
     "new_posts": 11,
     "alarms": [
       {
         "date": "2026-12-21",
         "title": "로마 여행 판테온 나보나 광장 산탄젤로 성 반나절 도보 코스",
-        "comments": 74,
+        "comments": 75,
         "prev_comments": 62,
-        "delta": 12,
+        "delta": 13,
         "has_new": true,
         "reply_status": "답방완료",
-        "new_comment_note": "기록 62건 → 현재 74건 · 새 댓글 12건",
+        "new_comment_note": "기록 62건 → 현재 75건 · 새 댓글 13건",
         "reply_baseline": 62,
         "baseline": true
       },
@@ -1114,24 +1114,24 @@
     {
       "date": "2026-12-22",
       "title": "로마 맛집 올드베어 스테이크, 판테온 지올리띠 젤라또 코스",
-      "comments": 4,
+      "comments": 8,
       "prev_comments": 4,
-      "delta": 0,
+      "delta": 4,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 4건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 8건 쌓이는 중",
       "reply_baseline": null,
-      "baseline": false
+      "baseline": true
     },
     {
       "date": "2026-12-21",
       "title": "로마 여행 판테온 나보나 광장 산탄젤로 성 반나절 도보 코스",
-      "comments": 74,
+      "comments": 75,
       "prev_comments": 62,
-      "delta": 12,
+      "delta": 13,
       "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 62건 → 현재 74건 · 새 댓글 12건",
+      "new_comment_note": "기록 62건 → 현재 75건 · 새 댓글 13건",
       "reply_baseline": 62,
       "baseline": true
     },
