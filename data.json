@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-17 ~ 2026-12-24",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-22T09:04:02+09:00",
-    "updated_label": "2026-12-22 09:04",
+    "updated_at": "2026-12-22T10:03:24+09:00",
+    "updated_label": "2026-12-22 10:03",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,15 +20,15 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,383",
+      "value": "3,389",
       "unit": "개",
-      "note": "45편 합계 · 평균 75.2",
+      "note": "45편 합계 · 평균 75.3",
       "tone": "teal"
     },
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+26",
+      "value": "+32",
       "unit": "건",
       "note": "답방 완료 글 11곳에서 증가",
       "tone": "rose"
@@ -59,24 +59,24 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-22T09:04:02+09:00",
-    "checked_label": "2026-12-22 09:04",
+    "checked_at": "2026-12-22T10:03:24+09:00",
+    "checked_label": "2026-12-22 10:03",
     "baseline": false,
     "count": 45,
-    "total": 3383,
-    "avg": 75.2,
-    "new_total": 26,
+    "total": 3389,
+    "avg": 75.3,
+    "new_total": 32,
     "new_posts": 11,
     "alarms": [
       {
         "date": "2026-12-21",
         "title": "로마 여행 판테온 나보나 광장 산탄젤로 성 반나절 도보 코스",
-        "comments": 66,
+        "comments": 72,
         "prev_comments": 62,
-        "delta": 4,
+        "delta": 10,
         "has_new": true,
         "reply_status": "답방완료",
-        "new_comment_note": "기록 62건 → 현재 66건 · 새 댓글 4건",
+        "new_comment_note": "기록 62건 → 현재 72건 · 새 댓글 10건",
         "reply_baseline": 62,
         "baseline": true
       },
@@ -1114,12 +1114,12 @@
     {
       "date": "2026-12-21",
       "title": "로마 여행 판테온 나보나 광장 산탄젤로 성 반나절 도보 코스",
-      "comments": 66,
+      "comments": 72,
       "prev_comments": 62,
-      "delta": 4,
+      "delta": 10,
       "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 62건 → 현재 66건 · 새 댓글 4건",
+      "new_comment_note": "기록 62건 → 현재 72건 · 새 댓글 10건",
       "reply_baseline": 62,
       "baseline": true
     },
