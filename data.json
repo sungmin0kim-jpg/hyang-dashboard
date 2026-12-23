@@ -4,33 +4,33 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-23T08:01:43+09:00",
-    "updated_label": "2026-12-23 08:01",
+    "updated_at": "2026-12-23T09:01:31+09:00",
+    "updated_label": "2026-12-23 09:01",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
     {
       "id": "kpi-posts",
       "label": "11/9 이후 발행",
-      "value": "46",
+      "value": "47",
       "unit": "편",
-      "note": "최근 발행 12/22",
+      "note": "최근 발행 12/23",
       "tone": "indigo"
     },
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,455",
+      "value": "3,460",
       "unit": "개",
-      "note": "46편 합계 · 평균 75.1",
+      "note": "47편 합계 · 평균 73.6",
       "tone": "teal"
     },
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+37",
+      "value": "+38",
       "unit": "건",
-      "note": "답방 완료 글 11곳에서 증가",
+      "note": "답방 완료 글 12곳에서 증가",
       "tone": "rose"
     },
     {
@@ -59,15 +59,27 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-23T08:01:43+09:00",
-    "checked_label": "2026-12-23 08:01",
+    "checked_at": "2026-12-23T09:01:31+09:00",
+    "checked_label": "2026-12-23 09:01",
     "baseline": false,
-    "count": 46,
-    "total": 3455,
-    "avg": 75.1,
-    "new_total": 37,
-    "new_posts": 11,
+    "count": 47,
+    "total": 3460,
+    "avg": 73.6,
+    "new_total": 38,
+    "new_posts": 12,
     "alarms": [
+      {
+        "date": "2026-12-22",
+        "title": "로마 맛집 올드베어 스테이크, 판테온 지올리띠 젤라또 코스",
+        "comments": 62,
+        "prev_comments": 61,
+        "delta": 1,
+        "has_new": true,
+        "reply_status": "답방완료",
+        "new_comment_note": "기록 61건 → 현재 62건 · 새 댓글 1건",
+        "reply_baseline": 61,
+        "baseline": true
+      },
       {
         "date": "2026-12-21",
         "title": "로마 여행 판테온 나보나 광장 산탄젤로 성 반나절 도보 코스",
@@ -293,12 +305,13 @@
       "today": true,
       "items": [
         {
-          "title": "제주 새연교 노을",
-          "region": "제주",
-          "status": "예정",
-          "note": "41일 플랜 · 지역 교차 (향이피클 보유)"
+          "title": "분당 정자역 스시야 오마카세 디너 후기 캐치테이블 예약 가격 주차",
+          "region": "경기",
+          "status": "발행완료",
+          "note": "12/23 실제 발행 반영 (기존 예정: 제주 새연교 노을)"
         }
-      ]
+      ],
+      "status": "발행완료"
     },
     {
       "date": "2026-12-24",
@@ -1125,14 +1138,26 @@
   },
   "posts_since_1109": [
     {
-      "date": "2026-12-22",
-      "title": "로마 맛집 올드베어 스테이크, 판테온 지올리띠 젤라또 코스",
-      "comments": 61,
-      "prev_comments": 61,
+      "date": "2026-12-23",
+      "title": "분당 정자역 스시야 오마카세 디너 후기 캐치테이블 예약 가격 주차",
+      "comments": 4,
+      "prev_comments": 4,
       "delta": 0,
       "has_new": false,
+      "reply_status": "수집중",
+      "new_comment_note": "답방 전 — 댓글 4건 쌓이는 중",
+      "reply_baseline": null,
+      "baseline": false
+    },
+    {
+      "date": "2026-12-22",
+      "title": "로마 맛집 올드베어 스테이크, 판테온 지올리띠 젤라또 코스",
+      "comments": 62,
+      "prev_comments": 61,
+      "delta": 1,
+      "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 61건 유지 — 새 댓글 없음",
+      "new_comment_note": "기록 61건 → 현재 62건 · 새 댓글 1건",
       "reply_baseline": 61,
       "baseline": true
     },
