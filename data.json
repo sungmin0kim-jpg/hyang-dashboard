@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-23T14:02:12+09:00",
-    "updated_label": "2026-12-23 14:02",
+    "updated_at": "2026-12-23T15:02:22+09:00",
+    "updated_label": "2026-12-23 15:02",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,15 +20,15 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,493",
+      "value": "3,496",
       "unit": "개",
-      "note": "47편 합계 · 평균 74.3",
+      "note": "47편 합계 · 평균 74.4",
       "tone": "teal"
     },
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+49",
+      "value": "+51",
       "unit": "건",
       "note": "답방 완료 글 12곳에서 증가",
       "tone": "rose"
@@ -59,24 +59,24 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-23T14:02:12+09:00",
-    "checked_label": "2026-12-23 14:02",
+    "checked_at": "2026-12-23T15:02:22+09:00",
+    "checked_label": "2026-12-23 15:02",
     "baseline": false,
     "count": 47,
-    "total": 3493,
-    "avg": 74.3,
-    "new_total": 49,
+    "total": 3496,
+    "avg": 74.4,
+    "new_total": 51,
     "new_posts": 12,
     "alarms": [
       {
         "date": "2026-12-22",
         "title": "로마 맛집 올드베어 스테이크, 판테온 지올리띠 젤라또 코스",
-        "comments": 72,
+        "comments": 74,
         "prev_comments": 61,
-        "delta": 11,
+        "delta": 13,
         "has_new": true,
         "reply_status": "답방완료",
-        "new_comment_note": "기록 61건 → 현재 72건 · 새 댓글 11건",
+        "new_comment_note": "기록 61건 → 현재 74건 · 새 댓글 13건",
         "reply_baseline": 61,
         "baseline": true
       },
@@ -1140,24 +1140,24 @@
     {
       "date": "2026-12-23",
       "title": "분당 정자역 스시야 오마카세 디너 후기 캐치테이블 예약 가격 주차",
-      "comments": 26,
-      "prev_comments": 21,
-      "delta": 5,
+      "comments": 27,
+      "prev_comments": 26,
+      "delta": 1,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 26건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 27건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
     {
       "date": "2026-12-22",
       "title": "로마 맛집 올드베어 스테이크, 판테온 지올리띠 젤라또 코스",
-      "comments": 72,
+      "comments": 74,
       "prev_comments": 61,
-      "delta": 11,
+      "delta": 13,
       "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 61건 → 현재 72건 · 새 댓글 11건",
+      "new_comment_note": "기록 61건 → 현재 74건 · 새 댓글 13건",
       "reply_baseline": 61,
       "baseline": true
     },
