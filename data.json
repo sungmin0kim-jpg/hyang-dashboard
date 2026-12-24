@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-24T08:05:27+09:00",
-    "updated_label": "2026-12-24 08:05",
+    "updated_at": "2026-12-24T09:06:11+09:00",
+    "updated_label": "2026-12-24 09:06",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,17 +20,17 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,530",
+      "value": "3,535",
       "unit": "개",
-      "note": "47편 합계 · 평균 75.1",
+      "note": "47편 합계 · 평균 75.2",
       "tone": "teal"
     },
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+63",
+      "value": "+68",
       "unit": "건",
-      "note": "답방 완료 글 12곳에서 증가",
+      "note": "답방 완료 글 13곳에서 증가",
       "tone": "rose"
     },
     {
@@ -59,15 +59,27 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-24T08:05:27+09:00",
-    "checked_label": "2026-12-24 08:05",
+    "checked_at": "2026-12-24T09:06:11+09:00",
+    "checked_label": "2026-12-24 09:06",
     "baseline": false,
     "count": 47,
-    "total": 3530,
-    "avg": 75.1,
-    "new_total": 63,
-    "new_posts": 12,
+    "total": 3535,
+    "avg": 75.2,
+    "new_total": 68,
+    "new_posts": 13,
     "alarms": [
+      {
+        "date": "2026-12-23",
+        "title": "분당 정자역 스시야 오마카세 디너 후기 캐치테이블 예약 가격 주차",
+        "comments": 54,
+        "prev_comments": 49,
+        "delta": 5,
+        "has_new": true,
+        "reply_status": "답방완료",
+        "new_comment_note": "기록 49건 → 현재 54건 · 새 댓글 5건",
+        "reply_baseline": 49,
+        "baseline": true
+      },
       {
         "date": "2026-12-22",
         "title": "로마 맛집 올드베어 스테이크, 판테온 지올리띠 젤라또 코스",
@@ -1152,12 +1164,12 @@
     {
       "date": "2026-12-23",
       "title": "분당 정자역 스시야 오마카세 디너 후기 캐치테이블 예약 가격 주차",
-      "comments": 49,
+      "comments": 54,
       "prev_comments": 49,
-      "delta": 0,
-      "has_new": false,
+      "delta": 5,
+      "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 49건 유지 — 새 댓글 없음",
+      "new_comment_note": "기록 49건 → 현재 54건 · 새 댓글 5건",
       "reply_baseline": 49,
       "baseline": true
     },
