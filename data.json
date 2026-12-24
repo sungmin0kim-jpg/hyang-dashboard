@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-24T10:06:24+09:00",
-    "updated_label": "2026-12-24 10:06",
+    "updated_at": "2026-12-24T11:05:38+09:00",
+    "updated_label": "2026-12-24 11:05",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,15 +20,15 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,538",
+      "value": "3,547",
       "unit": "개",
-      "note": "48편 합계 · 평균 73.7",
+      "note": "48편 합계 · 평균 73.9",
       "tone": "teal"
     },
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+68",
+      "value": "+69",
       "unit": "건",
       "note": "답방 완료 글 13곳에서 증가",
       "tone": "rose"
@@ -59,24 +59,24 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-24T10:06:24+09:00",
-    "checked_label": "2026-12-24 10:06",
+    "checked_at": "2026-12-24T11:05:38+09:00",
+    "checked_label": "2026-12-24 11:05",
     "baseline": false,
     "count": 48,
-    "total": 3538,
-    "avg": 73.7,
-    "new_total": 68,
+    "total": 3547,
+    "avg": 73.9,
+    "new_total": 69,
     "new_posts": 13,
     "alarms": [
       {
         "date": "2026-12-23",
         "title": "분당 정자역 스시야 오마카세 디너 후기 캐치테이블 예약 가격 주차",
-        "comments": 54,
+        "comments": 55,
         "prev_comments": 49,
-        "delta": 5,
+        "delta": 6,
         "has_new": true,
         "reply_status": "답방완료",
-        "new_comment_note": "기록 49건 → 현재 54건 · 새 댓글 5건",
+        "new_comment_note": "기록 49건 → 현재 55건 · 새 댓글 6건",
         "reply_baseline": 49,
         "baseline": true
       },
@@ -1166,24 +1166,24 @@
     {
       "date": "2026-12-24",
       "title": "로마 테르미니역 밀라노 이딸로 기차 탑승 후기 벤키 젤라또 좌석",
-      "comments": 3,
-      "prev_comments": 0,
-      "delta": 3,
+      "comments": 11,
+      "prev_comments": 3,
+      "delta": 8,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 3건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 11건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
     {
       "date": "2026-12-23",
       "title": "분당 정자역 스시야 오마카세 디너 후기 캐치테이블 예약 가격 주차",
-      "comments": 54,
+      "comments": 55,
       "prev_comments": 49,
-      "delta": 5,
+      "delta": 6,
       "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 49건 → 현재 54건 · 새 댓글 5건",
+      "new_comment_note": "기록 49건 → 현재 55건 · 새 댓글 6건",
       "reply_baseline": 49,
       "baseline": true
     },
