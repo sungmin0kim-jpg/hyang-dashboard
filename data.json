@@ -929,18 +929,25 @@
         "count": 415,
         "ai_month": 8200,
         "ai_total": 16000
+      },
+      {
+        "date": "2026-12-24",
+        "label": "12/24 (목)",
+        "count": 389,
+        "ai_month": 8600,
+        "ai_total": 16000
       }
     ],
     "note": "방문자수는 매일 배치로 갱신됩니다. data.json만 고쳐 push하면 이 화면이 자동으로 반영됩니다."
   },
   "ai_briefing": {
-    "as_of": "2026-12-23",
+    "as_of": "2026-12-24",
     "total_citations": "1.6만",
-    "dec_citations": "8.2천",
-    "dec_label": "12월 1~23일 누적",
+    "dec_citations": "8.6천",
+    "dec_label": "12월 1~24일 누적",
     "oct_baseline": 408,
     "oct_label": "10월 인용수 (12월 대상자 선정 기준)",
-    "total_visitors": 269294,
+    "total_visitors": 269683,
     "note": "네이버 AI 브리핑 인용수 — 매일 아침 전일 수치를 받아 갱신합니다.",
     "history": [
       {
@@ -1026,6 +1033,11 @@
       {
         "date": "2026-12-23",
         "month": "8.2천",
+        "total": "1.6만"
+      },
+      {
+        "date": "2026-12-24",
+        "month": "8.6천",
         "total": "1.6만"
       }
     ]
@@ -1609,13 +1621,13 @@
     }
   ],
   "ai_briefing_largegom": {
-    "as_of": "2026-12-23",
-    "total_citations": "2.1만",
-    "dec_citations": "2만",
+    "as_of": "2026-12-24",
+    "total_citations": "2.2만",
+    "dec_citations": "2.1만",
     "dec_label": "12월 누적 · pureperfume0 (라지곰)",
     "oct_baseline": null,
     "oct_label": "10월 인용수 (신규 개시)",
-    "note": "라지곰(pureperfume0) 재테크 블로그 AI 브리핑 인용수 — 12/17 1.9천 → 12/18 8.4천 → 12/19 1.2만 → 12/20 1.7만 → 12/21 1.8만(누적 1.9만) → 12/22 1.9만(누적 2만) → 12/23 2만(누적 2.1만)",
+    "note": "라지곰(pureperfume0) 재테크 블로그 AI 브리핑 인용수 — 12/17 1.9천 → 12/18 8.4천 → 12/19 1.2만 → 12/20 1.7만 → 12/21 1.8만(누적 1.9만) → 12/22 1.9만(누적 2만) → 12/23 2만(누적 2.1만) → 12/24 2.1만(누적 2.2만)",
     "history": [
       {
         "date": "2026-12-16",
@@ -1672,6 +1684,13 @@
         "total": "2.1만",
         "month_num": 20000,
         "total_num": 21000
+      },
+      {
+        "date": "2026-12-24",
+        "month": "2.1만",
+        "total": "2.2만",
+        "month_num": 21000,
+        "total_num": 22000
       }
     ]
   }
