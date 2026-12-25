@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-25T19:05:43+09:00",
-    "updated_label": "2026-12-25 19:05",
+    "updated_at": "2026-12-25T20:06:00+09:00",
+    "updated_label": "2026-12-25 20:06",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,7 +20,7 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,639",
+      "value": "3,643",
       "unit": "개",
       "note": "49편 합계 · 평균 74.3",
       "tone": "teal"
@@ -28,9 +28,9 @@
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+1",
+      "value": "+3",
       "unit": "건",
-      "note": "답방 완료 글 1곳에서 증가",
+      "note": "답방 완료 글 2곳에서 증가",
       "tone": "rose"
     },
     {
@@ -59,25 +59,37 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-25T19:05:43+09:00",
-    "checked_label": "2026-12-25 19:05",
+    "checked_at": "2026-12-25T20:06:00+09:00",
+    "checked_label": "2026-12-25 20:06",
     "baseline": false,
     "count": 49,
-    "total": 3639,
+    "total": 3643,
     "avg": 74.3,
-    "new_total": 1,
-    "new_posts": 1,
+    "new_total": 3,
+    "new_posts": 2,
     "alarms": [
       {
-        "date": "2026-11-25",
-        "title": "여의도 콘래드 크리스마스 트리, 로비카페 플레임즈, 주차, 아기랑 후기",
-        "comments": 113,
-        "prev_comments": 112,
+        "date": "2026-12-24",
+        "title": "로마 테르미니역 밀라노 이딸로 기차 탑승 후기 벤키 젤라또 좌석",
+        "comments": 72,
+        "prev_comments": 70,
+        "delta": 2,
+        "has_new": true,
+        "reply_status": "답방완료",
+        "new_comment_note": "기록 70건 → 현재 72건 · 새 댓글 2건",
+        "reply_baseline": 70,
+        "baseline": true
+      },
+      {
+        "date": "2026-12-23",
+        "title": "분당 정자역 스시야 오마카세 디너 후기 캐치테이블 예약 가격 주차",
+        "comments": 59,
+        "prev_comments": 58,
         "delta": 1,
         "has_new": true,
         "reply_status": "답방완료",
-        "new_comment_note": "기록 112건 → 현재 113건 · 새 댓글 1건",
-        "reply_baseline": 112,
+        "new_comment_note": "기록 58건 → 현재 59건 · 새 댓글 1건",
+        "reply_baseline": 58,
         "baseline": true
       }
     ]
@@ -1047,36 +1059,36 @@
     {
       "date": "2026-12-25",
       "title": "이탈리아 기차 예매 방법 이딸로 트렌이탈리아 요금 비교 할인 팁",
-      "comments": 27,
-      "prev_comments": 26,
-      "delta": 1,
+      "comments": 29,
+      "prev_comments": 27,
+      "delta": 2,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 27건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 29건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
     {
       "date": "2026-12-24",
       "title": "로마 테르미니역 밀라노 이딸로 기차 탑승 후기 벤키 젤라또 좌석",
-      "comments": 70,
+      "comments": 72,
       "prev_comments": 70,
-      "delta": 0,
-      "has_new": false,
+      "delta": 2,
+      "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 70건 유지 — 새 댓글 없음",
+      "new_comment_note": "기록 70건 → 현재 72건 · 새 댓글 2건",
       "reply_baseline": 70,
       "baseline": true
     },
     {
       "date": "2026-12-23",
       "title": "분당 정자역 스시야 오마카세 디너 후기 캐치테이블 예약 가격 주차",
-      "comments": 58,
+      "comments": 59,
       "prev_comments": 58,
-      "delta": 0,
-      "has_new": false,
+      "delta": 1,
+      "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 58건 유지 — 새 댓글 없음",
+      "new_comment_note": "기록 58건 → 현재 59건 · 새 댓글 1건",
       "reply_baseline": 58,
       "baseline": true
     },
@@ -1431,12 +1443,12 @@
     {
       "date": "2026-11-25",
       "title": "여의도 콘래드 크리스마스 트리, 로비카페 플레임즈, 주차, 아기랑 후기",
-      "comments": 113,
+      "comments": 112,
       "prev_comments": 112,
-      "delta": 1,
-      "has_new": true,
+      "delta": 0,
+      "has_new": false,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 112건 → 현재 113건 · 새 댓글 1건",
+      "new_comment_note": "기록 112건 유지 — 새 댓글 없음",
       "reply_baseline": 112,
       "baseline": true
     },
