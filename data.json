@@ -4,33 +4,33 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-25T08:06:05+09:00",
-    "updated_label": "2026-12-25 08:06",
+    "updated_at": "2026-12-25T09:06:08+09:00",
+    "updated_label": "2026-12-25 09:06",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
     {
       "id": "kpi-posts",
       "label": "11/9 이후 발행",
-      "value": "48",
+      "value": "49",
       "unit": "편",
-      "note": "최근 발행 12/24",
+      "note": "최근 발행 12/25",
       "tone": "indigo"
     },
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,609",
+      "value": "3,611",
       "unit": "개",
-      "note": "48편 합계 · 평균 75.2",
+      "note": "49편 합계 · 평균 73.7",
       "tone": "teal"
     },
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+5",
+      "value": "+6",
       "unit": "건",
-      "note": "답방 완료 글 3곳에서 증가",
+      "note": "답방 완료 글 4곳에서 증가",
       "tone": "rose"
     },
     {
@@ -59,15 +59,27 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-25T08:06:05+09:00",
-    "checked_label": "2026-12-25 08:06",
+    "checked_at": "2026-12-25T09:06:08+09:00",
+    "checked_label": "2026-12-25 09:06",
     "baseline": false,
-    "count": 48,
-    "total": 3609,
-    "avg": 75.2,
-    "new_total": 5,
-    "new_posts": 3,
+    "count": 49,
+    "total": 3611,
+    "avg": 73.7,
+    "new_total": 6,
+    "new_posts": 4,
     "alarms": [
+      {
+        "date": "2026-12-24",
+        "title": "로마 테르미니역 밀라노 이딸로 기차 탑승 후기 벤키 젤라또 좌석",
+        "comments": 69,
+        "prev_comments": 68,
+        "delta": 1,
+        "has_new": true,
+        "reply_status": "답방완료",
+        "new_comment_note": "기록 68건 → 현재 69건 · 새 댓글 1건",
+        "reply_baseline": 68,
+        "baseline": true
+      },
       {
         "date": "2026-12-23",
         "title": "분당 정자역 스시야 오마카세 디너 후기 캐치테이블 예약 가격 주차",
@@ -1056,14 +1068,26 @@
   },
   "posts_since_1109": [
     {
-      "date": "2026-12-24",
-      "title": "로마 테르미니역 밀라노 이딸로 기차 탑승 후기 벤키 젤라또 좌석",
-      "comments": 68,
-      "prev_comments": 68,
+      "date": "2026-12-25",
+      "title": "이탈리아 기차 예매 방법 이딸로 트렌이탈리아 요금 비교 할인 팁",
+      "comments": 1,
+      "prev_comments": 1,
       "delta": 0,
       "has_new": false,
+      "reply_status": "수집중",
+      "new_comment_note": "답방 전 — 댓글 1건 쌓이는 중",
+      "reply_baseline": null,
+      "baseline": false
+    },
+    {
+      "date": "2026-12-24",
+      "title": "로마 테르미니역 밀라노 이딸로 기차 탑승 후기 벤키 젤라또 좌석",
+      "comments": 69,
+      "prev_comments": 68,
+      "delta": 1,
+      "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 68건 유지 — 새 댓글 없음",
+      "new_comment_note": "기록 68건 → 현재 69건 · 새 댓글 1건",
       "reply_baseline": 68,
       "baseline": true
     },
