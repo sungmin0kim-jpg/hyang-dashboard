@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-25T18:54:16+09:00",
-    "updated_label": "2026-12-25 18:54",
+    "updated_at": "2026-12-25T19:05:43+09:00",
+    "updated_label": "2026-12-25 19:05",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,638",
+      "value": "3,639",
       "unit": "개",
-      "note": "49편 합계 · 평균 74.2",
+      "note": "49편 합계 · 평균 74.3",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-25T18:54:16+09:00",
-    "checked_label": "2026-12-25 18:54",
+    "checked_at": "2026-12-25T19:05:43+09:00",
+    "checked_label": "2026-12-25 19:05",
     "baseline": false,
     "count": 49,
-    "total": 3638,
-    "avg": 74.2,
+    "total": 3639,
+    "avg": 74.3,
     "new_total": 1,
     "new_posts": 1,
     "alarms": [
@@ -1047,12 +1047,12 @@
     {
       "date": "2026-12-25",
       "title": "이탈리아 기차 예매 방법 이딸로 트렌이탈리아 요금 비교 할인 팁",
-      "comments": 26,
+      "comments": 27,
       "prev_comments": 26,
-      "delta": 0,
+      "delta": 1,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 26건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 27건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
