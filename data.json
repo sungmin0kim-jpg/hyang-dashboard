@@ -4,33 +4,33 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-26T08:03:17+09:00",
-    "updated_label": "2026-12-26 08:03",
+    "updated_at": "2026-12-26T09:02:57+09:00",
+    "updated_label": "2026-12-26 09:02",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
     {
       "id": "kpi-posts",
       "label": "11/9 이후 발행",
-      "value": "49",
+      "value": "50",
       "unit": "편",
-      "note": "최근 발행 12/25",
+      "note": "최근 발행 12/26",
       "tone": "indigo"
     },
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,664",
+      "value": "3,667",
       "unit": "개",
-      "note": "49편 합계 · 평균 74.8",
+      "note": "50편 합계 · 평균 73.3",
       "tone": "teal"
     },
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+5",
+      "value": "+6",
       "unit": "건",
-      "note": "답방 완료 글 2곳에서 증가",
+      "note": "답방 완료 글 3곳에서 증가",
       "tone": "rose"
     },
     {
@@ -59,15 +59,27 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-26T08:03:17+09:00",
-    "checked_label": "2026-12-26 08:03",
+    "checked_at": "2026-12-26T09:02:57+09:00",
+    "checked_label": "2026-12-26 09:02",
     "baseline": false,
-    "count": 49,
-    "total": 3664,
-    "avg": 74.8,
-    "new_total": 5,
-    "new_posts": 2,
+    "count": 50,
+    "total": 3667,
+    "avg": 73.3,
+    "new_total": 6,
+    "new_posts": 3,
     "alarms": [
+      {
+        "date": "2026-12-25",
+        "title": "이탈리아 기차 예매 방법 이딸로 트렌이탈리아 요금 비교 할인 팁",
+        "comments": 49,
+        "prev_comments": 48,
+        "delta": 1,
+        "has_new": true,
+        "reply_status": "답방완료",
+        "new_comment_note": "기록 48건 → 현재 49건 · 새 댓글 1건",
+        "reply_baseline": 48,
+        "baseline": true
+      },
       {
         "date": "2026-12-24",
         "title": "로마 테르미니역 밀라노 이딸로 기차 탑승 후기 벤키 젤라또 좌석",
@@ -182,7 +194,7 @@
     {
       "date": "2026-12-23",
       "dow": "수",
-      "today": true,
+      "today": false,
       "items": [
         {
           "title": "분당 정자역 스시야 오마카세 디너 후기 캐치테이블 예약 가격 주차",
@@ -211,7 +223,7 @@
     {
       "date": "2026-12-25",
       "dow": "금",
-      "today": true,
+      "today": false,
       "items": [
         {
           "title": "이탈리아 기차 예매 방법 이딸로 트렌이탈리아 요금 비교 할인 팁",
@@ -224,13 +236,13 @@
     {
       "date": "2026-12-26",
       "dow": "토",
-      "today": false,
+      "today": true,
       "items": [
         {
-          "title": "밀라노 티볼리 프레지던트 호텔",
+          "title": "밀라노 5성 호텔 티볼리 프레지던트 두오모 뷰 조식 후기",
           "region": "이탈리아",
-          "status": "임시저장",
-          "note": "연말 일정 조정 · 12/26 우선 발행 (임시저장 완료)"
+          "status": "발행완료",
+          "note": "12/26 우선 발행 완료 (50편째)"
         }
       ]
     },
@@ -1082,14 +1094,26 @@
   },
   "posts_since_1109": [
     {
-      "date": "2026-12-25",
-      "title": "이탈리아 기차 예매 방법 이딸로 트렌이탈리아 요금 비교 할인 팁",
-      "comments": 48,
-      "prev_comments": 48,
+      "date": "2026-12-26",
+      "title": "밀라노 5성 호텔 티볼리 프레지던트 두오모 뷰 조식 후기",
+      "comments": 2,
+      "prev_comments": 2,
       "delta": 0,
       "has_new": false,
+      "reply_status": "수집중",
+      "new_comment_note": "답방 전 — 댓글 2건 쌓이는 중",
+      "reply_baseline": null,
+      "baseline": false
+    },
+    {
+      "date": "2026-12-25",
+      "title": "이탈리아 기차 예매 방법 이딸로 트렌이탈리아 요금 비교 할인 팁",
+      "comments": 49,
+      "prev_comments": 48,
+      "delta": 1,
+      "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 48건 유지 — 새 댓글 없음",
+      "new_comment_note": "기록 48건 → 현재 49건 · 새 댓글 1건",
       "reply_baseline": 48,
       "baseline": true
     },
