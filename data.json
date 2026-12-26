@@ -970,18 +970,25 @@
         "count": 421,
         "ai_month": 9100,
         "ai_total": 17000
+      },
+      {
+        "date": "2026-12-26",
+        "label": "12/26 (토)",
+        "count": 303,
+        "ai_month": 9500,
+        "ai_total": 17000
       }
     ],
     "note": "방문자수는 매일 배치로 갱신됩니다. data.json만 고쳐 push하면 이 화면이 자동으로 반영됩니다."
   },
   "ai_briefing": {
-    "as_of": "2026-12-25",
+    "as_of": "2026-12-26",
     "total_citations": "1.7만",
-    "dec_citations": "9.1천",
-    "dec_label": "12월 1~25일 누적",
+    "dec_citations": "9.5천",
+    "dec_label": "12월 1~26일 누적",
     "oct_baseline": 408,
     "oct_label": "10월 인용수 (12월 대상자 선정 기준)",
-    "total_visitors": 270104,
+    "total_visitors": 270407,
     "note": "네이버 AI 브리핑 인용수 — 매일 아침 전일 수치를 받아 갱신합니다.",
     "history": [
       {
@@ -1077,6 +1084,11 @@
       {
         "date": "2026-12-25",
         "month": "9.1천",
+        "total": "1.7만"
+      },
+      {
+        "date": "2026-12-26",
+        "month": "9.5천",
         "total": "1.7만"
       }
     ]
