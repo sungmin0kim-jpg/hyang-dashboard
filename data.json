@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-26T13:02:31+09:00",
-    "updated_label": "2026-12-26 13:02",
+    "updated_at": "2026-12-26T14:02:59+09:00",
+    "updated_label": "2026-12-26 14:02",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,7 +20,7 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,678",
+      "value": "3,681",
       "unit": "개",
       "note": "50편 합계 · 평균 73.6",
       "tone": "teal"
@@ -28,7 +28,7 @@
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+6",
+      "value": "+7",
       "unit": "건",
       "note": "답방 완료 글 3곳에서 증가",
       "tone": "rose"
@@ -59,24 +59,24 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-26T13:02:31+09:00",
-    "checked_label": "2026-12-26 13:02",
+    "checked_at": "2026-12-26T14:02:59+09:00",
+    "checked_label": "2026-12-26 14:02",
     "baseline": false,
     "count": 50,
-    "total": 3678,
+    "total": 3681,
     "avg": 73.6,
-    "new_total": 6,
+    "new_total": 7,
     "new_posts": 3,
     "alarms": [
       {
         "date": "2026-12-25",
         "title": "이탈리아 기차 예매 방법 이딸로 트렌이탈리아 요금 비교 할인 팁",
-        "comments": 49,
+        "comments": 50,
         "prev_comments": 48,
-        "delta": 1,
+        "delta": 2,
         "has_new": true,
         "reply_status": "답방완료",
-        "new_comment_note": "기록 48건 → 현재 49건 · 새 댓글 1건",
+        "new_comment_note": "기록 48건 → 현재 50건 · 새 댓글 2건",
         "reply_baseline": 48,
         "baseline": true
       },
@@ -1109,24 +1109,24 @@
     {
       "date": "2026-12-26",
       "title": "밀라노 5성 호텔 티볼리 프레지던트 두오모 뷰 조식 후기",
-      "comments": 13,
-      "prev_comments": 11,
+      "comments": 15,
+      "prev_comments": 13,
       "delta": 2,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 13건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 15건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
     {
       "date": "2026-12-25",
       "title": "이탈리아 기차 예매 방법 이딸로 트렌이탈리아 요금 비교 할인 팁",
-      "comments": 49,
+      "comments": 50,
       "prev_comments": 48,
-      "delta": 1,
+      "delta": 2,
       "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 48건 → 현재 49건 · 새 댓글 1건",
+      "new_comment_note": "기록 48건 → 현재 50건 · 새 댓글 2건",
       "reply_baseline": 48,
       "baseline": true
     },
