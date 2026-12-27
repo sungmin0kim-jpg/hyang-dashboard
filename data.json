@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-27T16:04:38+09:00",
-    "updated_label": "2026-12-27 16:04",
+    "updated_at": "2026-12-27T17:04:48+09:00",
+    "updated_label": "2026-12-27 17:04",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,740",
+      "value": "3,742",
       "unit": "개",
-      "note": "51편 합계 · 평균 73.3",
+      "note": "51편 합계 · 평균 73.4",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-27T16:04:38+09:00",
-    "checked_label": "2026-12-27 16:04",
+    "checked_at": "2026-12-27T17:04:48+09:00",
+    "checked_label": "2026-12-27 17:04",
     "baseline": false,
     "count": 51,
-    "total": 3740,
-    "avg": 73.3,
+    "total": 3742,
+    "avg": 73.4,
     "new_total": 8,
     "new_posts": 5,
     "alarms": [
@@ -1145,12 +1145,12 @@
     {
       "date": "2026-12-27",
       "title": "제주 서귀포 새연교 노을 야경 후기 12월 일몰시간 주차 새섬 코스",
-      "comments": 19,
-      "prev_comments": 17,
+      "comments": 21,
+      "prev_comments": 19,
       "delta": 2,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 19건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 21건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
