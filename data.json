@@ -4,33 +4,33 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-27T21:06:31+09:00",
-    "updated_label": "2026-12-27 21:06",
+    "updated_at": "2026-12-28T08:05:22+09:00",
+    "updated_label": "2026-12-28 08:05",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
     {
       "id": "kpi-posts",
       "label": "11/9 이후 발행",
-      "value": "51",
+      "value": "52",
       "unit": "편",
-      "note": "최근 발행 12/27",
+      "note": "최근 발행 12/28",
       "tone": "indigo"
     },
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,756",
+      "value": "3,785",
       "unit": "개",
-      "note": "51편 합계 · 평균 73.6",
+      "note": "52편 합계 · 평균 72.8",
       "tone": "teal"
     },
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+9",
+      "value": "+11",
       "unit": "건",
-      "note": "답방 완료 글 5곳에서 증가",
+      "note": "답방 완료 글 6곳에서 증가",
       "tone": "rose"
     },
     {
@@ -59,14 +59,14 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-27T21:06:31+09:00",
-    "checked_label": "2026-12-27 21:06",
+    "checked_at": "2026-12-28T08:05:22+09:00",
+    "checked_label": "2026-12-28 08:05",
     "baseline": false,
-    "count": 51,
-    "total": 3756,
-    "avg": 73.6,
-    "new_total": 9,
-    "new_posts": 5,
+    "count": 52,
+    "total": 3785,
+    "avg": 72.8,
+    "new_total": 11,
+    "new_posts": 6,
     "alarms": [
       {
         "date": "2026-12-26",
@@ -95,13 +95,25 @@
       {
         "date": "2026-12-22",
         "title": "로마 맛집 올드베어 스테이크, 판테온 지올리띠 젤라또 코스",
-        "comments": 83,
+        "comments": 84,
         "prev_comments": 82,
+        "delta": 2,
+        "has_new": true,
+        "reply_status": "답방완료",
+        "new_comment_note": "기록 82건 → 현재 84건 · 새 댓글 2건",
+        "reply_baseline": 82,
+        "baseline": true
+      },
+      {
+        "date": "2026-12-19",
+        "title": "그랜드 하얏트 서울 조식 더 테라스 키친 가격 메뉴 2026 후기",
+        "comments": 57,
+        "prev_comments": 56,
         "delta": 1,
         "has_new": true,
         "reply_status": "답방완료",
-        "new_comment_note": "기록 82건 → 현재 83건 · 새 댓글 1건",
-        "reply_baseline": 82,
+        "new_comment_note": "기록 56건 → 현재 57건 · 새 댓글 1건",
+        "reply_baseline": 56,
         "baseline": true
       },
       {
@@ -1153,15 +1165,27 @@
   },
   "posts_since_1109": [
     {
-      "date": "2026-12-27",
-      "title": "제주 서귀포 새연교 노을 야경 후기 12월 일몰시간 주차 새섬 코스",
-      "comments": 34,
-      "prev_comments": 30,
-      "delta": 4,
+      "date": "2026-12-28",
+      "title": "제주 새별오름 노을 후기 12월 일몰시간 주차 소요시간",
+      "comments": 2,
+      "prev_comments": 2,
+      "delta": 0,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 34건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 2건 쌓이는 중",
       "reply_baseline": null,
+      "baseline": false
+    },
+    {
+      "date": "2026-12-27",
+      "title": "제주 서귀포 새연교 노을 야경 후기 12월 일몰시간 주차 새섬 코스",
+      "comments": 59,
+      "prev_comments": 59,
+      "delta": 0,
+      "has_new": false,
+      "reply_status": "답방완료",
+      "new_comment_note": "기록 59건 유지 — 새 댓글 없음",
+      "reply_baseline": 59,
       "baseline": true
     },
     {
@@ -1215,12 +1239,12 @@
     {
       "date": "2026-12-22",
       "title": "로마 맛집 올드베어 스테이크, 판테온 지올리띠 젤라또 코스",
-      "comments": 83,
+      "comments": 84,
       "prev_comments": 82,
-      "delta": 1,
+      "delta": 2,
       "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 82건 → 현재 83건 · 새 댓글 1건",
+      "new_comment_note": "기록 82건 → 현재 84건 · 새 댓글 2건",
       "reply_baseline": 82,
       "baseline": true
     },
@@ -1251,12 +1275,12 @@
     {
       "date": "2026-12-19",
       "title": "그랜드 하얏트 서울 조식 더 테라스 키친 가격 메뉴 2026 후기",
-      "comments": 56,
+      "comments": 57,
       "prev_comments": 56,
-      "delta": 0,
-      "has_new": false,
+      "delta": 1,
+      "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 56건 유지 — 새 댓글 없음",
+      "new_comment_note": "기록 56건 → 현재 57건 · 새 댓글 1건",
       "reply_baseline": 56,
       "baseline": true
     },
