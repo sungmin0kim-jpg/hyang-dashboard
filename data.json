@@ -273,7 +273,7 @@
     {
       "date": "2026-12-27",
       "dow": "일",
-      "today": true,
+      "today": false,
       "items": [
         {
           "title": "제주 서귀포 새연교 노을 야경 후기 12월 일몰시간 주차 새섬 코스",
@@ -286,7 +286,7 @@
     {
       "date": "2026-12-28",
       "dow": "월",
-      "today": false,
+      "today": true,
       "items": [
         {
           "title": "부산 다대포해수욕장 일몰",
@@ -1025,19 +1025,26 @@
         "count": 303,
         "ai_month": 9500,
         "ai_total": 17000
+      },
+      {
+        "date": "2026-12-27",
+        "label": "12/27 (일)",
+        "count": 297,
+        "ai_month": 9800,
+        "ai_total": 18000
       }
     ],
-    "note": "방문자수는 매일 배치로 갱신됩니다. data.json만 고쳐 push하면 이 화면이 자동으로 반영됩니다."
+    "note": "2026-12-27 마감 기준 297명 (누적 270,704명)"
   },
   "ai_briefing": {
-    "as_of": "2026-12-26",
+    "as_of": "2026-12-27",
     "total_citations": "1.7만",
     "dec_citations": "9.5천",
-    "dec_label": "12월 1~26일 누적",
+    "dec_label": "9.8천",
     "oct_baseline": 408,
     "oct_label": "10월 인용수 (12월 대상자 선정 기준)",
     "total_visitors": 270407,
-    "note": "네이버 AI 브리핑 인용수 — 매일 아침 전일 수치를 받아 갱신합니다.",
+    "note": "12월 1~27일 누적 9.8천, 전체 누적 1.8만 (10월 기준 408)",
     "history": [
       {
         "date": "2026-12-07",
@@ -1139,7 +1146,10 @@
         "month": "9.5천",
         "total": "1.7만"
       }
-    ]
+    ],
+    "dec_count": 9800,
+    "cum_count": 18000,
+    "cum_label": "1.8만"
   },
   "posts_since_1109": [
     {
