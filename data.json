@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-28T21:06:26+09:00",
-    "updated_label": "2026-12-28 21:06",
+    "updated_at": "2026-12-29T08:02:45+09:00",
+    "updated_label": "2026-12-29 08:02",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,17 +20,17 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,839",
+      "value": "3,872",
       "unit": "개",
-      "note": "53편 합계 · 평균 72.4",
+      "note": "53편 합계 · 평균 73.1",
       "tone": "teal"
     },
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+15",
+      "value": "+17",
       "unit": "건",
-      "note": "답방 완료 글 8곳에서 증가",
+      "note": "답방 완료 글 9곳에서 증가",
       "tone": "rose"
     },
     {
@@ -59,24 +59,24 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-28T21:06:26+09:00",
-    "checked_label": "2026-12-28 21:06",
+    "checked_at": "2026-12-29T08:02:45+09:00",
+    "checked_label": "2026-12-29 08:02",
     "baseline": false,
     "count": 53,
-    "total": 3839,
-    "avg": 72.4,
-    "new_total": 15,
-    "new_posts": 8,
+    "total": 3872,
+    "avg": 73.1,
+    "new_total": 17,
+    "new_posts": 9,
     "alarms": [
       {
         "date": "2026-12-27",
         "title": "제주 서귀포 새연교 노을 야경 후기 12월 일몰시간 주차 새섬 코스",
-        "comments": 60,
+        "comments": 61,
         "prev_comments": 59,
-        "delta": 1,
+        "delta": 2,
         "has_new": true,
         "reply_status": "답방완료",
-        "new_comment_note": "기록 59건 → 현재 60건 · 새 댓글 1건",
+        "new_comment_note": "기록 59건 → 현재 61건 · 새 댓글 2건",
         "reply_baseline": 59,
         "baseline": true
       },
@@ -126,6 +126,18 @@
         "reply_status": "답방완료",
         "new_comment_note": "기록 82건 → 현재 84건 · 새 댓글 2건",
         "reply_baseline": 82,
+        "baseline": true
+      },
+      {
+        "date": "2026-12-20",
+        "title": "로마 여행 콜로세움 포토스팟, 포로 로마노 베네치아 광장 코스",
+        "comments": 59,
+        "prev_comments": 58,
+        "delta": 1,
+        "has_new": true,
+        "reply_status": "답방완료",
+        "new_comment_note": "기록 58건 → 현재 59건 · 새 댓글 1건",
+        "reply_baseline": 58,
         "baseline": true
       },
       {
@@ -1194,36 +1206,36 @@
     {
       "date": "2026-12-28",
       "title": "부산 다대포해수욕장 일몰 갈대밭 노을 사진 주차 요금 후기",
-      "comments": 1,
-      "prev_comments": 1,
+      "comments": 29,
+      "prev_comments": 29,
       "delta": 0,
       "has_new": false,
-      "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 1건 쌓이는 중",
-      "reply_baseline": null,
-      "baseline": false
+      "reply_status": "답방완료",
+      "new_comment_note": "기록 29건 유지 — 새 댓글 없음",
+      "reply_baseline": 29,
+      "baseline": true
     },
     {
       "date": "2026-12-28",
       "title": "제주 새별오름 노을 후기 12월 일몰시간 주차 소요시간",
-      "comments": 51,
-      "prev_comments": 45,
-      "delta": 6,
+      "comments": 54,
+      "prev_comments": 54,
+      "delta": 0,
       "has_new": false,
-      "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 51건 쌓이는 중",
-      "reply_baseline": null,
+      "reply_status": "답방완료",
+      "new_comment_note": "기록 54건 유지 — 새 댓글 없음",
+      "reply_baseline": 54,
       "baseline": true
     },
     {
       "date": "2026-12-27",
       "title": "제주 서귀포 새연교 노을 야경 후기 12월 일몰시간 주차 새섬 코스",
-      "comments": 60,
+      "comments": 61,
       "prev_comments": 59,
-      "delta": 1,
+      "delta": 2,
       "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 59건 → 현재 60건 · 새 댓글 1건",
+      "new_comment_note": "기록 59건 → 현재 61건 · 새 댓글 2건",
       "reply_baseline": 59,
       "baseline": true
     },
@@ -1302,12 +1314,12 @@
     {
       "date": "2026-12-20",
       "title": "로마 여행 콜로세움 포토스팟, 포로 로마노 베네치아 광장 코스",
-      "comments": 58,
+      "comments": 59,
       "prev_comments": 58,
-      "delta": 0,
-      "has_new": false,
+      "delta": 1,
+      "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 58건 유지 — 새 댓글 없음",
+      "new_comment_note": "기록 58건 → 현재 59건 · 새 댓글 1건",
       "reply_baseline": 58,
       "baseline": true
     },
