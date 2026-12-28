@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-28T14:08:09+09:00",
-    "updated_label": "2026-12-28 14:08",
+    "updated_at": "2026-12-28T15:05:12+09:00",
+    "updated_label": "2026-12-28 15:05",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,17 +20,17 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,821",
+      "value": "3,825",
       "unit": "개",
-      "note": "52편 합계 · 평균 73.5",
+      "note": "52편 합계 · 평균 73.6",
       "tone": "teal"
     },
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+13",
+      "value": "+15",
       "unit": "건",
-      "note": "답방 완료 글 7곳에서 증가",
+      "note": "답방 완료 글 8곳에서 증가",
       "tone": "rose"
     },
     {
@@ -59,15 +59,27 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-28T14:08:09+09:00",
-    "checked_label": "2026-12-28 14:08",
+    "checked_at": "2026-12-28T15:05:12+09:00",
+    "checked_label": "2026-12-28 15:05",
     "baseline": false,
     "count": 52,
-    "total": 3821,
-    "avg": 73.5,
-    "new_total": 13,
-    "new_posts": 7,
+    "total": 3825,
+    "avg": 73.6,
+    "new_total": 15,
+    "new_posts": 8,
     "alarms": [
+      {
+        "date": "2026-12-27",
+        "title": "제주 서귀포 새연교 노을 야경 후기 12월 일몰시간 주차 새섬 코스",
+        "comments": 60,
+        "prev_comments": 59,
+        "delta": 1,
+        "has_new": true,
+        "reply_status": "답방완료",
+        "new_comment_note": "기록 59건 → 현재 60건 · 새 댓글 1건",
+        "reply_baseline": 59,
+        "baseline": true
+      },
       {
         "date": "2026-12-26",
         "title": "밀라노 5성 호텔 티볼리 프레지던트 두오모 뷰 조식 후기",
@@ -119,12 +131,12 @@
       {
         "date": "2026-12-19",
         "title": "그랜드 하얏트 서울 조식 더 테라스 키친 가격 메뉴 2026 후기",
-        "comments": 57,
+        "comments": 58,
         "prev_comments": 56,
-        "delta": 1,
+        "delta": 2,
         "has_new": true,
         "reply_status": "답방완료",
-        "new_comment_note": "기록 56건 → 현재 57건 · 새 댓글 1건",
+        "new_comment_note": "기록 56건 → 현재 58건 · 새 댓글 2건",
         "reply_baseline": 56,
         "baseline": true
       },
@@ -1171,24 +1183,24 @@
     {
       "date": "2026-12-28",
       "title": "제주 새별오름 노을 후기 12월 일몰시간 주차 소요시간",
-      "comments": 36,
-      "prev_comments": 29,
-      "delta": 7,
+      "comments": 38,
+      "prev_comments": 36,
+      "delta": 2,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 36건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 38건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
     {
       "date": "2026-12-27",
       "title": "제주 서귀포 새연교 노을 야경 후기 12월 일몰시간 주차 새섬 코스",
-      "comments": 59,
+      "comments": 60,
       "prev_comments": 59,
-      "delta": 0,
-      "has_new": false,
+      "delta": 1,
+      "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 59건 유지 — 새 댓글 없음",
+      "new_comment_note": "기록 59건 → 현재 60건 · 새 댓글 1건",
       "reply_baseline": 59,
       "baseline": true
     },
@@ -1279,12 +1291,12 @@
     {
       "date": "2026-12-19",
       "title": "그랜드 하얏트 서울 조식 더 테라스 키친 가격 메뉴 2026 후기",
-      "comments": 57,
+      "comments": 58,
       "prev_comments": 56,
-      "delta": 1,
+      "delta": 2,
       "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 56건 → 현재 57건 · 새 댓글 1건",
+      "new_comment_note": "기록 56건 → 현재 58건 · 새 댓글 2건",
       "reply_baseline": 56,
       "baseline": true
     },
