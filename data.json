@@ -4,15 +4,15 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-28T20:05:02+09:00",
-    "updated_label": "2026-12-28 20:05",
+    "updated_at": "2026-12-28T21:06:26+09:00",
+    "updated_label": "2026-12-28 21:06",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
     {
       "id": "kpi-posts",
       "label": "11/9 이후 발행",
-      "value": "52",
+      "value": "53",
       "unit": "편",
       "note": "최근 발행 12/28",
       "tone": "indigo"
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,832",
+      "value": "3,839",
       "unit": "개",
-      "note": "52편 합계 · 평균 73.7",
+      "note": "53편 합계 · 평균 72.4",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-28T20:05:02+09:00",
-    "checked_label": "2026-12-28 20:05",
+    "checked_at": "2026-12-28T21:06:26+09:00",
+    "checked_label": "2026-12-28 21:06",
     "baseline": false,
-    "count": 52,
-    "total": 3832,
-    "avg": 73.7,
+    "count": 53,
+    "total": 3839,
+    "avg": 72.4,
     "new_total": 15,
     "new_posts": 8,
     "alarms": [
@@ -1182,13 +1182,25 @@
   "posts_since_1109": [
     {
       "date": "2026-12-28",
-      "title": "제주 새별오름 노을 후기 12월 일몰시간 주차 소요시간",
-      "comments": 45,
-      "prev_comments": 45,
+      "title": "부산 다대포해수욕장 일몰 갈대밭 노을 사진 주차 요금 후기",
+      "comments": 1,
+      "prev_comments": 1,
       "delta": 0,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 45건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 1건 쌓이는 중",
+      "reply_baseline": null,
+      "baseline": false
+    },
+    {
+      "date": "2026-12-28",
+      "title": "제주 새별오름 노을 후기 12월 일몰시간 주차 소요시간",
+      "comments": 51,
+      "prev_comments": 45,
+      "delta": 6,
+      "has_new": false,
+      "reply_status": "수집중",
+      "new_comment_note": "답방 전 — 댓글 51건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
