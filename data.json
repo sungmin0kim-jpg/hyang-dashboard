@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-28T08:05:22+09:00",
-    "updated_label": "2026-12-28 08:05",
+    "updated_at": "2026-12-28T09:04:29+09:00",
+    "updated_label": "2026-12-28 09:04",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,785",
+      "value": "3,790",
       "unit": "개",
-      "note": "52편 합계 · 평균 72.8",
+      "note": "52편 합계 · 평균 72.9",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-28T08:05:22+09:00",
-    "checked_label": "2026-12-28 08:05",
+    "checked_at": "2026-12-28T09:04:29+09:00",
+    "checked_label": "2026-12-28 09:04",
     "baseline": false,
     "count": 52,
-    "total": 3785,
-    "avg": 72.8,
+    "total": 3790,
+    "avg": 72.9,
     "new_total": 11,
     "new_posts": 6,
     "alarms": [
@@ -1159,14 +1159,14 @@
     {
       "date": "2026-12-28",
       "title": "제주 새별오름 노을 후기 12월 일몰시간 주차 소요시간",
-      "comments": 2,
+      "comments": 7,
       "prev_comments": 2,
-      "delta": 0,
+      "delta": 5,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 2건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 7건 쌓이는 중",
       "reply_baseline": null,
-      "baseline": false
+      "baseline": true
     },
     {
       "date": "2026-12-27",
