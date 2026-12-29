@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-29T08:42:16+09:00",
-    "updated_label": "2026-12-29 08:42",
+    "updated_at": "2026-12-29T09:02:50+09:00",
+    "updated_label": "2026-12-29 09:02",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,15 +20,15 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,876",
+      "value": "3,878",
       "unit": "개",
-      "note": "53편 합계 · 평균 73.1",
+      "note": "53편 합계 · 평균 73.2",
       "tone": "teal"
     },
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+19",
+      "value": "+21",
       "unit": "건",
       "note": "답방 완료 글 9곳에서 증가",
       "tone": "rose"
@@ -59,24 +59,24 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-29T08:42:16+09:00",
-    "checked_label": "2026-12-29 08:42",
+    "checked_at": "2026-12-29T09:02:50+09:00",
+    "checked_label": "2026-12-29 09:02",
     "baseline": false,
     "count": 53,
-    "total": 3876,
-    "avg": 73.1,
-    "new_total": 19,
+    "total": 3878,
+    "avg": 73.2,
+    "new_total": 21,
     "new_posts": 9,
     "alarms": [
       {
         "date": "2026-12-28",
         "title": "부산 다대포해수욕장 일몰 갈대밭 노을 사진 주차 요금 후기",
-        "comments": 33,
+        "comments": 35,
         "prev_comments": 29,
-        "delta": 4,
+        "delta": 6,
         "has_new": true,
         "reply_status": "답방완료",
-        "new_comment_note": "기록 29건 → 현재 33건 · 새 댓글 4건",
+        "new_comment_note": "기록 29건 → 현재 35건 · 새 댓글 6건",
         "reply_baseline": 29,
         "baseline": true
       },
@@ -1206,12 +1206,12 @@
     {
       "date": "2026-12-28",
       "title": "부산 다대포해수욕장 일몰 갈대밭 노을 사진 주차 요금 후기",
-      "comments": 33,
+      "comments": 35,
       "prev_comments": 29,
-      "delta": 4,
+      "delta": 6,
       "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 29건 → 현재 33건 · 새 댓글 4건",
+      "new_comment_note": "기록 29건 → 현재 35건 · 새 댓글 6건",
       "reply_baseline": 29,
       "baseline": true
     },
