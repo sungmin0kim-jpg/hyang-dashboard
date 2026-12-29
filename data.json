@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-29T17:04:05+09:00",
-    "updated_label": "2026-12-29 17:04",
+    "updated_at": "2026-12-29T18:03:29+09:00",
+    "updated_label": "2026-12-29 18:03",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,7 +20,7 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,919",
+      "value": "3,923",
       "unit": "개",
       "note": "54편 합계 · 평균 72.6",
       "tone": "teal"
@@ -28,9 +28,9 @@
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+39",
+      "value": "+40",
       "unit": "건",
-      "note": "답방 완료 글 10곳에서 증가",
+      "note": "답방 완료 글 11곳에서 증가",
       "tone": "rose"
     },
     {
@@ -59,14 +59,14 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-29T17:04:05+09:00",
-    "checked_label": "2026-12-29 17:04",
+    "checked_at": "2026-12-29T18:03:29+09:00",
+    "checked_label": "2026-12-29 18:03",
     "baseline": false,
     "count": 54,
-    "total": 3919,
+    "total": 3923,
     "avg": 72.6,
-    "new_total": 39,
-    "new_posts": 10,
+    "new_total": 40,
+    "new_posts": 11,
     "alarms": [
       {
         "date": "2026-12-28",
@@ -174,6 +174,18 @@
         "reply_status": "답방완료",
         "new_comment_note": "기록 70건 → 현재 71건 · 새 댓글 1건",
         "reply_baseline": 70,
+        "baseline": true
+      },
+      {
+        "date": "2026-12-01",
+        "title": "여의도 국회의사당역 솥밥 맛집 팔팔미담 메뉴 가격 주차 후기",
+        "comments": 99,
+        "prev_comments": 98,
+        "delta": 1,
+        "has_new": true,
+        "reply_status": "답방완료",
+        "new_comment_note": "기록 98건 → 현재 99건 · 새 댓글 1건",
+        "reply_baseline": 98,
         "baseline": true
       },
       {
@@ -1218,12 +1230,12 @@
     {
       "date": "2026-12-29",
       "title": "제주 일몰 명소 베스트 5 자구내포구 새연교 오조포구 광치기해변 새별오름",
-      "comments": 23,
-      "prev_comments": 14,
-      "delta": 9,
+      "comments": 26,
+      "prev_comments": 23,
+      "delta": 3,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 23건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 26건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
@@ -1590,12 +1602,12 @@
     {
       "date": "2026-12-01",
       "title": "여의도 국회의사당역 솥밥 맛집 팔팔미담 메뉴 가격 주차 후기",
-      "comments": 98,
+      "comments": 99,
       "prev_comments": 98,
-      "delta": 0,
-      "has_new": false,
+      "delta": 1,
+      "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 98건 유지 — 새 댓글 없음",
+      "new_comment_note": "기록 98건 → 현재 99건 · 새 댓글 1건",
       "reply_baseline": 98,
       "baseline": true
     },
