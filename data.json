@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-29T16:03:19+09:00",
-    "updated_label": "2026-12-29 16:03",
+    "updated_at": "2026-12-29T17:04:05+09:00",
+    "updated_label": "2026-12-29 17:04",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,910",
+      "value": "3,919",
       "unit": "개",
-      "note": "54편 합계 · 평균 72.4",
+      "note": "54편 합계 · 평균 72.6",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-29T16:03:19+09:00",
-    "checked_label": "2026-12-29 16:03",
+    "checked_at": "2026-12-29T17:04:05+09:00",
+    "checked_label": "2026-12-29 17:04",
     "baseline": false,
     "count": 54,
-    "total": 3910,
-    "avg": 72.4,
+    "total": 3919,
+    "avg": 72.6,
     "new_total": 39,
     "new_posts": 10,
     "alarms": [
@@ -1218,12 +1218,12 @@
     {
       "date": "2026-12-29",
       "title": "제주 일몰 명소 베스트 5 자구내포구 새연교 오조포구 광치기해변 새별오름",
-      "comments": 14,
-      "prev_comments": 9,
-      "delta": 5,
+      "comments": 23,
+      "prev_comments": 14,
+      "delta": 9,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 14건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 23건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
