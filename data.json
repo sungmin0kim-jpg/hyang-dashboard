@@ -4,15 +4,15 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-30T20:26:51+09:00",
-    "updated_label": "2026-12-30 20:26",
+    "updated_at": "2026-12-30T20:32:14+09:00",
+    "updated_label": "2026-12-30 20:32",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
     {
       "id": "kpi-posts",
       "label": "11/9 이후 발행",
-      "value": "55",
+      "value": "56",
       "unit": "편",
       "note": "최근 발행 12/30",
       "tone": "indigo"
@@ -22,7 +22,7 @@
       "label": "누적 댓글",
       "value": "3,985",
       "unit": "개",
-      "note": "55편 합계 · 평균 72.5",
+      "note": "56편 합계 · 평균 71.2",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-30T20:26:51+09:00",
-    "checked_label": "2026-12-30 20:26",
+    "checked_at": "2026-12-30T20:32:14+09:00",
+    "checked_label": "2026-12-30 20:32",
     "baseline": false,
-    "count": 55,
+    "count": 56,
     "total": 3985,
-    "avg": 72.5,
+    "avg": 71.2,
     "new_total": 1,
     "new_posts": 1,
     "alarms": [
@@ -269,6 +269,12 @@
           "region": "제주",
           "status": "발행완료",
           "note": "55편째 · 제주 새해 일출 명소 성산 알오름"
+        },
+        {
+          "title": "제주 오조포구",
+          "region": "제주",
+          "status": "발행완료",
+          "note": "56편째 · 일몰·일출 아침 산책 후기"
         }
       ]
     },
@@ -562,14 +568,7 @@
       "date": "2027-01-22",
       "dow": "금",
       "today": false,
-      "items": [
-        {
-          "title": "제주 오조포구",
-          "region": "제주",
-          "status": "예정",
-          "note": "41일 플랜 · 지역 교차 (향이피클 보유)"
-        }
-      ]
+      "items": []
     },
     {
       "date": "2027-01-23",
@@ -1119,6 +1118,18 @@
     "cum_label": "1.8만"
   },
   "posts_since_1109": [
+    {
+      "date": "2026-12-30",
+      "title": "제주 오조포구 일몰 일출 아침 산책 후기 성산 주차 올레 2코스",
+      "comments": 0,
+      "prev_comments": 0,
+      "delta": 0,
+      "has_new": false,
+      "reply_status": "수집중",
+      "new_comment_note": "답방 전 — 댓글 0건 쌓이는 중",
+      "reply_baseline": null,
+      "baseline": false
+    },
     {
       "date": "2026-12-30",
       "title": "제주 새해 일출 명소 성산 알오름 일출 시간 주차 오르는 길",
