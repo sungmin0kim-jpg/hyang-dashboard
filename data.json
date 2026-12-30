@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-30T14:07:56+09:00",
-    "updated_label": "2026-12-30 14:07",
+    "updated_at": "2026-12-30T15:08:02+09:00",
+    "updated_label": "2026-12-30 15:08",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,966",
+      "value": "3,970",
       "unit": "개",
-      "note": "55편 합계 · 평균 72.1",
+      "note": "55편 합계 · 평균 72.2",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-30T14:07:56+09:00",
-    "checked_label": "2026-12-30 14:07",
+    "checked_at": "2026-12-30T15:08:02+09:00",
+    "checked_label": "2026-12-30 15:08",
     "baseline": false,
     "count": 55,
-    "total": 3966,
-    "avg": 72.1,
+    "total": 3970,
+    "avg": 72.2,
     "new_total": 50,
     "new_posts": 13,
     "alarms": [
@@ -1266,12 +1266,12 @@
     {
       "date": "2026-12-30",
       "title": "제주 새해 일출 명소 성산 알오름 일출 시간 주차 오르는 길",
-      "comments": 12,
-      "prev_comments": 10,
-      "delta": 2,
+      "comments": 16,
+      "prev_comments": 12,
+      "delta": 4,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 12건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 16건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
