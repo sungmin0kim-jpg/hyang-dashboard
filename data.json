@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-30T12:08:16+09:00",
-    "updated_label": "2026-12-30 12:08",
+    "updated_at": "2026-12-30T13:07:53+09:00",
+    "updated_label": "2026-12-30 13:07",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,17 +20,17 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,959",
+      "value": "3,964",
       "unit": "개",
-      "note": "55편 합계 · 평균 72.0",
+      "note": "55편 합계 · 평균 72.1",
       "tone": "teal"
     },
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+47",
+      "value": "+50",
       "unit": "건",
-      "note": "답방 완료 글 12곳에서 증가",
+      "note": "답방 완료 글 13곳에서 증가",
       "tone": "rose"
     },
     {
@@ -59,24 +59,24 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-30T12:08:16+09:00",
-    "checked_label": "2026-12-30 12:08",
+    "checked_at": "2026-12-30T13:07:53+09:00",
+    "checked_label": "2026-12-30 13:07",
     "baseline": false,
     "count": 55,
-    "total": 3959,
-    "avg": 72.0,
-    "new_total": 47,
-    "new_posts": 12,
+    "total": 3964,
+    "avg": 72.1,
+    "new_total": 50,
+    "new_posts": 13,
     "alarms": [
       {
         "date": "2026-12-29",
         "title": "제주 일몰 명소 베스트 5 자구내포구 새연교 오조포구 광치기해변 새별오름",
-        "comments": 49,
+        "comments": 50,
         "prev_comments": 47,
-        "delta": 2,
+        "delta": 3,
         "has_new": true,
         "reply_status": "답방완료",
-        "new_comment_note": "기록 47건 → 현재 49건 · 새 댓글 2건",
+        "new_comment_note": "기록 47건 → 현재 50건 · 새 댓글 3건",
         "reply_baseline": 47,
         "baseline": true
       },
@@ -90,6 +90,18 @@
         "reply_status": "답방완료",
         "new_comment_note": "기록 29건 → 현재 51건 · 새 댓글 22건",
         "reply_baseline": 29,
+        "baseline": true
+      },
+      {
+        "date": "2026-12-28",
+        "title": "제주 새별오름 노을 후기 12월 일몰시간 주차 소요시간",
+        "comments": 55,
+        "prev_comments": 54,
+        "delta": 1,
+        "has_new": true,
+        "reply_status": "답방완료",
+        "new_comment_note": "기록 54건 → 현재 55건 · 새 댓글 1건",
+        "reply_baseline": 54,
         "baseline": true
       },
       {
@@ -203,12 +215,12 @@
       {
         "date": "2026-11-25",
         "title": "여의도 콘래드 크리스마스 트리, 로비카페 플레임즈, 주차, 아기랑 후기",
-        "comments": 115,
+        "comments": 116,
         "prev_comments": 112,
-        "delta": 3,
+        "delta": 4,
         "has_new": true,
         "reply_status": "답방완료",
-        "new_comment_note": "기록 112건 → 현재 115건 · 새 댓글 3건",
+        "new_comment_note": "기록 112건 → 현재 116건 · 새 댓글 4건",
         "reply_baseline": 112,
         "baseline": true
       }
@@ -1254,24 +1266,24 @@
     {
       "date": "2026-12-30",
       "title": "제주 새해 일출 명소 성산 알오름 일출 시간 주차 오르는 길",
-      "comments": 8,
-      "prev_comments": 3,
-      "delta": 5,
+      "comments": 10,
+      "prev_comments": 8,
+      "delta": 2,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 8건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 10건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
     {
       "date": "2026-12-29",
       "title": "제주 일몰 명소 베스트 5 자구내포구 새연교 오조포구 광치기해변 새별오름",
-      "comments": 49,
+      "comments": 50,
       "prev_comments": 47,
-      "delta": 2,
+      "delta": 3,
       "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 47건 → 현재 49건 · 새 댓글 2건",
+      "new_comment_note": "기록 47건 → 현재 50건 · 새 댓글 3건",
       "reply_baseline": 47,
       "baseline": true
     },
@@ -1290,12 +1302,12 @@
     {
       "date": "2026-12-28",
       "title": "제주 새별오름 노을 후기 12월 일몰시간 주차 소요시간",
-      "comments": 54,
+      "comments": 55,
       "prev_comments": 54,
-      "delta": 0,
-      "has_new": false,
+      "delta": 1,
+      "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 54건 유지 — 새 댓글 없음",
+      "new_comment_note": "기록 54건 → 현재 55건 · 새 댓글 1건",
       "reply_baseline": 54,
       "baseline": true
     },
@@ -1710,12 +1722,12 @@
     {
       "date": "2026-11-25",
       "title": "여의도 콘래드 크리스마스 트리, 로비카페 플레임즈, 주차, 아기랑 후기",
-      "comments": 115,
+      "comments": 116,
       "prev_comments": 112,
-      "delta": 3,
+      "delta": 4,
       "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 112건 → 현재 115건 · 새 댓글 3건",
+      "new_comment_note": "기록 112건 → 현재 116건 · 새 댓글 4건",
       "reply_baseline": 112,
       "baseline": true
     },
