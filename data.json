@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-30T23:31:41+09:00",
-    "updated_label": "2026-12-30 23:31",
+    "updated_at": "2026-12-31T08:08:39+09:00",
+    "updated_label": "2026-12-31 08:08",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "4,012",
+      "value": "4,023",
       "unit": "개",
-      "note": "56편 합계 · 평균 71.6",
+      "note": "56편 합계 · 평균 71.8",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-30T23:31:41+09:00",
-    "checked_label": "2026-12-30 23:31",
+    "checked_at": "2026-12-31T08:08:39+09:00",
+    "checked_label": "2026-12-31 08:08",
     "baseline": false,
     "count": 56,
-    "total": 4012,
-    "avg": 71.6,
+    "total": 4023,
+    "avg": 71.8,
     "new_total": 6,
     "new_posts": 3,
     "alarms": [
@@ -286,7 +286,7 @@
     {
       "date": "2026-12-30",
       "dow": "수",
-      "today": true,
+      "today": false,
       "items": [
         {
           "title": "제주 알오름 일출",
@@ -305,7 +305,7 @@
     {
       "date": "2026-12-31",
       "dow": "목",
-      "today": false,
+      "today": true,
       "items": [
         {
           "title": "카페몬지 압구정 현대백화점",
@@ -1157,25 +1157,25 @@
     {
       "date": "2026-12-30",
       "title": "제주 오조포구 일몰 일출 아침 산책 후기 성산 주차 올레 2코스",
-      "comments": 20,
-      "prev_comments": 3,
-      "delta": 17,
+      "comments": 30,
+      "prev_comments": 30,
+      "delta": 0,
       "has_new": false,
-      "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 20건 쌓이는 중",
-      "reply_baseline": null,
+      "reply_status": "답방완료",
+      "new_comment_note": "기록 30건 유지 — 새 댓글 없음",
+      "reply_baseline": 30,
       "baseline": true
     },
     {
       "date": "2026-12-30",
       "title": "제주 새해 일출 명소 성산 알오름 일출 시간 주차 오르는 길",
-      "comments": 31,
-      "prev_comments": 30,
-      "delta": 1,
+      "comments": 32,
+      "prev_comments": 32,
+      "delta": 0,
       "has_new": false,
-      "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 31건 쌓이는 중",
-      "reply_baseline": null,
+      "reply_status": "답방완료",
+      "new_comment_note": "기록 32건 유지 — 새 댓글 없음",
+      "reply_baseline": 32,
       "baseline": true
     },
     {
