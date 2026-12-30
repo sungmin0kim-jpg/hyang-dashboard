@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-30T21:08:09+09:00",
-    "updated_label": "2026-12-30 21:08",
+    "updated_at": "2026-12-30T23:31:41+09:00",
+    "updated_label": "2026-12-30 23:31",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,15 +20,15 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "3,993",
+      "value": "4,012",
       "unit": "개",
-      "note": "56편 합계 · 평균 71.3",
+      "note": "56편 합계 · 평균 71.6",
       "tone": "teal"
     },
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+5",
+      "value": "+6",
       "unit": "건",
       "note": "답방 완료 글 3곳에서 증가",
       "tone": "rose"
@@ -59,13 +59,13 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-30T21:08:09+09:00",
-    "checked_label": "2026-12-30 21:08",
+    "checked_at": "2026-12-30T23:31:41+09:00",
+    "checked_label": "2026-12-30 23:31",
     "baseline": false,
     "count": 56,
-    "total": 3993,
-    "avg": 71.3,
-    "new_total": 5,
+    "total": 4012,
+    "avg": 71.6,
+    "new_total": 6,
     "new_posts": 3,
     "alarms": [
       {
@@ -83,12 +83,12 @@
       {
         "date": "2026-12-28",
         "title": "부산 다대포해수욕장 일몰 갈대밭 노을 사진 주차 요금 후기",
-        "comments": 53,
+        "comments": 54,
         "prev_comments": 51,
-        "delta": 2,
+        "delta": 3,
         "has_new": true,
         "reply_status": "답방완료",
-        "new_comment_note": "기록 51건 → 현재 53건 · 새 댓글 2건",
+        "new_comment_note": "기록 51건 → 현재 54건 · 새 댓글 3건",
         "reply_baseline": 51,
         "baseline": true
       },
@@ -1012,19 +1012,26 @@
         "count": 402,
         "ai_month": 10000,
         "ai_total": 18000
+      },
+      {
+        "date": "2026-12-30",
+        "label": "12/30 (수)",
+        "count": 354,
+        "ai_month": 10000,
+        "ai_total": 19000
       }
     ],
-    "note": "2026-12-27 마감 기준 297명 (누적 270,704명)"
+    "note": "2026-12-30 마감 기준 354명"
   },
   "ai_briefing": {
-    "as_of": "2026-12-28",
-    "total_citations": "1.8만",
+    "as_of": "2026-12-30",
+    "total_citations": "1.9만",
     "dec_citations": "1만",
     "dec_label": "1만",
     "oct_baseline": 408,
     "oct_label": "10월 인용수 (12월 대상자 선정 기준)",
     "total_visitors": 270407,
-    "note": "12월 1~28일 누적 1만, 전체 누적 1.8만 (10월 기준 408)",
+    "note": "12월 1~30일 누적 1만, 전체 누적 1.9만 (10월 기준 408)",
     "history": [
       {
         "date": "2026-12-07",
@@ -1135,6 +1142,11 @@
         "date": "2026-12-28",
         "month": "1만",
         "total": "1.8만"
+      },
+      {
+        "date": "2026-12-30",
+        "month": "1만",
+        "total": "1.9만"
       }
     ],
     "dec_count": 9800,
@@ -1145,24 +1157,24 @@
     {
       "date": "2026-12-30",
       "title": "제주 오조포구 일몰 일출 아침 산책 후기 성산 주차 올레 2코스",
-      "comments": 3,
-      "prev_comments": 0,
-      "delta": 3,
+      "comments": 20,
+      "prev_comments": 3,
+      "delta": 17,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 3건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 20건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
     {
       "date": "2026-12-30",
       "title": "제주 새해 일출 명소 성산 알오름 일출 시간 주차 오르는 길",
-      "comments": 30,
-      "prev_comments": 29,
+      "comments": 31,
+      "prev_comments": 30,
       "delta": 1,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 30건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 31건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
@@ -1181,12 +1193,12 @@
     {
       "date": "2026-12-28",
       "title": "부산 다대포해수욕장 일몰 갈대밭 노을 사진 주차 요금 후기",
-      "comments": 53,
+      "comments": 54,
       "prev_comments": 51,
-      "delta": 2,
+      "delta": 3,
       "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 51건 → 현재 53건 · 새 댓글 2건",
+      "new_comment_note": "기록 51건 → 현재 54건 · 새 댓글 3건",
       "reply_baseline": 51,
       "baseline": true
     },
@@ -1816,13 +1828,13 @@
     }
   ],
   "ai_briefing_largegom": {
-    "as_of": "2026-12-28",
-    "total_citations": "2.5만",
-    "dec_citations": "2.5만",
+    "as_of": "2026-12-30",
+    "total_citations": "2.8만",
+    "dec_citations": "2.7만",
     "dec_label": "12월 누적 · pureperfume0 (라지곰)",
     "oct_baseline": null,
     "oct_label": "10월 인용수 (신규 개시)",
-    "note": "라지곰(pureperfume0) 재테크 블로그 AI 브리핑 인용수 — 12/17 1.9천 → 12/18 8.4천 → 12/19 1.2만 → 12/20 1.7만 → 12/25 2.2만 → 12/26 2.3만 → 12/28 2.5만(누적 2.5만)",
+    "note": "라지곰(pureperfume0) 재테크 블로그 AI 브리핑 인용수 — 12/17 1.9천 → 12/18 8.4천 → 12/19 1.2만 → 12/20 1.7만 → 12/25 2.2만 → 12/26 2.3만 → 12/28 2.5만 → 12/30 2.7만(누적 2.8만)",
     "history": [
       {
         "date": "2026-12-16",
@@ -1914,6 +1926,13 @@
         "total": "2.5만",
         "month_num": 25000,
         "total_num": 25000
+      },
+      {
+        "date": "2026-12-30",
+        "month": "2.7만",
+        "total": "2.8만",
+        "month_num": 27000,
+        "total_num": 28000
       }
     ]
   }
