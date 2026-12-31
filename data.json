@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2026-12-31T17:07:57+09:00",
-    "updated_label": "2026-12-31 17:07",
+    "updated_at": "2026-12-31T18:08:33+09:00",
+    "updated_label": "2026-12-31 18:08",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,9 +20,9 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "4,070",
+      "value": "4,075",
       "unit": "개",
-      "note": "57편 합계 · 평균 71.4",
+      "note": "57편 합계 · 평균 71.5",
       "tone": "teal"
     },
     {
@@ -59,12 +59,12 @@
     }
   ],
   "comments": {
-    "checked_at": "2026-12-31T17:07:57+09:00",
-    "checked_label": "2026-12-31 17:07",
+    "checked_at": "2026-12-31T18:08:33+09:00",
+    "checked_label": "2026-12-31 18:08",
     "baseline": false,
     "count": 57,
-    "total": 4070,
-    "avg": 71.4,
+    "total": 4075,
+    "avg": 71.5,
     "new_total": 23,
     "new_posts": 5,
     "alarms": [
@@ -1181,12 +1181,12 @@
     {
       "date": "2026-12-31",
       "title": "고성 소노펠리체 델피노 더엠브로시아 울산바위 뷰 카페 가격 주차 겨울여행",
-      "comments": 30,
-      "prev_comments": 26,
-      "delta": 4,
+      "comments": 35,
+      "prev_comments": 30,
+      "delta": 5,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 30건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 35건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
