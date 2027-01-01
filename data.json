@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2027-01-01T12:08:57+09:00",
-    "updated_label": "2027-01-01 12:08",
+    "updated_at": "2027-01-01T13:08:34+09:00",
+    "updated_label": "2027-01-01 13:08",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -59,8 +59,8 @@
     }
   ],
   "comments": {
-    "checked_at": "2027-01-01T12:08:57+09:00",
-    "checked_label": "2027-01-01 12:08",
+    "checked_at": "2027-01-01T13:08:34+09:00",
+    "checked_label": "2027-01-01 13:08",
     "baseline": false,
     "count": 58,
     "total": 4111,
@@ -1194,8 +1194,8 @@
       "date": "2027-01-01",
       "title": "밀라노 두오모 대성당 테라스 입장료 엘리베이터 루프탑 후기",
       "comments": 4,
-      "prev_comments": 1,
-      "delta": 3,
+      "prev_comments": 4,
+      "delta": 0,
       "has_new": false,
       "reply_status": "수집중",
       "new_comment_note": "답방 전 — 댓글 4건 쌓이는 중",
