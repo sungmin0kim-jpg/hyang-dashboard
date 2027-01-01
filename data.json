@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2027-01-01T17:08:40+09:00",
-    "updated_label": "2027-01-01 17:08",
+    "updated_at": "2027-01-01T18:09:41+09:00",
+    "updated_label": "2027-01-01 18:09",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,15 +20,15 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "4,120",
+      "value": "4,124",
       "unit": "개",
-      "note": "58편 합계 · 평균 71.0",
+      "note": "58편 합계 · 평균 71.1",
       "tone": "teal"
     },
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+30",
+      "value": "+31",
       "unit": "건",
       "note": "답방 완료 글 6곳에서 증가",
       "tone": "rose"
@@ -59,13 +59,13 @@
     }
   ],
   "comments": {
-    "checked_at": "2027-01-01T17:08:40+09:00",
-    "checked_label": "2027-01-01 17:08",
+    "checked_at": "2027-01-01T18:09:41+09:00",
+    "checked_label": "2027-01-01 18:09",
     "baseline": false,
     "count": 58,
-    "total": 4120,
-    "avg": 71.0,
-    "new_total": 30,
+    "total": 4124,
+    "avg": 71.1,
+    "new_total": 31,
     "new_posts": 6,
     "alarms": [
       {
@@ -83,12 +83,12 @@
       {
         "date": "2026-12-30",
         "title": "제주 오조포구 일몰 일출 아침 산책 후기 성산 주차 올레 2코스",
-        "comments": 46,
+        "comments": 47,
         "prev_comments": 30,
-        "delta": 16,
+        "delta": 17,
         "has_new": true,
         "reply_status": "답방완료",
-        "new_comment_note": "기록 30건 → 현재 46건 · 새 댓글 16건",
+        "new_comment_note": "기록 30건 → 현재 47건 · 새 댓글 17건",
         "reply_baseline": 30,
         "baseline": true
       },
@@ -1203,12 +1203,12 @@
     {
       "date": "2027-01-01",
       "title": "밀라노 두오모 대성당 테라스 입장료 엘리베이터 루프탑 후기",
-      "comments": 11,
-      "prev_comments": 10,
-      "delta": 1,
+      "comments": 14,
+      "prev_comments": 11,
+      "delta": 3,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 11건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 14건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
@@ -1227,12 +1227,12 @@
     {
       "date": "2026-12-30",
       "title": "제주 오조포구 일몰 일출 아침 산책 후기 성산 주차 올레 2코스",
-      "comments": 46,
+      "comments": 47,
       "prev_comments": 30,
-      "delta": 16,
+      "delta": 17,
       "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 30건 → 현재 46건 · 새 댓글 16건",
+      "new_comment_note": "기록 30건 → 현재 47건 · 새 댓글 17건",
       "reply_baseline": 30,
       "baseline": true
     },
