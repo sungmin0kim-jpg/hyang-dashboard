@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2027-01-02T14:03:11+09:00",
-    "updated_label": "2027-01-02 14:03",
+    "updated_at": "2027-01-02T15:02:41+09:00",
+    "updated_label": "2027-01-02 15:02",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,15 +20,15 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "4,182",
+      "value": "4,187",
       "unit": "개",
-      "note": "59편 합계 · 평균 70.9",
+      "note": "59편 합계 · 평균 71.0",
       "tone": "teal"
     },
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+42",
+      "value": "+43",
       "unit": "건",
       "note": "답방 완료 글 8곳에서 증가",
       "tone": "rose"
@@ -59,24 +59,24 @@
     }
   ],
   "comments": {
-    "checked_at": "2027-01-02T14:03:11+09:00",
-    "checked_label": "2027-01-02 14:03",
+    "checked_at": "2027-01-02T15:02:41+09:00",
+    "checked_label": "2027-01-02 15:02",
     "baseline": false,
     "count": 59,
-    "total": 4182,
-    "avg": 70.9,
-    "new_total": 42,
+    "total": 4187,
+    "avg": 71.0,
+    "new_total": 43,
     "new_posts": 8,
     "alarms": [
       {
         "date": "2027-01-01",
         "title": "밀라노 두오모 대성당 테라스 입장료 엘리베이터 루프탑 후기",
-        "comments": 48,
+        "comments": 49,
         "prev_comments": 43,
-        "delta": 5,
+        "delta": 6,
         "has_new": true,
         "reply_status": "답방완료",
-        "new_comment_note": "기록 43건 → 현재 48건 · 새 댓글 5건",
+        "new_comment_note": "기록 43건 → 현재 49건 · 새 댓글 6건",
         "reply_baseline": 43,
         "baseline": true
       },
@@ -1232,24 +1232,24 @@
     {
       "date": "2027-01-02",
       "title": "인터밀란 나폴리 축구 직관 후기 밀라노 산시로 티켓 가격 시야",
-      "comments": 18,
-      "prev_comments": 16,
-      "delta": 2,
+      "comments": 22,
+      "prev_comments": 18,
+      "delta": 4,
       "has_new": false,
       "reply_status": "수집중",
-      "new_comment_note": "답방 전 — 댓글 18건 쌓이는 중",
+      "new_comment_note": "답방 전 — 댓글 22건 쌓이는 중",
       "reply_baseline": null,
       "baseline": true
     },
     {
       "date": "2027-01-01",
       "title": "밀라노 두오모 대성당 테라스 입장료 엘리베이터 루프탑 후기",
-      "comments": 48,
+      "comments": 49,
       "prev_comments": 43,
-      "delta": 5,
+      "delta": 6,
       "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 43건 → 현재 48건 · 새 댓글 5건",
+      "new_comment_note": "기록 43건 → 현재 49건 · 새 댓글 6건",
       "reply_baseline": 43,
       "baseline": true
     },
