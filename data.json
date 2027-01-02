@@ -4,8 +4,8 @@
     "subtitle": "블로그 운영 대시보드",
     "period": "2026-12-22 ~ 2026-12-29",
     "posts_since": "2026-11-09",
-    "updated_at": "2027-01-02T08:03:14+09:00",
-    "updated_label": "2027-01-02 08:03",
+    "updated_at": "2027-01-02T09:02:33+09:00",
+    "updated_label": "2027-01-02 09:02",
     "privacy_note": "공개해도 되는 운영 통계와 글 제목만 담고 있습니다. 개인정보·계정 정보·이웃 아이디는 포함하지 않습니다."
   },
   "kpis": [
@@ -20,17 +20,17 @@
     {
       "id": "kpi-comments",
       "label": "누적 댓글",
-      "value": "4,159",
+      "value": "4,162",
       "unit": "개",
-      "note": "58편 합계 · 평균 71.7",
+      "note": "58편 합계 · 평균 71.8",
       "tone": "teal"
     },
     {
       "id": "kpi-new",
       "label": "새 댓글 (답방 대기)",
-      "value": "+37",
+      "value": "+40",
       "unit": "건",
-      "note": "답방 완료 글 7곳에서 증가",
+      "note": "답방 완료 글 8곳에서 증가",
       "tone": "rose"
     },
     {
@@ -59,15 +59,27 @@
     }
   ],
   "comments": {
-    "checked_at": "2027-01-02T08:03:14+09:00",
-    "checked_label": "2027-01-02 08:03",
+    "checked_at": "2027-01-02T09:02:33+09:00",
+    "checked_label": "2027-01-02 09:02",
     "baseline": false,
     "count": 58,
-    "total": 4159,
-    "avg": 71.7,
-    "new_total": 37,
-    "new_posts": 7,
+    "total": 4162,
+    "avg": 71.8,
+    "new_total": 40,
+    "new_posts": 8,
     "alarms": [
+      {
+        "date": "2027-01-01",
+        "title": "밀라노 두오모 대성당 테라스 입장료 엘리베이터 루프탑 후기",
+        "comments": 46,
+        "prev_comments": 43,
+        "delta": 3,
+        "has_new": true,
+        "reply_status": "답방완료",
+        "new_comment_note": "기록 43건 → 현재 46건 · 새 댓글 3건",
+        "reply_baseline": 43,
+        "baseline": true
+      },
       {
         "date": "2026-12-31",
         "title": "고성 소노펠리체 델피노 더엠브로시아 울산바위 뷰 카페 가격 주차 겨울여행",
@@ -1220,12 +1232,12 @@
     {
       "date": "2027-01-01",
       "title": "밀라노 두오모 대성당 테라스 입장료 엘리베이터 루프탑 후기",
-      "comments": 43,
+      "comments": 46,
       "prev_comments": 43,
-      "delta": 0,
-      "has_new": false,
+      "delta": 3,
+      "has_new": true,
       "reply_status": "답방완료",
-      "new_comment_note": "기록 43건 유지 — 새 댓글 없음",
+      "new_comment_note": "기록 43건 → 현재 46건 · 새 댓글 3건",
       "reply_baseline": 43,
       "baseline": true
     },
